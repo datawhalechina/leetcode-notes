@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="344" viewBox="0 0 920 344" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="342" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">相同的树：对应位置的节点，结构和值都要一样</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">p = [1, 2, 3]，q = [1, 2, 3]，从左到右逐对比较</text>
+<line x1="190" y1="134" x2="130" y2="170" stroke="#8a99a8" stroke-width="1.6"/>
+<line x1="190" y1="134" x2="250" y2="170" stroke="#8a99a8" stroke-width="1.6"/>
+<line x1="470" y1="134" x2="410" y2="170" stroke="#8a99a8" stroke-width="1.6"/>
+<line x1="470" y1="134" x2="530" y2="170" stroke="#8a99a8" stroke-width="1.6"/>
+<line x1="215" y1="112" x2="445" y2="112" stroke="#c9882a" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="155" y1="192" x2="385" y2="192" stroke="#c9882a" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="275" y1="192" x2="505" y2="192" stroke="#c9882a" stroke-width="1.6" stroke-dasharray="4 4"/>
+<circle cx="190" cy="112" r="21" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.7"/>
+<text x="190" y="117" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<circle cx="130" cy="192" r="21" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.7"/>
+<text x="130" y="197" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<circle cx="250" cy="192" r="21" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.7"/>
+<text x="250" y="197" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<circle cx="470" cy="112" r="21" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.7"/>
+<text x="470" y="117" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<circle cx="410" cy="192" r="21" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.7"/>
+<text x="410" y="197" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<circle cx="530" cy="192" r="21" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.7"/>
+<text x="530" y="197" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<text x="330" y="250" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#3a9e6a" text-anchor="middle" font-weight="600">每个对应位置的值都一样 → 返回 True</text>
+<rect x="610" y="90" width="262" height="170" rx="14" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="626" y="116" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#2f3b47" text-anchor="start" font-weight="700">一对节点怎么比</text>
+<text x="626" y="146" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">都为空 → True</text>
+<text x="626" y="172" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">只有一个为空 → False</text>
+<text x="626" y="198" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">两边的值不同 → False</text>
+<text x="626" y="224" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">都一样 → 比左孩子，再比右孩子</text>
+<text x="48" y="296" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#647688" text-anchor="start" font-weight="400">每个位置只比一次 → 时间 O(n)；递归深度是树高，空间 O(h)，最坏 O(n)。</text>
+</svg>

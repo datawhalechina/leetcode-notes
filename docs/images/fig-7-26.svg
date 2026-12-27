@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="676" viewBox="0 0 920 676" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="674" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">零钱兑换：每个 dp[i] 都从左边 i−1、i−2、i−5 三个格子递推出来</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">coins = [1, 2, 5]，amount = 11；每种硬币无限个；dp[i] = 凑出金额 i 的最少硬币数，凑不出记 ∞</text>
+<rect x="44" y="94" width="832" height="258" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="66" y="124" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#2f3b47" text-anchor="start" font-weight="700">① 每个 dp[i] 都从左边 i−1、i−2、i−5 三处推出来（以 dp[11] 为例）</text>
+<text x="66" y="158" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#647688" text-anchor="start" font-weight="600">金额 i</text>
+<rect x="144" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="171.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="204" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="231.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">1</text>
+<rect x="264" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="291.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">2</text>
+<rect x="324" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="351.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">3</text>
+<rect x="384" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="411.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">4</text>
+<rect x="444" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="471.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">5</text>
+<rect x="504" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="531.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">6</text>
+<rect x="564" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="591.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">7</text>
+<rect x="624" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="651.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">8</text>
+<rect x="684" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="711.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">9</text>
+<rect x="744" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="771.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">10</text>
+<rect x="804" y="140" width="54" height="28" rx="8" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="831.0" y="158.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#9fb0bd" text-anchor="middle" font-weight="700">11</text>
+<text x="66" y="209" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#647688" text-anchor="start" font-weight="600">dp[i]</text>
+<rect x="144" y="180" width="54" height="46" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="171.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="204" y="180" width="54" height="46" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="231.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="264" y="180" width="54" height="46" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="291.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="324" y="180" width="54" height="46" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="351.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<rect x="384" y="180" width="54" height="46" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="411.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<rect x="444" y="180" width="54" height="46" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="471.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="504" y="180" width="54" height="46" rx="8" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="531.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#8a5a14" text-anchor="middle" font-weight="700">2</text>
+<rect x="564" y="180" width="54" height="46" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="591.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<rect x="624" y="180" width="54" height="46" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="651.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<rect x="684" y="180" width="54" height="46" rx="8" fill="#f1edfc" stroke="#7e68cc" stroke-width="1.5"/>
+<text x="711.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#7e68cc" text-anchor="middle" font-weight="700">3</text>
+<rect x="744" y="180" width="54" height="46" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="771.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#229c91" text-anchor="middle" font-weight="700">2</text>
+<rect x="804" y="180" width="54" height="46" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.5"/>
+<text x="831.0" y="208.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#3a9e6a" text-anchor="middle" font-weight="700">3</text>
+<path d="M531.0,230.0 Q674.0,274.0 809.14,232.35" fill="none" stroke="#c9882a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M817.0,230.0 L808.2,237.4 L805.5,228.8 Z" fill="#c9882a" stroke="#f7fafc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M711.0,230.0 Q771.0,260.0 823.50,233.52" fill="none" stroke="#7e68cc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M831.0,230.0 L823.5,238.8 L819.5,230.7 Z" fill="#7e68cc" stroke="#f7fafc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M771.0,230.0 Q808.0,250.0 837.60,233.60" fill="none" stroke="#229c91" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M845.0,230.0 L837.8,239.0 L833.5,231.1 Z" fill="#229c91" stroke="#f7fafc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="460" y="304" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.2" font-weight="700" text-anchor="middle" xml:space="preserve"><tspan fill="#3a9e6a" font-weight="700">dp[11]</tspan><tspan fill="#2f3b47" font-weight="700"> = 1 + min( </tspan><tspan fill="#229c91" font-weight="700">dp[10]</tspan><tspan fill="#2f3b47" font-weight="700"> , </tspan><tspan fill="#7e68cc" font-weight="700">dp[9]</tspan><tspan fill="#2f3b47" font-weight="700"> , </tspan><tspan fill="#c9882a" font-weight="700">dp[6]</tspan><tspan fill="#2f3b47" font-weight="700"> ) = 1 + min( </tspan><tspan fill="#229c91" font-weight="700">2</tspan><tspan fill="#2f3b47" font-weight="700"> , </tspan><tspan fill="#7e68cc" font-weight="700">3</tspan><tspan fill="#2f3b47" font-weight="700"> , </tspan><tspan fill="#c9882a" font-weight="700">2</tspan><tspan fill="#2f3b47" font-weight="700"> ) = </tspan><tspan fill="#3a9e6a" font-weight="700">3</tspan></text>
+<text x="460" y="330" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" font-weight="700" text-anchor="middle" xml:space="preserve"><tspan fill="#229c91" font-weight="700">取 1 元 → 看 dp[i−1]</tspan><tspan fill="#647688" font-weight="700">　　　</tspan><tspan fill="#7e68cc" font-weight="700">取 2 元 → 看 dp[i−2]</tspan><tspan fill="#647688" font-weight="700">　　　</tspan><tspan fill="#c9882a" font-weight="700">取 5 元 → 看 dp[i−5]</tspan></text>
+<rect x="44" y="364" width="832" height="204" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="66" y="394" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#2f3b47" text-anchor="start" font-weight="700">② 递推链：从 dp[0] = 0 出发，一枚硬币一枚硬币地推到 dp[11]</text>
+<rect x="68" y="408" width="112" height="58" rx="11" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.8"/>
+<text x="124.0" y="430" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#229c91" text-anchor="middle" font-weight="700">dp[0]</text>
+<text x="124.0" y="454" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="20.0" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<rect x="292" y="408" width="112" height="58" rx="11" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="348.0" y="430" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="middle" font-weight="700">dp[1]</text>
+<text x="348.0" y="454" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="20.0" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="516" y="408" width="112" height="58" rx="11" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="572.0" y="430" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="middle" font-weight="700">dp[6]</text>
+<text x="572.0" y="454" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="20.0" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<rect x="740" y="408" width="112" height="58" rx="11" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="796.0" y="430" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#3a9e6a" text-anchor="middle" font-weight="700">dp[11]</text>
+<text x="796.0" y="454" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="20.0" fill="#3a9e6a" text-anchor="middle" font-weight="700">3</text>
+<path d="M188,442 L284,442" fill="none" stroke="#229c91" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_t)"/>
+<text x="236.0" y="426" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#229c91" text-anchor="middle" font-weight="700">取 1 元</text>
+<path d="M412,442 L508,442" fill="none" stroke="#c9882a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<text x="460.0" y="426" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#c9882a" text-anchor="middle" font-weight="700">取 5 元</text>
+<path d="M636,442 L732,442" fill="none" stroke="#c9882a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<text x="684.0" y="426" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#c9882a" text-anchor="middle" font-weight="700">取 5 元</text>
+<text x="124.0" y="486" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#229c91" text-anchor="middle" font-weight="700">起点：0 枚</text>
+<text x="348.0" y="486" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.4" fill="#2f3b47" text-anchor="middle" font-weight="700">dp[1] = dp[0] + 1</text>
+<text x="572.0" y="486" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.4" fill="#2f3b47" text-anchor="middle" font-weight="700">dp[6] = dp[1] + 1</text>
+<text x="796.0" y="486" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.4" fill="#2f3b47" text-anchor="middle" font-weight="700">dp[11] = dp[6] + 1</text>
+<rect x="68" y="504" width="236" height="38" rx="10" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="186.0" y="527.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#3a9e6a" text-anchor="middle" font-weight="700">5 + 5 + 1 = 3 枚</text>
+
+<text x="322" y="528" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="600">箭头上的硬币拼起来：先 1 元、再 5 元、再 5 元；每走一步，硬币数 +1。</text>
+<text x="48" y="600" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" font-weight="400" xml:space="preserve"><tspan fill="#2f3b47" font-size="12.6" font-weight="700">转移：</tspan>对每个金额 i，试每一枚硬币 coin ≤ i：dp[i] = min(dp[i], dp[i−coin] + 1)；每个 i 算完再往后走。</text>
+<text x="48" y="624" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" font-weight="400" xml:space="preserve"><tspan fill="#2f3b47" font-size="12.6" font-weight="700">完全背包变形：</tspan>硬币是物品，重量 = 面额，每选一枚计 1 件；求的是凑满容量所需的最少件数。</text>
+<text x="48" y="648" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" font-weight="400" xml:space="preserve"><tspan fill="#2f3b47" font-size="12.6" font-weight="700">循环顺序：</tspan>外层枚举金额 i、内层枚举硬币；dp[i] 依赖更小的金额，属于正序完全背包。</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="454" viewBox="0 0 920 454" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="452" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">最长递增子序列：dp[i] = 以 nums[i] 结尾的最长递增子序列长度</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">nums = [10, 9, 2, 5, 3, 7, 101, 18]；每个数自己至少能组成长度 1 的子序列</text>
+<rect x="44" y="94" width="832" height="236" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="66" y="136" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#647688" text-anchor="start" font-weight="600">nums[i]</text>
+<text x="66" y="206" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#647688" text-anchor="start" font-weight="600">dp[i]</text>
+<rect x="136" y="114" width="64" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="168.0" y="139.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.4" fill="#2f3b47" text-anchor="middle" font-weight="700">10</text>
+<text x="168.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<rect x="214" y="114" width="64" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="246.0" y="139.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.4" fill="#2f3b47" text-anchor="middle" font-weight="700">9</text>
+<text x="246.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="292" y="114" width="64" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="324.0" y="139.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.4" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="324.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="370" y="114" width="64" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="402.0" y="139.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.4" fill="#2f3b47" text-anchor="middle" font-weight="700">5</text>
+<text x="402.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="448" y="114" width="64" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="480.0" y="139.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.4" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<text x="480.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">4</text>
+<rect x="526" y="114" width="64" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="558.0" y="139.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.4" fill="#2f3b47" text-anchor="middle" font-weight="700">7</text>
+<text x="558.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">5</text>
+<rect x="604" y="114" width="64" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="636.0" y="139.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.4" fill="#2f3b47" text-anchor="middle" font-weight="700">101</text>
+<text x="636.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">6</text>
+<rect x="682" y="114" width="64" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="714.0" y="139.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.4" fill="#2f3b47" text-anchor="middle" font-weight="700">18</text>
+<text x="714.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">7</text>
+<rect x="136" y="190" width="64" height="40" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="168.0" y="215.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="214" y="190" width="64" height="40" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="246.0" y="215.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="292" y="190" width="64" height="40" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="324.0" y="215.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="370" y="190" width="64" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="402.0" y="215.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<rect x="448" y="190" width="64" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.5"/>
+<text x="480.0" y="215.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#4aa7c2" text-anchor="middle" font-weight="700">2</text>
+<rect x="526" y="190" width="64" height="40" rx="8" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="558.0" y="215.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">3</text>
+<rect x="604" y="190" width="64" height="40" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.5"/>
+<text x="636.0" y="215.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#3a9e6a" text-anchor="middle" font-weight="700">4</text>
+<rect x="682" y="190" width="64" height="40" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.5"/>
+<text x="714.0" y="215.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#3a9e6a" text-anchor="middle" font-weight="700">4</text>
+<text x="136" y="268" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#c9882a" text-anchor="start" font-weight="600">dp[5] = 7：能接在 2 (dp=1)、5 (dp=2)、3 (dp=2) 后面 → max(dp[j]+1) = 3</text>
+<text x="136" y="296" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.6" fill="#647688" text-anchor="start" font-weight="400">答案不是 dp[n−1]：要对整个 dp 取 max = 4（例如 2 → 3 → 7 → 18）</text>
+<text x="48" y="384" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">转移：dp[i] = max(dp[j] + 1)，其中 j &lt; i 且 nums[j] &lt; nums[i]；找不到就保持 1。</text>
+<text x="48" y="408" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">为什么定义成「以 i 结尾」：只有知道结尾是谁，才能判断下一个数能不能接上去；「前 i 个」的定义没法记录结尾。</text>
+<text x="48" y="432" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">做法：对每个 i，回头扫所有 j &lt; i；时间 O(n²)，空间 O(n)。下一页用二分优化到 O(n log n) 的只是「求长度」。</text>
+</svg>

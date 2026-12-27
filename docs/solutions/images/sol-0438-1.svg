@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="478" viewBox="0 0 920 478" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="476" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">找到字符串中所有字母异位词：窗口长度固定为 len(p)，一格一格往右滑</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">s = "cbaebabacd"，p = "abc"</text>
+<text x="72" y="92" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#647688" text-anchor="start" font-weight="400">p = "abc" 的字符计数：a 1 个、b 1 个、c 1 个，窗口长度也是 3</text>
+<rect x="72" y="116" width="42" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="93.0" y="141.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">c</text>
+<rect x="118" y="116" width="42" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="139.0" y="141.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">b</text>
+<rect x="164" y="116" width="42" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="185.0" y="141.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="210" y="116" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="231.0" y="141.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">e</text>
+<rect x="256" y="116" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="277.0" y="141.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">b</text>
+<rect x="302" y="116" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="323.0" y="141.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">a</text>
+<rect x="348" y="116" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="369.0" y="141.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">b</text>
+<rect x="394" y="116" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="415.0" y="141.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">a</text>
+<rect x="440" y="116" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="461.0" y="141.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">c</text>
+<rect x="486" y="116" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="507.0" y="141.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">d</text>
+<text x="552" y="134" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.2" fill="#2f3b47" text-anchor="start" font-weight="600">窗口 s[0..2] = "cba"</text>
+<text x="552" y="160" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#3a9e6a" text-anchor="start" font-weight="600">{a:1, b:1, c:1} 和 p 一样 ✓</text>
+<rect x="552" y="172" width="108.8" height="26" rx="13.0" fill="#3a9e6a" stroke="#3a9e6a" stroke-width="0"/>
+<text x="606.4" y="189.025" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">记下起始索引 0</text>
+<rect x="72" y="212" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="93.0" y="237.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">c</text>
+<rect x="118" y="212" width="42" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="139.0" y="237.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">b</text>
+<rect x="164" y="212" width="42" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="185.0" y="237.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="210" y="212" width="42" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="231.0" y="237.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">e</text>
+<rect x="256" y="212" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="277.0" y="237.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">b</text>
+<rect x="302" y="212" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="323.0" y="237.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">a</text>
+<rect x="348" y="212" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="369.0" y="237.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">b</text>
+<rect x="394" y="212" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="415.0" y="237.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">a</text>
+<rect x="440" y="212" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="461.0" y="237.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">c</text>
+<rect x="486" y="212" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="507.0" y="237.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">d</text>
+<text x="552" y="230" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.2" fill="#2f3b47" text-anchor="start" font-weight="600">窗口 s[1..3] = "bae"</text>
+<text x="552" y="256" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#c9882a" text-anchor="start" font-weight="600">多了 e、少了 c，计数对不上 ✗</text>
+<rect x="72" y="308" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="93.0" y="333.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">c</text>
+<rect x="118" y="308" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="139.0" y="333.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">b</text>
+<rect x="164" y="308" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="185.0" y="333.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">a</text>
+<rect x="210" y="308" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="231.0" y="333.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">e</text>
+<rect x="256" y="308" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="277.0" y="333.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">b</text>
+<rect x="302" y="308" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="323.0" y="333.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">a</text>
+<rect x="348" y="308" width="42" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="369.0" y="333.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">b</text>
+<rect x="394" y="308" width="42" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="415.0" y="333.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="440" y="308" width="42" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="461.0" y="333.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">c</text>
+<rect x="486" y="308" width="42" height="40" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="507.0" y="333.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">d</text>
+<text x="552" y="326" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.2" fill="#2f3b47" text-anchor="start" font-weight="600">窗口 s[6..8] = "bac"</text>
+<text x="552" y="352" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#3a9e6a" text-anchor="start" font-weight="600">计数又和 p 一样 ✓</text>
+<rect x="552" y="364" width="108.8" height="26" rx="13.0" fill="#3a9e6a" stroke="#3a9e6a" stroke-width="0"/>
+<text x="606.4" y="381.025" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">记下起始索引 6</text>
+<text x="48" y="426" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.8" fill="#2f3b47" text-anchor="start" font-weight="550">中间几个窗口（aeb、eba、bab、aba）和最后一个 acd，计数都对不上，跳过。</text>
+<text x="48" y="452" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#647688" text-anchor="start" font-weight="400">每滑一格只需把新字符加 1、出去的字符减 1；用 valid 记「刚好对上」的字母种数，不用每次比 26 个字母。时间 O(n + m)。</text>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="630" viewBox="0 0 920 630" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="628" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">打家劫舍：dp[i] = 下标 0..i 的房间最大金额</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">相邻两间不能同时偷；每个 dp[i] 都做一次二选一：不偷看 dp[i−1]，偷看 dp[i−2] + nums[i]，取较大者</text>
+<rect x="44" y="94" width="832" height="168" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="66" y="124" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#2f3b47" text-anchor="start" font-weight="600">先看 nums 和填好的 dp 表：dp[i] = 只看前 i+1 间房能偷到的最大金额</text>
+<text x="66" y="163" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#647688" text-anchor="start" font-weight="600">金额 nums[i]</text>
+<text x="66" y="233" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#647688" text-anchor="start" font-weight="700">dp[i]</text>
+<rect x="152" y="136" width="78" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="191.0" y="161.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="17" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="191.0" y="197" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<rect x="254" y="136" width="78" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="293.0" y="161.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="17" fill="#2f3b47" text-anchor="middle" font-weight="700">7</text>
+<text x="293.0" y="197" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="356" y="136" width="78" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="395.0" y="161.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="17" fill="#2f3b47" text-anchor="middle" font-weight="700">9</text>
+<text x="395.0" y="197" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="458" y="136" width="78" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="497.0" y="161.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="17" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<text x="497.0" y="197" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="560" y="136" width="78" height="40" rx="8" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="599.0" y="161.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="17" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<text x="599.0" y="197" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#647688" text-anchor="middle" font-weight="400">4</text>
+<rect x="152" y="206" width="78" height="40" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="191.0" y="231.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="17" fill="#229c91" text-anchor="middle" font-weight="700">2</text>
+<rect x="254" y="206" width="78" height="40" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="293.0" y="231.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="17" fill="#229c91" text-anchor="middle" font-weight="700">7</text>
+<rect x="356" y="206" width="78" height="40" rx="8" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="395.0" y="231.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="17" fill="#8a5a14" text-anchor="middle" font-weight="700">11</text>
+<rect x="458" y="206" width="78" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.5"/>
+<text x="497.0" y="231.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="17" fill="#4aa7c2" text-anchor="middle" font-weight="700">11</text>
+<rect x="560" y="206" width="78" height="40" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.5"/>
+<text x="599.0" y="231.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="17" fill="#3a9e6a" text-anchor="middle" font-weight="700">12</text>
+<text x="664" y="152" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.3" fill="#2f3b47" text-anchor="start" font-weight="600">dp[i]：只看下标 0..i</text>
+<text x="664" y="174" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.3" fill="#2f3b47" text-anchor="start" font-weight="600">的房间，能偷到的最大金额</text>
+<text x="664" y="210" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#3a9e6a" text-anchor="start" font-weight="700">答案 = dp[4] = 12</text>
+<text x="664" y="234" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#647688" text-anchor="start" font-weight="400">（偷 0、2、4 三间）</text>
+<rect x="44" y="280" width="832" height="266" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="66" y="310" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#2f3b47" text-anchor="start" font-weight="700">dp[i] 怎么从表里算出来：两条路各给一个候选，取较大</text>
+<text x="64" y="388" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#2f3b47" text-anchor="start" font-weight="700">i = 2</text>
+<rect x="108.0" y="352.0" width="74" height="24" rx="12.0" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="145" y="367.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.8" fill="#8a5a14" text-anchor="middle" font-weight="700">偷第 2 间</text>
+<rect x="108.0" y="396.0" width="74" height="24" rx="12.0" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.4"/>
+<text x="145" y="411.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.8" fill="#4aa7c2" text-anchor="middle" font-weight="700">不偷第 2 间</text>
+<rect x="188" y="348" width="96" height="32" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="236.0" y="369" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#229c91" text-anchor="middle" font-weight="600">dp[0] = 2</text>
+<text x="295" y="369" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#9fb0bd" text-anchor="middle" font-weight="700">+</text>
+<rect x="306" y="348" width="96" height="32" rx="7" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.4"/>
+<text x="354.0" y="369" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#2f3b47" text-anchor="middle" font-weight="600">nums[2] = 9</text>
+<rect x="188" y="392" width="96" height="32" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="236.0" y="413" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#229c91" text-anchor="middle" font-weight="600">dp[1] = 7</text>
+<text x="420" y="369" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#9fb0bd" text-anchor="middle" font-weight="700">=</text>
+<rect x="436" y="348" width="58" height="32" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="465" y="370" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#8a5a14" text-anchor="middle" font-weight="700">11</text>
+<text x="420" y="413" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#9fb0bd" text-anchor="middle" font-weight="700">=</text>
+<rect x="436" y="392" width="58" height="32" rx="7" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.4"/>
+<text x="465" y="414" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#4aa7c2" text-anchor="middle" font-weight="700">7</text>
+<line x1="496" y1="364" x2="512" y2="364" stroke="#9fb0bd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="496" y1="408" x2="512" y2="408" stroke="#9fb0bd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="512" y1="364" x2="512" y2="408" stroke="#9fb0bd" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M512,386 L566,386" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="539" y="378" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="600">取大</text>
+<rect x="570" y="358" width="298" height="56" rx="11" fill="#fff5e6" stroke="#c9882a" stroke-width="1.7"/>
+<text x="719" y="386" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.2" fill="#8a5a14" text-anchor="middle" font-weight="700">dp[2] = max(7, 11) = 11</text>
+<text x="719" y="404" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#8a5a14" text-anchor="middle" font-weight="600">不偷得 7，偷得 2 + 9 = 11 → 选偷</text>
+<text x="64" y="482" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#2f3b47" text-anchor="start" font-weight="700">i = 4</text>
+<rect x="108.0" y="446.0" width="74" height="24" rx="12.0" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="145" y="461.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.8" fill="#8a5a14" text-anchor="middle" font-weight="700">偷第 4 间</text>
+<rect x="108.0" y="490.0" width="74" height="24" rx="12.0" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.4"/>
+<text x="145" y="505.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.8" fill="#4aa7c2" text-anchor="middle" font-weight="700">不偷第 4 间</text>
+<rect x="188" y="442" width="96" height="32" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="236.0" y="463" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#8a5a14" text-anchor="middle" font-weight="600">dp[2] = 11</text>
+<text x="295" y="463" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#9fb0bd" text-anchor="middle" font-weight="700">+</text>
+<rect x="306" y="442" width="96" height="32" rx="7" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.4"/>
+<text x="354.0" y="463" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#2f3b47" text-anchor="middle" font-weight="600">nums[4] = 1</text>
+<rect x="188" y="486" width="96" height="32" rx="7" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.4"/>
+<text x="236.0" y="507" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#4aa7c2" text-anchor="middle" font-weight="600">dp[3] = 11</text>
+<text x="420" y="463" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#9fb0bd" text-anchor="middle" font-weight="700">=</text>
+<rect x="436" y="442" width="58" height="32" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="465" y="464" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#8a5a14" text-anchor="middle" font-weight="700">12</text>
+<text x="420" y="507" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#9fb0bd" text-anchor="middle" font-weight="700">=</text>
+<rect x="436" y="486" width="58" height="32" rx="7" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.4"/>
+<text x="465" y="508" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#4aa7c2" text-anchor="middle" font-weight="700">11</text>
+<line x1="496" y1="458" x2="512" y2="458" stroke="#9fb0bd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="496" y1="502" x2="512" y2="502" stroke="#9fb0bd" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="512" y1="458" x2="512" y2="502" stroke="#9fb0bd" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M512,480 L566,480" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="539" y="472" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="600">取大</text>
+<rect x="570" y="452" width="298" height="56" rx="11" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.7"/>
+<text x="719" y="480" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.2" fill="#3a9e6a" text-anchor="middle" font-weight="700">dp[4] = max(11, 12) = 12</text>
+<text x="719" y="498" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#3a9e6a" text-anchor="middle" font-weight="600">不偷得 11，偷得 11 + 1 = 12 → 选偷（0、2、4）</text>
+<text x="48" y="578" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">初始化：dp[0] = nums[0]（只有一家，偷它），dp[1] = max(nums[0], nums[1])；从 i = 2 开始填。</text>
+<text x="48" y="602" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">也可以把 dp 开成 n+1 长，dp[i] 表示前 i 间房：dp[i] = max(dp[i−1], dp[i−2] + nums[i−1])，写起来更整齐。</text>
+</svg>

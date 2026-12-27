@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="338" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">单词搜索：从每个起点出发，向上下左右一格一格拼 word，走不通就回头</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">board 里按顺序找相邻的字母，同一个格子不能重复用；示例 word = "ABCCED" → True</text>
+<rect x="110" y="108" width="64" height="52" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="142.0" y="140.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">A</text>
+<circle cx="163" cy="119" r="10" fill="#c9882a"/>
+<text x="163" y="122.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<rect x="182" y="108" width="64" height="52" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="214.0" y="140.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">B</text>
+<circle cx="235" cy="119" r="10" fill="#c9882a"/>
+<text x="235" y="122.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<rect x="254" y="108" width="64" height="52" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="286.0" y="140.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">C</text>
+<circle cx="307" cy="119" r="10" fill="#c9882a"/>
+<text x="307" y="122.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<rect x="326" y="108" width="64" height="52" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="358.0" y="140.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">E</text>
+<rect x="110" y="168" width="64" height="52" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="142.0" y="200.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">S</text>
+<rect x="182" y="168" width="64" height="52" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="214.0" y="200.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">F</text>
+<rect x="254" y="168" width="64" height="52" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="286.0" y="200.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">C</text>
+<circle cx="307" cy="179" r="10" fill="#c9882a"/>
+<text x="307" y="182.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<rect x="326" y="168" width="64" height="52" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="358.0" y="200.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">S</text>
+<rect x="110" y="228" width="64" height="52" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="142.0" y="260.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">A</text>
+<rect x="182" y="228" width="64" height="52" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="214.0" y="260.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">D</text>
+<circle cx="235" cy="239" r="10" fill="#c9882a"/>
+<text x="235" y="242.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="700">6</text>
+<rect x="254" y="228" width="64" height="52" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="286.0" y="260.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">E</text>
+<circle cx="307" cy="239" r="10" fill="#c9882a"/>
+<text x="307" y="242.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="326" y="228" width="64" height="52" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="358.0" y="260.48" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="18" fill="#2f3b47" text-anchor="middle" font-weight="700">E</text>
+<rect x="440" y="94" width="436" height="190" rx="14" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="456" y="122" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="start" font-weight="400">做法：枚举每个和 word[0] 相同的格子作为起点，</text>
+<text x="456" y="148" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="start" font-weight="400">从它做 DFS，每一步向上下左右找一个没走过的、</text>
+<text x="456" y="174" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="start" font-weight="400">字母正好是 word[k] 的格子；走通了继续，</text>
+<text x="456" y="200" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="start" font-weight="400">走不通就退回上一步（回溯），换个方向再试。</text>
+<text x="456" y="226" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#3a9e6a" text-anchor="start" font-weight="600">图里：A→B→C→C→E→D 正好拼出 ABCCED → True</text>
+<text x="48" y="316" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#647688" text-anchor="start" font-weight="400">每个格子在一轮搜索里只能用一次：进去前标记，回来时恢复。时间约 O(m × n × 4^L)，额外空间 O(L)。</text>
+</svg>

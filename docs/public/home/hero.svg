@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#edf5ff"/>
+      <stop offset="0.55" stop-color="#f7fbff"/>
+      <stop offset="1" stop-color="#ebfdf4"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#bcd1f0"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="16" y="16" width="928" height="608" rx="40"/>
+    </clipPath>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1e3a8a" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+
+  <rect x="16" y="16" width="928" height="608" rx="40" fill="url(#bg)" stroke="#d8e6fa" stroke-width="2"/>
+  <g clip-path="url(#clip)">
+    <rect x="16" y="16" width="928" height="608" fill="url(#dots)" opacity="0.45"/>
+    <circle cx="190" cy="140" r="125" fill="#dbeafe" opacity="0.55"/>
+    <circle cx="810" cy="530" r="150" fill="#d1fae5" opacity="0.5"/>
+    <circle cx="500" cy="320" r="95" fill="#ede9fe" opacity="0.45"/>
+  </g>
+
+  <!-- 装饰星点 -->
+  <path d="M0,-11 C1.6,-3.4 3.4,-1.6 11,0 C3.4,1.6 1.6,3.4 0,11 C-1.6,3.4 -3.4,1.6 -11,0 C-3.4,-1.6 -1.6,-3.4 0,-11Z" transform="translate(456,120)" fill="#fbbf24"/>
+  <path d="M0,-8 C1.2,-2.5 2.5,-1.2 8,0 C2.5,1.2 1.2,2.5 0,8 C-1.2,2.5 -2.5,1.2 -8,0 C-2.5,-1.2 -1.2,-2.5 0,-8Z" transform="translate(844,308)" fill="#60a5fa"/>
+  <circle cx="450" cy="520" r="5" fill="#f472b6" opacity="0.8"/>
+  <circle cx="904" cy="176" r="6" fill="#fbbf24" opacity="0.8"/>
+
+  <!-- 卡片 A：二分查找 -->
+  <g transform="translate(58,170)" filter="url(#shadow)">
+    <rect width="396" height="316" rx="26" fill="#ffffff"/>
+    <text x="28" y="56" font-size="27" font-weight="700" fill="#0f172a">二分查找</text>
+    <rect x="252" y="26" width="118" height="36" rx="18" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+    <text x="311" y="50" text-anchor="middle" font-size="18" font-weight="700" fill="#047857" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">O(log n)</text>
+
+    <!-- 数组 -->
+    <g font-size="22" font-weight="700" text-anchor="middle">
+      <rect x="28" y="104" width="50" height="54" rx="11" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.8"/>
+      <text x="53" y="139" fill="#0369a1">3</text>
+      <rect x="90" y="104" width="50" height="54" rx="11" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.8"/>
+      <text x="115" y="139" fill="#0369a1">7</text>
+      <rect x="152" y="104" width="50" height="54" rx="11" fill="#ffedd5" stroke="#fb923c" stroke-width="3"/>
+      <text x="177" y="140" fill="#c2410c">9</text>
+      <rect x="214" y="104" width="50" height="54" rx="11" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.8"/>
+      <text x="239" y="139" fill="#64748b">12</text>
+      <rect x="276" y="104" width="50" height="54" rx="11" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.8"/>
+      <text x="301" y="139" fill="#64748b">15</text>
+      <rect x="338" y="104" width="50" height="54" rx="11" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.8"/>
+      <text x="363" y="139" fill="#64748b">21</text>
+    </g>
+
+    <!-- 指针 -->
+    <g>
+      <polygon points="47,190 59,190 53,180" fill="#0284c7"/>
+      <text x="53" y="212" text-anchor="middle" font-size="18" font-weight="700" fill="#0284c7">left</text>
+      <polygon points="171,190 183,190 177,180" fill="#ea580c"/>
+      <text x="177" y="212" text-anchor="middle" font-size="18" font-weight="700" fill="#ea580c">mid</text>
+      <polygon points="357,190 369,190 363,180" fill="#64748b"/>
+      <text x="363" y="212" text-anchor="middle" font-size="18" font-weight="700" fill="#64748b">right</text>
+    </g>
+
+    <!-- 每次砍一半 -->
+    <rect x="28" y="246" width="340" height="12" rx="6" fill="#e2e8f0"/>
+    <rect x="28" y="246" width="170" height="12" rx="6" fill="#fb923c"/>
+    <text x="28" y="292" font-size="19" font-weight="600" fill="#475569">每次比较，砍掉一半</text>
+  </g>
+
+  <!-- AC 徽章 -->
+  <g transform="translate(112,128) rotate(-12)" filter="url(#shadow)">
+    <circle r="45" fill="url(#ac)" stroke="#ffffff" stroke-width="5"/>
+    <circle r="36" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2.5" stroke-dasharray="4 5"/>
+    <text y="12" text-anchor="middle" font-size="32" font-weight="800" fill="#ffffff" letter-spacing="1">AC</text>
+  </g>
+
+  <!-- 卡片 B：二叉树 -->
+  <g transform="translate(492,64) rotate(2 188 118)" filter="url(#shadow)">
+    <rect width="376" height="236" rx="24" fill="#ffffff"/>
+    <text x="26" y="51" font-size="25" font-weight="700" fill="#0f172a">二叉树</text>
+    <rect x="252" y="22" width="100" height="34" rx="17" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.5"/>
+    <text x="302" y="45" text-anchor="middle" font-size="16" font-weight="700" fill="#6d28d9">四种遍历</text>
+
+    <g stroke="#cbd5e1" stroke-width="3.5" stroke-linecap="round">
+      <line x1="188" y1="112" x2="124" y2="140"/>
+      <line x1="188" y1="112" x2="252" y2="140"/>
+      <line x1="124" y1="164" x2="88" y2="190"/>
+      <line x1="124" y1="164" x2="160" y2="190"/>
+      <line x1="252" y1="164" x2="216" y2="190"/>
+      <line x1="252" y1="164" x2="288" y2="190"/>
+    </g>
+
+    <g text-anchor="middle" font-weight="700">
+      <circle cx="188" cy="96" r="19" fill="#2563eb"/>
+      <text x="188" y="103" font-size="18" fill="#ffffff">8</text>
+      <circle cx="124" cy="150" r="19" fill="#0ea5e9"/>
+      <text x="124" y="157" font-size="18" fill="#ffffff">3</text>
+      <circle cx="252" cy="150" r="19" fill="#f97316"/>
+      <text x="252" y="156" font-size="15" fill="#ffffff">10</text>
+
+      <circle cx="88" cy="198" r="17" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="2"/>
+      <text x="88" y="204" font-size="16" fill="#0369a1">1</text>
+      <circle cx="160" cy="198" r="17" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="2"/>
+      <text x="160" y="204" font-size="16" fill="#0369a1">6</text>
+      <circle cx="216" cy="198" r="17" fill="#ffedd5" stroke="#fdba74" stroke-width="2"/>
+      <text x="216" y="204" font-size="16" fill="#c2410c">9</text>
+      <circle cx="288" cy="198" r="17" fill="#ffedd5" stroke="#fdba74" stroke-width="2"/>
+      <text x="288" y="203" font-size="14" fill="#c2410c">14</text>
+    </g>
+  </g>
+
+  <!-- 卡片 C：图论 -->
+  <g transform="translate(486,334) rotate(-2 198 128)" filter="url(#shadow)">
+    <rect width="396" height="256" rx="24" fill="#ffffff"/>
+    <text x="26" y="51" font-size="25" font-weight="700" fill="#0f172a">图论</text>
+    <rect x="208" y="22" width="162" height="34" rx="17" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+    <text x="289" y="45" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4ed8">DFS · BFS · 并查集</text>
+
+    <!-- 普通边 -->
+    <g stroke="#cbd5e1" stroke-width="3.2" stroke-linecap="round">
+      <line x1="56" y1="124" x2="146" y2="88"/>
+      <line x1="146" y1="88" x2="240" y2="120"/>
+      <line x1="240" y1="120" x2="326" y2="92"/>
+      <line x1="56" y1="124" x2="118" y2="196"/>
+      <line x1="118" y1="196" x2="268" y2="196"/>
+      <line x1="268" y1="196" x2="240" y2="120"/>
+      <line x1="146" y1="88" x2="118" y2="196"/>
+      <line x1="268" y1="196" x2="326" y2="92"/>
+    </g>
+
+    <!-- 高亮路径 -->
+    <g stroke-linecap="round" fill="none">
+      <path d="M56,124 L146,88 L240,120 L326,92" stroke="#fed7aa" stroke-width="12" opacity="0.85"/>
+      <path d="M56,124 L146,88 L240,120 L326,92" stroke="#f97316" stroke-width="4.5"/>
+    </g>
+
+    <g text-anchor="middle" font-weight="700">
+      <circle cx="56" cy="124" r="20" fill="#14b8a6"/>
+      <text x="56" y="131" font-size="18" fill="#ffffff">0</text>
+      <circle cx="146" cy="88" r="20" fill="#ffffff" stroke="#fb923c" stroke-width="3"/>
+      <text x="146" y="95" font-size="17" fill="#c2410c">1</text>
+      <circle cx="240" cy="120" r="20" fill="#ffffff" stroke="#fb923c" stroke-width="3"/>
+      <text x="240" y="127" font-size="17" fill="#c2410c">2</text>
+      <circle cx="326" cy="92" r="20" fill="#f97316"/>
+      <text x="326" y="99" font-size="17" fill="#ffffff">3</text>
+      <circle cx="118" cy="196" r="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2.5"/>
+      <text x="118" y="203" font-size="17" fill="#64748b">4</text>
+      <circle cx="268" cy="196" r="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2.5"/>
+      <text x="268" y="203" font-size="17" fill="#64748b">5</text>
+    </g>
+
+    <text x="26" y="240" font-size="16" font-weight="600" fill="#64748b">一张图，从起点走遍每个点</text>
+  </g>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="406" viewBox="0 0 920 406" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="404" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">栈：像一摞开口朝上的盘子，只从最上面放进去、从最上面拿出来（后进先出）</text>
+<rect x="44" y="66" width="404" height="264" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<rect x="472" y="66" width="404" height="264" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="64" y="96" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="start" font-weight="700">① 依次 push：都从上面压进去</text>
+<text x="492" y="96" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#c9882a" text-anchor="start" font-weight="700">② 依次 pop：都从上面拿出来</text>
+<text x="104" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#c9882a" text-anchor="middle" font-weight="700">push 3</text>
+<path d="M104,134 L104,178" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M62.0,190 L62.0,290 Q62.0,300 72.0,300 L136.0,300 Q146.0,300 146.0,290 L146.0,190 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62.0,190 L62.0,290 Q62.0,300 72.0,300 L136.0,300 Q146.0,300 146.0,290 L146.0,190" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="69.0" y="266" width="70" height="28" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="104" y="284.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#8a5a14" text-anchor="middle" font-weight="700">3</text>
+<rect x="69.0" y="233" width="70" height="28" rx="7" fill="#fbfdfe" stroke="#cddae5" stroke-width="1.3" stroke-dasharray="4 4"/>
+<rect x="69.0" y="200" width="70" height="28" rx="7" fill="#fbfdfe" stroke="#cddae5" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="246" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#c9882a" text-anchor="middle" font-weight="700">push 7</text>
+<path d="M246,134 L246,178" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M204.0,190 L204.0,290 Q204.0,300 214.0,300 L278.0,300 Q288.0,300 288.0,290 L288.0,190 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M204.0,190 L204.0,290 Q204.0,300 214.0,300 L278.0,300 Q288.0,300 288.0,290 L288.0,190" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="211.0" y="266" width="70" height="28" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="246" y="284.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<rect x="211.0" y="233" width="70" height="28" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="246" y="251.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#8a5a14" text-anchor="middle" font-weight="700">7</text>
+<rect x="211.0" y="200" width="70" height="28" rx="7" fill="#fbfdfe" stroke="#cddae5" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="388" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#c9882a" text-anchor="middle" font-weight="700">push 1</text>
+<path d="M388,134 L388,178" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M346.0,190 L346.0,290 Q346.0,300 356.0,300 L420.0,300 Q430.0,300 430.0,290 L430.0,190 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M346.0,190 L346.0,290 Q346.0,300 356.0,300 L420.0,300 Q430.0,300 430.0,290 L430.0,190" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="353.0" y="266" width="70" height="28" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="388" y="284.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<rect x="353.0" y="233" width="70" height="28" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="388" y="251.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="middle" font-weight="700">7</text>
+<rect x="353.0" y="200" width="70" height="28" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="388" y="218.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<text x="532" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#c9882a" text-anchor="middle" font-weight="700">先出 1</text>
+<rect x="498" y="136" width="68" height="28" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="532" y="154.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<path d="M532,188 L532,168" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M490.0,190 L490.0,290 Q490.0,300 500.0,300 L564.0,300 Q574.0,300 574.0,290 L574.0,190 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490.0,190 L490.0,290 Q490.0,300 500.0,300 L564.0,300 Q574.0,300 574.0,290 L574.0,190" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="497.0" y="266" width="70" height="28" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="532" y="284.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<rect x="497.0" y="233" width="70" height="28" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="532" y="251.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="middle" font-weight="700">7</text>
+<rect x="497.0" y="200" width="70" height="28" rx="7" fill="#fbfdfe" stroke="#cddae5" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="674" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#c9882a" text-anchor="middle" font-weight="700">再出 7</text>
+<rect x="640" y="136" width="68" height="28" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="674" y="154.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#8a5a14" text-anchor="middle" font-weight="700">7</text>
+<path d="M674,188 L674,168" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M632.0,190 L632.0,290 Q632.0,300 642.0,300 L706.0,300 Q716.0,300 716.0,290 L716.0,190 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M632.0,190 L632.0,290 Q632.0,300 642.0,300 L706.0,300 Q716.0,300 716.0,290 L716.0,190" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="639.0" y="266" width="70" height="28" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="674" y="284.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<rect x="639.0" y="233" width="70" height="28" rx="7" fill="#fbfdfe" stroke="#cddae5" stroke-width="1.3" stroke-dasharray="4 4"/>
+<rect x="639.0" y="200" width="70" height="28" rx="7" fill="#fbfdfe" stroke="#cddae5" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="816" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#c9882a" text-anchor="middle" font-weight="700">最后出 3</text>
+<rect x="782" y="136" width="68" height="28" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="816" y="154.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#8a5a14" text-anchor="middle" font-weight="700">3</text>
+<path d="M816,188 L816,168" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M774.0,190 L774.0,290 Q774.0,300 784.0,300 L848.0,300 Q858.0,300 858.0,290 L858.0,190 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M774.0,190 L774.0,290 Q774.0,300 784.0,300 L848.0,300 Q858.0,300 858.0,290 L858.0,190" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="781.0" y="266" width="70" height="28" rx="7" fill="#fbfdfe" stroke="#cddae5" stroke-width="1.3" stroke-dasharray="4 4"/>
+<rect x="781.0" y="233" width="70" height="28" rx="7" fill="#fbfdfe" stroke="#cddae5" stroke-width="1.3" stroke-dasharray="4 4"/>
+<rect x="781.0" y="200" width="70" height="28" rx="7" fill="#fbfdfe" stroke="#cddae5" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="48" y="358" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#2f3b47" text-anchor="start" font-weight="400">开口朝上 = 栈顶 top：元素只从上面进、只从上面出；底部封死 = 栈底 bottom，中间的元素碰不到。</text>
+<text x="48" y="384" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.3" fill="#c9882a" text-anchor="start" font-weight="700">后进先出（LIFO）：最后压进去的 1 最先被拿出，最先压进去的 3 最后才出来。</text>
+</svg>

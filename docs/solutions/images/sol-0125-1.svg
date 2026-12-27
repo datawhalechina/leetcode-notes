@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="342" viewBox="0 0 920 342" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="340" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">验证回文串：只留字母和数字，再两头往中间比</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">s = "A man, a plan, a canal: Panama" → 去掉符号、变小写后是回文</text>
+<rect x="71.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="83.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">A</text>
+<rect x="97.0" y="98" width="24" height="30" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="109.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#9aa9b6" text-anchor="middle" font-weight="700">·</text>
+<rect x="123.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="135.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">m</text>
+<rect x="149.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="161.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="175.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="187.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">n</text>
+<rect x="201.0" y="98" width="24" height="30" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="213.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#9aa9b6" text-anchor="middle" font-weight="700">,</text>
+<rect x="227.0" y="98" width="24" height="30" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="239.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#9aa9b6" text-anchor="middle" font-weight="700">·</text>
+<rect x="253.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="265.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="279.0" y="98" width="24" height="30" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="291.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#9aa9b6" text-anchor="middle" font-weight="700">·</text>
+<rect x="305.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="317.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">p</text>
+<rect x="331.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="343.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">l</text>
+<rect x="357.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="369.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="383.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="395.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">n</text>
+<rect x="409.0" y="98" width="24" height="30" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="421.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#9aa9b6" text-anchor="middle" font-weight="700">,</text>
+<rect x="435.0" y="98" width="24" height="30" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="447.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#9aa9b6" text-anchor="middle" font-weight="700">·</text>
+<rect x="461.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="473.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="487.0" y="98" width="24" height="30" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="499.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#9aa9b6" text-anchor="middle" font-weight="700">·</text>
+<rect x="513.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="525.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">c</text>
+<rect x="539.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="551.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="565.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="577.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">n</text>
+<rect x="591.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="603.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="617.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="629.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">l</text>
+<rect x="643.0" y="98" width="24" height="30" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="655.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#9aa9b6" text-anchor="middle" font-weight="700">:</text>
+<rect x="669.0" y="98" width="24" height="30" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="681.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#9aa9b6" text-anchor="middle" font-weight="700">·</text>
+<rect x="695.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="707.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">P</text>
+<rect x="721.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="733.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="747.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="759.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">n</text>
+<rect x="773.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="785.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="799.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="811.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">m</text>
+<rect x="825.0" y="98" width="24" height="30" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="837.0" y="117.32" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<text x="48" y="160" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#647688" text-anchor="start" font-weight="400">只留下字母和数字，并统一转成小写：</text>
+<rect x="115.0" y="186" width="30" height="34" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="130.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="148.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="163.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">m</text>
+<rect x="181.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="196.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="214.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="229.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">n</text>
+<rect x="247.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="262.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="280.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="295.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">p</text>
+<rect x="313.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="328.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">l</text>
+<rect x="346.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="361.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="379.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="394.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">n</text>
+<rect x="412.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="427.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="445.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="460.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">c</text>
+<rect x="478.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="493.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="511.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="526.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">n</text>
+<rect x="544.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="559.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="577.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="592.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">l</text>
+<rect x="610.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="625.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">p</text>
+<rect x="643.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="658.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="676.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="691.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">n</text>
+<rect x="709.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="724.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<rect x="742.0" y="186" width="30" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="757.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">m</text>
+<rect x="775.0" y="186" width="30" height="34" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="790.0" y="208.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<path d="M125.5,222 L134.5,222 L130.0,229 Z" fill="#4aa7c2"/>
+<rect x="108.4" y="228" width="43.2" height="20" rx="10" fill="#4aa7c2" stroke="#4aa7c2" stroke-width="0"/>
+<text x="130.0" y="242" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">left</text>
+<path d="M785.5,222 L794.5,222 L790.0,229 Z" fill="#dd6161"/>
+<rect x="765.0" y="228" width="50.0" height="20" rx="10" fill="#dd6161" stroke="#dd6161" stroke-width="0"/>
+<text x="790.0" y="242" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.5" fill="#ffffff" text-anchor="middle" font-weight="700">right</text>
+<text x="48" y="292" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#2f3b47" text-anchor="start" font-weight="550">left 和 right 从两头出发：不是字母数字就跳过；都是字母数字就都转小写再比，不一样直接返回 False。</text>
+<text x="48" y="318" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#647688" text-anchor="start" font-weight="400">全部比完都相等就是回文。每个字符最多被看两次 → 时间 O(n)，只用了两个指针，空间 O(1)。</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="338" viewBox="0 0 920 338" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="336" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">窗口里放一本账：进一个 +1，出一个 −1</text>
+<rect x="44" y="92" width="420" height="168" rx="16" fill="#eef9f7" stroke="#c9ece7" stroke-width="1.5"/>
+<text x="64" y="120" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#229c91" text-anchor="start" font-weight="700">窗口（两个指针圈出来的那一段）</text>
+<rect x="86" y="142" width="72" height="48" rx="8" fill="#ffffff" stroke="#bfe7e2" stroke-width="1.5"/><text x="122.0" y="172.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="19" fill="#2f3b47" text-anchor="middle" font-weight="700">b</text><rect x="170" y="142" width="72" height="48" rx="8" fill="#ffffff" stroke="#bfe7e2" stroke-width="1.5"/><text x="206.0" y="172.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="19" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text><rect x="254" y="142" width="72" height="48" rx="8" fill="#ffffff" stroke="#bfe7e2" stroke-width="1.5"/><text x="290.0" y="172.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="19" fill="#2f3b47" text-anchor="middle" font-weight="700">n</text><rect x="338" y="142" width="72" height="48" rx="8" fill="#ffffff" stroke="#bfe7e2" stroke-width="1.5"/><text x="374.0" y="172.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="19" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<path d="M86,228 L330,228" fill="none" stroke="#c9882a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<text x="340" y="232" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#c9882a" text-anchor="start" font-weight="600">right 进 →</text>
+<path d="M330,208 L86,208" fill="none" stroke="#4aa7c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_b)"/>
+<text x="76" y="232" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#4aa7c2" text-anchor="end" font-weight="600">← left 出</text>
+<rect x="492" y="92" width="384" height="168" rx="16" fill="#fff9ee" stroke="#f6dfc0" stroke-width="1.5"/>
+<text x="512" y="120" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#c9882a" text-anchor="start" font-weight="700">账本：每个字符出现了几次</text>
+<rect x="512" y="138" width="76" height="62" rx="10" fill="#ffffff" stroke="#f6dfc0" stroke-width="1.4"/>
+<text x="550" y="162" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">「a」</text>
+<text x="550" y="188" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#c9882a" text-anchor="middle" font-weight="700">2 次</text>
+<rect x="600" y="138" width="76" height="62" rx="10" fill="#ffffff" stroke="#f6dfc0" stroke-width="1.4"/>
+<text x="638" y="162" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">「b」</text>
+<text x="638" y="188" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#c9882a" text-anchor="middle" font-weight="700">1 次</text>
+<rect x="688" y="138" width="76" height="62" rx="10" fill="#ffffff" stroke="#f6dfc0" stroke-width="1.4"/>
+<text x="726" y="162" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">「n」</text>
+<text x="726" y="188" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#c9882a" text-anchor="middle" font-weight="700">1 次</text>
+<rect x="776" y="138" width="76" height="62" rx="10" fill="#ffffff" stroke="#f6dfc0" stroke-width="1.4"/>
+<text x="814" y="162" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">「c」</text>
+<text x="814" y="188" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#a8b6c3" text-anchor="middle" font-weight="700">0 次</text>
+<text x="512" y="236" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#2f3b47" text-anchor="start" font-weight="400">进一个：对应字符 +1　出一个：对应字符 −1</text>
+<text x="48" y="292" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#2f3b47" text-anchor="start" font-weight="600">窗口每动一下，只改账本里的一两格 —— 不用重新数整个窗口。</text>
+<text x="48" y="318" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">判断「窗口合法吗」就看账本：有没有哪个计数超了？还是所有计数都正好满足条件？</text>
+</svg>

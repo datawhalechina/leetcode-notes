@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="448" viewBox="0 0 920 448" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="446" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">两数之和 II：头尾两个指针，和大了右边退，和小了左边进</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">numbers = [2, 7, 11, 15]，target = 9（返回的下标从 1 开始）</text>
+<rect x="96" y="112" width="62" height="42" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="127.0" y="138.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="127.0" y="170" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<rect x="168" y="112" width="62" height="42" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="199.0" y="138.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">7</text>
+<text x="199.0" y="170" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="240" y="112" width="62" height="42" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="271.0" y="138.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">11</text>
+<text x="271.0" y="170" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="312" y="112" width="62" height="42" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="343.0" y="138.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">15</text>
+<text x="343.0" y="170" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="105.4" y="82" width="43.2" height="20" rx="10" fill="#4aa7c2" stroke="#4aa7c2" stroke-width="0"/>
+<text x="127.0" y="96" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">left</text>
+<path d="M122.5,103 L131.5,103 L127.0,110 Z" fill="#4aa7c2"/>
+<rect x="318.0" y="82" width="50.0" height="20" rx="10" fill="#dd6161" stroke="#dd6161" stroke-width="0"/>
+<text x="343.0" y="96" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">right</text>
+<path d="M338.5,103 L347.5,103 L343.0,110 Z" fill="#dd6161"/>
+<text x="420" y="138" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.8" fill="#2f3b47" text-anchor="start" font-weight="400">2 + 15 = 17 &gt; 9 → right 左移</text>
+<rect x="96" y="202" width="62" height="42" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="127.0" y="228.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="127.0" y="260" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<rect x="168" y="202" width="62" height="42" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="199.0" y="228.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">7</text>
+<text x="199.0" y="260" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="240" y="202" width="62" height="42" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="271.0" y="228.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">11</text>
+<text x="271.0" y="260" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="312" y="202" width="62" height="42" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="343.0" y="228.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#9aa9b6" text-anchor="middle" font-weight="700">15</text>
+<text x="343.0" y="260" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="105.4" y="172" width="43.2" height="20" rx="10" fill="#4aa7c2" stroke="#4aa7c2" stroke-width="0"/>
+<text x="127.0" y="186" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">left</text>
+<path d="M122.5,193 L131.5,193 L127.0,200 Z" fill="#4aa7c2"/>
+<rect x="246.0" y="172" width="50.0" height="20" rx="10" fill="#dd6161" stroke="#dd6161" stroke-width="0"/>
+<text x="271.0" y="186" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">right</text>
+<path d="M266.5,193 L275.5,193 L271.0,200 Z" fill="#dd6161"/>
+<text x="420" y="228" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.8" fill="#2f3b47" text-anchor="start" font-weight="400">2 + 11 = 13 &gt; 9 → right 左移</text>
+<rect x="96" y="292" width="62" height="42" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="127.0" y="318.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="127.0" y="350" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<rect x="168" y="292" width="62" height="42" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="199.0" y="318.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">7</text>
+<text x="199.0" y="350" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="240" y="292" width="62" height="42" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="271.0" y="318.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#9aa9b6" text-anchor="middle" font-weight="700">11</text>
+<text x="271.0" y="350" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="312" y="292" width="62" height="42" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="343.0" y="318.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#9aa9b6" text-anchor="middle" font-weight="700">15</text>
+<text x="343.0" y="350" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="105.4" y="262" width="43.2" height="20" rx="10" fill="#4aa7c2" stroke="#4aa7c2" stroke-width="0"/>
+<text x="127.0" y="276" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">left</text>
+<path d="M122.5,283 L131.5,283 L127.0,290 Z" fill="#4aa7c2"/>
+<rect x="174.0" y="262" width="50.0" height="20" rx="10" fill="#dd6161" stroke="#dd6161" stroke-width="0"/>
+<text x="199.0" y="276" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">right</text>
+<path d="M194.5,283 L203.5,283 L199.0,290 Z" fill="#dd6161"/>
+<text x="420" y="318" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.8" fill="#3a9e6a" text-anchor="start" font-weight="700">2 + 7 = 9 ✓　找到了，返回 [1, 2]</text>
+<rect x="96" y="352" width="281.32" height="30" rx="15.0" fill="#3a9e6a" stroke="#3a9e6a" stroke-width="0"/>
+<text x="236.66" y="371.27" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#ffffff" text-anchor="middle" font-weight="700">返回 [left + 1, right + 1] = [1, 2]</text>
+<text x="48" y="400" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.8" fill="#2f3b47" text-anchor="start" font-weight="550">为什么能扔：right 和当前最小的 left 相加都超了，那它和谁加都超；</text>
+<text x="48" y="426" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#647688" text-anchor="start" font-weight="400">反过来，left 和当前最大的 right 相加都不够，那它和谁加都不够。两个指针一共走 n 步 → 时间 O(n)，空间 O(1)。</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="414" viewBox="0 0 920 414" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="412" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="60" y="36" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18" fill="#2f3b47" text-anchor="start" font-weight="700">提交之后，最常见的 5 种结果</text>
+<text x="60" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="700">结果</text>
+<text x="266" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="700">什么意思</text>
+<text x="602" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="700">怎么办</text>
+<line x1="48" y1="76" x2="874" y2="76" stroke="#dfe8ef" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="44" y="84" width="832" height="48" rx="8" fill="#fafcfd"/>
+<rect x="50" y="90" width="186" height="34" rx="17.0" fill="#3a9e6a"/><text x="143.0" y="111.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">通过 AC</text>
+<text x="266" y="112" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="start" font-weight="400">输出和标准答案一致</text>
+<text x="602" y="112" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#647688" text-anchor="start" font-weight="400">对比题解写法，总结更优思路</text>
+<rect x="50" y="148" width="186" height="34" rx="17.0" fill="#dd6161"/><text x="143.0" y="169.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">解答错误 WA</text>
+<text x="266" y="170" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="start" font-weight="400">输出结果和预期不一样</text>
+<text x="602" y="170" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#647688" text-anchor="start" font-weight="400">用示例一步步打草稿，检查边界</text>
+<rect x="44" y="200" width="832" height="48" rx="8" fill="#fafcfd"/>
+<rect x="50" y="206" width="186" height="34" rx="17.0" fill="#c9882a"/><text x="143.0" y="227.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#5b3a12" text-anchor="middle" font-weight="700">编译错误 CE</text>
+<text x="266" y="228" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="start" font-weight="400">代码有语法错误，没跑起来</text>
+<text x="602" y="228" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#647688" text-anchor="start" font-weight="400">看报错行号和提示，改拼写 / 缩进 / 括号</text>
+<rect x="50" y="264" width="186" height="34" rx="17.0" fill="#7e68cc"/><text x="143.0" y="285.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">超出时间 TLE</text>
+<text x="266" y="286" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="start" font-weight="400">算法太慢，时间用完</text>
+<text x="602" y="286" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#647688" text-anchor="start" font-weight="400">想更快的做法，如 O(n) 或 O(n log n)</text>
+<rect x="44" y="316" width="832" height="48" rx="8" fill="#fafcfd"/>
+<rect x="50" y="322" width="186" height="34" rx="17.0" fill="#4aa7c2"/><text x="143.0" y="343.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#1e4a5a" text-anchor="middle" font-weight="700">超出内存 MLE</text>
+<text x="266" y="344" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="start" font-weight="400">占用的内存太多</text>
+<text x="602" y="344" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#647688" text-anchor="start" font-weight="400">少开数组，用完就释放</text>
+<text x="60" y="396" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">口诀：WA 查边界，CE 查语法，TLE 换思路，MLE 省空间。</text>
+</svg>

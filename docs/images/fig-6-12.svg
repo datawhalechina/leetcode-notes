@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="504" viewBox="0 0 920 504" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="502" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">斐波那契的递归树：同一个子问题被翻来覆去算了很多遍</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">fib(n) = fib(n − 1) + fib(n − 2)，基线 fib(0) = 0、fib(1) = 1</text>
+<line x1="132.3" y1="314.9" x2="111.7" y2="337.1" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="163.7" y1="314.9" x2="184.3" y2="337.1" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="184.3" y1="258.9" x2="163.7" y2="281.1" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="220.3" y1="252.9" x2="283.7" y2="287.1" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="444.3" y1="258.9" x2="423.7" y2="281.1" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="475.7" y1="258.9" x2="496.3" y2="281.1" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="283.7" y1="196.9" x2="220.3" y2="231.1" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="325.6" y1="193.8" x2="438.4" y2="234.2" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="652.3" y1="258.9" x2="631.7" y2="281.1" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="683.7" y1="258.9" x2="704.3" y2="281.1" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="704.3" y1="202.9" x2="683.7" y2="225.1" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="740.3" y1="196.9" x2="803.7" y2="231.1" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="438.4" y1="137.8" x2="325.6" y2="178.2" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="482.5" y1="134.8" x2="697.5" y2="181.2" stroke="#c4b6a6" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="96.0" cy="354" r="21" fill="#fddcd4" stroke="#d97a6a" stroke-width="1.8"/>
+<text x="96.0" y="357.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7c3428" text-anchor="middle" font-weight="700">fib(1)</text>
+<circle cx="200.0" cy="354" r="21" fill="#ffe7c7" stroke="#dd9a3f" stroke-width="1.8"/>
+<text x="200.0" y="357.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7a4a0c" text-anchor="middle" font-weight="700">fib(0)</text>
+<circle cx="148.0" cy="298" r="21" fill="#ffe7c7" stroke="#dd9a3f" stroke-width="1.8"/>
+<text x="148.0" y="301.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7a4a0c" text-anchor="middle" font-weight="700">fib(2)</text>
+<circle cx="304.0" cy="298" r="21" fill="#fddcd4" stroke="#d97a6a" stroke-width="1.8"/>
+<text x="304.0" y="301.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7c3428" text-anchor="middle" font-weight="700">fib(1)</text>
+<circle cx="200.0" cy="242" r="21" fill="#fff9e6" stroke="#d6ab4e" stroke-width="1.8"/>
+<text x="200.0" y="245.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7d5a16" text-anchor="middle" font-weight="700">fib(3)</text>
+<circle cx="408.0" cy="298" r="21" fill="#fddcd4" stroke="#d97a6a" stroke-width="1.8"/>
+<text x="408.0" y="301.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7c3428" text-anchor="middle" font-weight="700">fib(1)</text>
+<circle cx="512.0" cy="298" r="21" fill="#ffe7c7" stroke="#dd9a3f" stroke-width="1.8"/>
+<text x="512.0" y="301.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7a4a0c" text-anchor="middle" font-weight="700">fib(0)</text>
+<circle cx="460.0" cy="242" r="21" fill="#ffe7c7" stroke="#dd9a3f" stroke-width="1.8"/>
+<text x="460.0" y="245.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7a4a0c" text-anchor="middle" font-weight="700">fib(2)</text>
+<circle cx="304.0" cy="186" r="21" fill="#ffffff" stroke="#9db9c9" stroke-width="1.8"/>
+<text x="304.0" y="189.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#2f3b47" text-anchor="middle" font-weight="700">fib(4)</text>
+<circle cx="616.0" cy="298" r="21" fill="#fddcd4" stroke="#d97a6a" stroke-width="1.8"/>
+<text x="616.0" y="301.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7c3428" text-anchor="middle" font-weight="700">fib(1)</text>
+<circle cx="720.0" cy="298" r="21" fill="#ffe7c7" stroke="#dd9a3f" stroke-width="1.8"/>
+<text x="720.0" y="301.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7a4a0c" text-anchor="middle" font-weight="700">fib(0)</text>
+<circle cx="668.0" cy="242" r="21" fill="#ffe7c7" stroke="#dd9a3f" stroke-width="1.8"/>
+<text x="668.0" y="245.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7a4a0c" text-anchor="middle" font-weight="700">fib(2)</text>
+<circle cx="824.0" cy="242" r="21" fill="#fddcd4" stroke="#d97a6a" stroke-width="1.8"/>
+<text x="824.0" y="245.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7c3428" text-anchor="middle" font-weight="700">fib(1)</text>
+<circle cx="720.0" cy="186" r="21" fill="#fff9e6" stroke="#d6ab4e" stroke-width="1.8"/>
+<text x="720.0" y="189.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#7d5a16" text-anchor="middle" font-weight="700">fib(3)</text>
+<circle cx="460.0" cy="130" r="21" fill="#ffffff" stroke="#9db9c9" stroke-width="1.8"/>
+<text x="460.0" y="133.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#2f3b47" text-anchor="middle" font-weight="700">fib(5)</text>
+<rect x="108" y="396" width="170" height="30" rx="15" fill="#ffffff" stroke="#9db9c9" stroke-width="1.6"/>
+<text x="193" y="416" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="middle" font-weight="700">fib(5)、fib(4)：各 1 次</text>
+<rect x="292" y="396" width="170" height="30" rx="15" fill="#fff9e6" stroke="#d6ab4e" stroke-width="1.6"/>
+<text x="377" y="416" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#7d5a16" text-anchor="middle" font-weight="700">fib(3) × 2 次</text>
+<rect x="476" y="396" width="170" height="30" rx="15" fill="#ffe7c7" stroke="#dd9a3f" stroke-width="1.6"/>
+<text x="561" y="416" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#7a4a0c" text-anchor="middle" font-weight="700">fib(2)、fib(0)：各 3 次</text>
+<rect x="660" y="396" width="170" height="30" rx="15" fill="#fddcd4" stroke="#d97a6a" stroke-width="1.6"/>
+<text x="745" y="416" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#7c3428" text-anchor="middle" font-weight="700">fib(1) × 5 次</text>
+<text x="460" y="384" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#647688" text-anchor="middle" font-weight="400">颜色越深 = 被重复调用得越多（白色 = 只算了 1 次）</text>
+<text x="48" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">fib(5) 一共调用 15 次；其中 fib(3) 算了 2 遍、fib(2) 算了 3 遍、fib(1) 算了 5 遍 —— 越往下，重复越多。</text>
+<text x="48" y="480" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">调用次数随 n 差不多翻倍增长（指数级）：fib(30) 约 160 万次。把算过的答案存进 memo 字典，每个 n 只算一次，30 次就够。</text>
+</svg>

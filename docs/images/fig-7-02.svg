@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="432" viewBox="0 0 920 432" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="430" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">为什么 DP 快：同一个子问题只算一次</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">算 fib(5) 时普通递归会把 fib(3) 算 2 次、fib(2) 算 3 次、fib(1) 算 5 次，一共 15 次调用</text>
+<rect x="44" y="94" width="832" height="236" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="66" y="128" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#2f3b47" text-anchor="start" font-weight="700">每个 fib(k) 被调用的次数</text>
+<rect x="96" y="193" width="52" height="75" rx="7" fill="#f98a8a"/>
+<text x="122" y="185" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.6" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<text x="122" y="288" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#647688" text-anchor="middle" font-weight="400">fib(0)</text>
+<rect x="190" y="143" width="52" height="125" rx="7" fill="#f98a8a"/>
+<text x="216" y="135" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.6" fill="#2f3b47" text-anchor="middle" font-weight="700">5</text>
+<text x="216" y="288" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#647688" text-anchor="middle" font-weight="400">fib(1)</text>
+<rect x="284" y="193" width="52" height="75" rx="7" fill="#fbbf6b"/>
+<text x="310" y="185" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.6" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<text x="310" y="288" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#647688" text-anchor="middle" font-weight="400">fib(2)</text>
+<rect x="378" y="218" width="52" height="50" rx="7" fill="#fbbf6b"/>
+<text x="404" y="210" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.6" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="404" y="288" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#647688" text-anchor="middle" font-weight="400">fib(3)</text>
+<rect x="472" y="243" width="52" height="25" rx="7" fill="#3ec6b8"/>
+<text x="498" y="235" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.6" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<text x="498" y="288" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#647688" text-anchor="middle" font-weight="400">fib(4)</text>
+<rect x="566" y="243" width="52" height="25" rx="7" fill="#3ec6b8"/>
+<text x="592" y="235" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.6" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<text x="592" y="288" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#647688" text-anchor="middle" font-weight="400">fib(5)</text>
+<text x="666" y="152" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#dd6161" text-anchor="start" font-weight="700">普通递归：15 次调用</text>
+<text x="666" y="180" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#647688" text-anchor="start" font-weight="400">其中 fib(1) 被重复算了 5 次</text>
+<text x="666" y="216" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#3a9e6a" text-anchor="start" font-weight="700">记忆化后：6 个状态各算一次</text>
+<text x="666" y="244" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#647688" text-anchor="start" font-weight="400">每个 k 只算一次，</text>
+<text x="666" y="268" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#647688" text-anchor="start" font-weight="400">之后直接查表：memo[k]</text>
+<line x1="628" y1="128" x2="628" y2="302" stroke="#cfdbe5" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4,4"/>
+<text x="48" y="358" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">重叠子问题：大问题拆出来的小问题会反复出现。只要把第一次算出的答案存起来，后面再遇到就直接取。</text>
+<text x="48" y="382" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">动态规划 = 递归拆解 + 把答案记下来。存答案的「表」就是 dp 数组（或记忆化字典）。</text>
+<text x="48" y="406" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">这也是 DP 比暴力快的根本原因：不是算得更聪明，而是同样的子问题不再重算。</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="314" viewBox="0 0 920 314" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="312" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">零钱兑换：dp[a] 是凑出金额 a 的最少硬币数，枚举最后一枚用哪枚硬币</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">coins = [1, 2, 5]，amount = 11 → 3 枚：5 + 5 + 1</text>
+<text x="48" y="147" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#647688" text-anchor="start" font-weight="600">dp[a]</text>
+<rect x="103" y="116" width="54" height="48" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="130.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<text x="130.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<rect x="163" y="116" width="54" height="48" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="190.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<text x="190.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="223" y="116" width="54" height="48" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="250.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<text x="250.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="283" y="116" width="54" height="48" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="310.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="310.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="343" y="116" width="54" height="48" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="370.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="370.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">4</text>
+<rect x="403" y="116" width="54" height="48" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="430.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<text x="430.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">5</text>
+<rect x="463" y="116" width="54" height="48" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="490.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="490.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">6</text>
+<rect x="523" y="116" width="54" height="48" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="550.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="550.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">7</text>
+<rect x="583" y="116" width="54" height="48" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="610.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<text x="610.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">8</text>
+<rect x="643" y="116" width="54" height="48" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="670.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<text x="670.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">9</text>
+<rect x="703" y="116" width="54" height="48" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="730.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="730.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">10</text>
+<rect x="763" y="116" width="54" height="48" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="790.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<text x="790.0" y="180" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">11</text>
+<text x="48" y="232" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#3a9e6a" text-anchor="start" font-weight="700">答案 3：11 = 5 + 5 + 1；绿色格子是一条转移路径 0 → 1 → 6 → 11。</text>
+<text x="48" y="258" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#2f3b47" text-anchor="start" font-weight="550">dp[a] = min(dp[a], dp[a - coin] + 1)：枚举最后用哪枚硬币，先凑出 a - coin，再加这一枚。</text>
+<text x="48" y="284" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#647688" text-anchor="start" font-weight="400">dp[0] = 0，其他先设成「无穷大」表示凑不出；amount = 0 时直接返回 0。时间 O(amount × 硬币种数)。</text>
+</svg>

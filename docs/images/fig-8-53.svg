@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="517" viewBox="0 0 920 517" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="515" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">union(a, b)：把一个根挂到另一个根下面</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">要合并 a、b 两派：先各找掌门；同一个就什么都不用做，不同就让一个掌门认另一个当上级</text>
+<rect x="44" y="94" width="404" height="396" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="66" y="122" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#2f3b47" text-anchor="start" font-weight="700">合并前：两个阵营</text>
+<line x1="248" y1="146" x2="248" y2="350" stroke="#dbe4ec" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3,5"/>
+<path d="M97.3,272.9 L130.7,211.1" fill="none" stroke="#229c91" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_t)"/>
+<path d="M182.7,272.9 L149.3,211.1" fill="none" stroke="#229c91" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_t)"/>
+<path d="M302.3,261.4 L333.7,210.6" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M345.6,326.9 L306.4,291.1" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<circle cx="140" cy="194" r="18" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.9"/><text x="140" y="198.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<circle cx="88" cy="290" r="18" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.9"/><text x="88" y="294.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<circle cx="192" cy="290" r="18" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.9"/><text x="192" y="294.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">2</text>
+<circle cx="344" cy="194" r="18" fill="#fff5e6" stroke="#c9882a" stroke-width="1.9"/><text x="344" y="198.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#8a5a14" text-anchor="middle" font-weight="700">3</text>
+<circle cx="292" cy="278" r="18" fill="#fff5e6" stroke="#c9882a" stroke-width="1.9"/><text x="292" y="282.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#8a5a14" text-anchor="middle" font-weight="700">4</text>
+<circle cx="360" cy="340" r="18" fill="#fff5e6" stroke="#c9882a" stroke-width="1.9"/><text x="360" y="344.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#8a5a14" text-anchor="middle" font-weight="700">5</text>
+<rect x="122.0" y="152.0" width="36" height="20" rx="10.0" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.3"/>
+<text x="140" y="165.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="8.8" fill="#229c91" text-anchor="middle" font-weight="700">掌门</text>
+<rect x="326.0" y="152.0" width="36" height="20" rx="10.0" fill="#fff5e6" stroke="#c9882a" stroke-width="1.3"/>
+<text x="344" y="165.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="8.8" fill="#8a5a14" text-anchor="middle" font-weight="700">掌门</text>
+<text x="66" y="398" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.6" fill="#2f3b47" text-anchor="start" font-weight="700">parent 数组：</text>
+<rect x="66" y="408" width="36" height="32" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="84.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<text x="84.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<rect x="108" y="408" width="36" height="32" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="126.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<text x="126.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="150" y="408" width="36" height="32" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="168.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<text x="168.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="192" y="408" width="36" height="32" rx="8" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="210.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#8a5a14" text-anchor="middle" font-weight="700">3</text>
+<text x="210.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="234" y="408" width="36" height="32" rx="8" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="252.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#8a5a14" text-anchor="middle" font-weight="700">3</text>
+<text x="252.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">4</text>
+<rect x="276" y="408" width="36" height="32" rx="8" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="294.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#8a5a14" text-anchor="middle" font-weight="700">4</text>
+<text x="294.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">5</text>
+<rect x="472" y="94" width="404" height="396" rx="16" fill="#e6f7f5" stroke="#a9ded8" stroke-width="1.5"/>
+<text x="494" y="122" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#229c91" text-anchor="start" font-weight="700">union(1, 5) 之后：合成一派</text>
+<path d="M554.2,274.6 L625.8,207.4" fill="none" stroke="#229c91" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_t)"/>
+<path d="M643.3,280.5 L640.7,213.5" fill="none" stroke="#229c91" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_t)"/>
+<path d="M720.9,317.4 L757.1,276.6" fill="none" stroke="#229c91" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_t)"/>
+<path d="M763.6,382.8 L722.4,345.2" fill="none" stroke="#229c91" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_t)"/>
+<path d="M752.7,253.0 L657.3,203.0" fill="none" stroke="#3a9e6a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_g)"/>
+<rect x="652.016" y="218.824" width="105.96799999999999" height="12.512" rx="4" fill="#ffffff" opacity="0.94"/>
+<text x="705.0" y="229.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="9.2" fill="#3a9e6a" text-anchor="middle" font-weight="700">新改的 parent[3] = 0</text>
+<circle cx="640" cy="194" r="18" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.9"/><text x="640" y="198.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<circle cx="540" cy="288" r="18" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.9"/><text x="540" y="292.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<circle cx="644" cy="300" r="18" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.9"/><text x="644" y="304.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">2</text>
+<circle cx="770" cy="262" r="18" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.9"/><text x="770" y="266.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">3</text>
+<circle cx="708" cy="332" r="18" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.9"/><text x="708" y="336.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">4</text>
+<circle cx="778" cy="396" r="18" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.9"/><text x="778" y="400.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">5</text>
+<rect x="622.0" y="152.0" width="36" height="20" rx="10.0" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.3"/>
+<text x="640" y="165.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="8.8" fill="#229c91" text-anchor="middle" font-weight="700">掌门</text>
+<text x="494" y="398" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.6" fill="#2f3b47" text-anchor="start" font-weight="700">parent 数组：</text>
+<rect x="494" y="408" width="36" height="32" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="512.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<text x="512.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<rect x="536" y="408" width="36" height="32" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="554.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<text x="554.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="578" y="408" width="36" height="32" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="596.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<text x="596.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="620" y="408" width="36" height="32" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.5"/>
+<text x="638.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#3a9e6a" text-anchor="middle" font-weight="700">0</text>
+<text x="638.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="662" y="408" width="36" height="32" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="680.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">3</text>
+<text x="680.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">4</text>
+<rect x="704" y="408" width="36" height="32" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="722.0" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#229c91" text-anchor="middle" font-weight="700">4</text>
+<text x="722.0" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#647688" text-anchor="middle" font-weight="400">5</text>
+<rect x="616" y="404" width="44" height="40" rx="11" fill="#3a9e6a" opacity="0.2"/>
+<rect x="620" y="408" width="36" height="32" rx="8" fill="#3a9e6a" stroke="#2b7d52" stroke-width="1.8"/>
+<text x="638" y="428.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.6" fill="#ffffff" text-anchor="middle" font-weight="700">0</text>
+<rect x="628" y="446.5" width="20" height="14" rx="0" fill="#e6f7f5"/>
+<text x="638" y="456" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#3a9e6a" text-anchor="middle" font-weight="700">3</text>
+<text x="638" y="476" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.8" fill="#3a9e6a" text-anchor="middle" font-weight="700">只改了第 3 格：3 → 0</text>
+</svg>

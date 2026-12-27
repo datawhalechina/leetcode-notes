@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="552" viewBox="0 0 920 552" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="550" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">并查集模板：parent + find + union</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">刷题时用一个数组 + 两个函数就够；路径压缩把 find 的均摊代价压到近常数</text>
+<rect x="44" y="94" width="560" height="433" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="68" y="144" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">parent = list(range(n))               # 每人各成一派</text>
+<text x="68" y="187" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">def find(x):</text>
+<text x="68" y="214" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">    if parent[x] != x:</text>
+<text x="68" y="241" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#c9882a" text-anchor="start" font-weight="700" xml:space="preserve">        parent[x] = find(parent[x])   # 路径压缩</text>
+<text x="68" y="268" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">    return parent[x]</text>
+<text x="68" y="311" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">def union(a, b):</text>
+<text x="68" y="338" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">    ra, rb = find(a), find(b)</text>
+<text x="68" y="365" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">    if ra == rb:</text>
+<text x="68" y="392" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#c9882a" text-anchor="start" font-weight="700" xml:space="preserve">        return False                  # 已经是一伙</text>
+<text x="68" y="419" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">    parent[ra] = rb                   # 一个根认另一个当上级</text>
+<text x="68" y="446" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">    return True</text>
+<text x="68" y="489" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.2" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve"># 判断 a、b 是否连通：find(a) == find(b)</text>
+<rect x="620" y="94" width="256" height="433" rx="16" fill="#eaf5fa" stroke="#a9d3e3" stroke-width="1.5"/>
+<text x="640" y="130" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.4" fill="#4aa7c2" text-anchor="start" font-weight="700">数组视角</text>
+<text x="640" y="170" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#647688" text-anchor="start" font-weight="600">合并后</text>
+<rect x="644" y="180" width="31" height="28" rx="6" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="659.5" y="198.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<rect x="679" y="180" width="31" height="28" rx="6" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="694.5" y="198.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="714" y="180" width="31" height="28" rx="6" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="729.5" y="198.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="749" y="180" width="31" height="28" rx="6" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="764.5" y="198.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#8a5a14" text-anchor="middle" font-weight="700">3</text>
+<rect x="784" y="180" width="31" height="28" rx="6" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="799.5" y="198.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<rect x="819" y="180" width="31" height="28" rx="6" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="834.5" y="198.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#2f3b47" text-anchor="middle" font-weight="700">4</text>
+<text x="640" y="238" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.6" fill="#647688" text-anchor="start" font-weight="400">find(5) 后：5 也直接指向 3</text>
+<rect x="644" y="248" width="31" height="28" rx="6" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="659.5" y="266.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<rect x="679" y="248" width="31" height="28" rx="6" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="694.5" y="266.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="714" y="248" width="31" height="28" rx="6" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="729.5" y="266.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="749" y="248" width="31" height="28" rx="6" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="764.5" y="266.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#8a5a14" text-anchor="middle" font-weight="700">3</text>
+<rect x="784" y="248" width="31" height="28" rx="6" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.5"/>
+<text x="799.5" y="266.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<rect x="819" y="248" width="31" height="28" rx="6" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.5"/>
+<text x="834.5" y="266.3" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.4" fill="#3a9e6a" text-anchor="middle" font-weight="700">3</text>
+<text x="640" y="336" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="start" font-weight="400">· 初始化：每人自成一派 O(n)</text>
+<text x="640" y="380" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="start" font-weight="400">· find：一路找根 + 路径压缩</text>
+<text x="640" y="424" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="start" font-weight="400">· union：不同根才挂，返回是否合并</text>
+<text x="640" y="468" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="start" font-weight="400">· 均摊 O(α(n))，约等于 O(1)</text>
+</svg>

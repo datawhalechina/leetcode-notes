@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="482" viewBox="0 0 920 482" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="480" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">二进制是什么：每一位只有 0 和 1，满二进一</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">十进制 106 写成 8 位二进制是 01101010；二进制转十进制、十进制转二进制都要会</text>
+<rect x="44" y="94" width="404" height="286" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="64" y="122" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#229c91" text-anchor="start" font-weight="700">① 二进制 → 十进制：按位权展开</text>
+<rect x="62" y="148" width="36" height="34" rx="6" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="80.0" y="170.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<text x="80.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.5" fill="#647688" text-anchor="middle" font-weight="400">7</text>
+<rect x="103" y="148" width="36" height="34" rx="6" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="121.0" y="170.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<text x="121.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.5" fill="#647688" text-anchor="middle" font-weight="400">6</text>
+<rect x="144" y="148" width="36" height="34" rx="6" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="162.0" y="170.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<text x="162.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.5" fill="#647688" text-anchor="middle" font-weight="400">5</text>
+<rect x="185" y="148" width="36" height="34" rx="6" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="203.0" y="170.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<text x="203.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.5" fill="#647688" text-anchor="middle" font-weight="400">4</text>
+<rect x="226" y="148" width="36" height="34" rx="6" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="244.0" y="170.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<text x="244.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.5" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="267" y="148" width="36" height="34" rx="6" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="285.0" y="170.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<text x="285.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.5" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="308" y="148" width="36" height="34" rx="6" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="326.0" y="170.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<text x="326.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.5" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="349" y="148" width="36" height="34" rx="6" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="367.0" y="170.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<text x="367.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.5" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<text x="80.0" y="202" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.2" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<text x="121.0" y="202" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.2" fill="#c9882a" text-anchor="middle" font-weight="700">64</text>
+<text x="162.0" y="202" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.2" fill="#c9882a" text-anchor="middle" font-weight="700">32</text>
+<text x="203.0" y="202" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.2" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<text x="244.0" y="202" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.2" fill="#c9882a" text-anchor="middle" font-weight="700">8</text>
+<text x="285.0" y="202" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.2" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<text x="326.0" y="202" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.2" fill="#c9882a" text-anchor="middle" font-weight="700">2</text>
+<text x="367.0" y="202" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.2" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<text x="64" y="234" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.4" fill="#2f3b47" text-anchor="start" font-weight="400">0×128 + 1×64 + 1×32 + 0×16 + 1×8</text>
+<text x="64" y="256" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.4" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">      + 0×4 + 1×2 + 0×1</text>
+<text x="64" y="288" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="13.2" fill="#229c91" text-anchor="start" font-weight="700">= 64 + 32 + 8 + 2 = 106</text>
+<text x="64" y="326" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#647688" text-anchor="start" font-weight="400">非 0 的位：64、32、8、2，加起来就是 106</text>
+<text x="64" y="352" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#647688" text-anchor="start" font-weight="400">二进制下标从右往左：2⁰、2¹、2² ……</text>
+<rect x="472" y="94" width="404" height="286" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="492" y="120" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#c9882a" text-anchor="start" font-weight="700">② 十进制 → 二进制：除 2 取余，倒着写</text>
+<text x="492" y="160" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">106 ÷ 2 = 53</text>
+<rect x="596" y="144" width="74" height="21" rx="7" fill="#fff5e6" stroke="#e3a55e" stroke-width="1.2"/>
+<text x="633" y="158.5" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.2" fill="#c9882a" text-anchor="middle" font-weight="700">余 0</text>
+<text x="492" y="184" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">53 ÷ 2 = 26</text>
+<rect x="596" y="168" width="74" height="21" rx="7" fill="#fff5e6" stroke="#e3a55e" stroke-width="1.2"/>
+<text x="633" y="182.5" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.2" fill="#c9882a" text-anchor="middle" font-weight="700">余 1</text>
+<text x="492" y="208" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">26 ÷ 2 = 13</text>
+<rect x="596" y="192" width="74" height="21" rx="7" fill="#fff5e6" stroke="#e3a55e" stroke-width="1.2"/>
+<text x="633" y="206.5" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.2" fill="#c9882a" text-anchor="middle" font-weight="700">余 0</text>
+<text x="492" y="232" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">13 ÷ 2 = 6</text>
+<rect x="596" y="216" width="74" height="21" rx="7" fill="#fff5e6" stroke="#e3a55e" stroke-width="1.2"/>
+<text x="633" y="230.5" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.2" fill="#c9882a" text-anchor="middle" font-weight="700">余 1</text>
+<text x="492" y="256" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">6 ÷ 2 = 3</text>
+<rect x="596" y="240" width="74" height="21" rx="7" fill="#fff5e6" stroke="#e3a55e" stroke-width="1.2"/>
+<text x="633" y="254.5" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.2" fill="#c9882a" text-anchor="middle" font-weight="700">余 0</text>
+<text x="492" y="280" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">3 ÷ 2 = 1</text>
+<rect x="596" y="264" width="74" height="21" rx="7" fill="#fff5e6" stroke="#e3a55e" stroke-width="1.2"/>
+<text x="633" y="278.5" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.2" fill="#c9882a" text-anchor="middle" font-weight="700">余 1</text>
+<text x="492" y="304" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">1 ÷ 2 = 0</text>
+<rect x="596" y="288" width="74" height="21" rx="7" fill="#fff5e6" stroke="#e3a55e" stroke-width="1.2"/>
+<text x="633" y="302.5" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.2" fill="#c9882a" text-anchor="middle" font-weight="700">余 1</text>
+<path d="M684,318 L684,146" fill="none" stroke="#c9882a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<text x="698" y="228" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#c9882a" text-anchor="start" font-weight="700">余数从下</text>
+<text x="698" y="245" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#c9882a" text-anchor="start" font-weight="700">往上读</text>
+<text x="492" y="350" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#2f3b47" text-anchor="start" font-weight="600">倒着写：</text>
+<rect x="580" y="328" width="25" height="24" rx="6" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="592.5" y="343.9" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="609" y="328" width="25" height="24" rx="6" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="621.5" y="343.9" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="638" y="328" width="25" height="24" rx="6" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="650.5" y="343.9" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="667" y="328" width="25" height="24" rx="6" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="679.5" y="343.9" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="696" y="328" width="25" height="24" rx="6" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="708.5" y="343.9" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="725" y="328" width="25" height="24" rx="6" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="737.5" y="343.9" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="754" y="328" width="25" height="24" rx="6" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="766.5" y="343.9" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="783" y="328" width="25" height="24" rx="6" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.5"/>
+<text x="795.5" y="343.9" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.0" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<text x="492" y="370" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.8" fill="#647688" text-anchor="start" font-weight="400">7 个余数从下往上抄成 1101010，最高位前补 0 凑满 8 位</text>
+<text x="48" y="412" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">为什么计算机用二进制：电路只有「通 / 断」两种稳定状态，刚好对应 1 / 0；每一位叫一个 bit（比特）。</text>
+<text x="48" y="436" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">Python 里 0b101 就是二进制的 5；bin(106) 得到 &#x27;0b1101010&#x27;，int(&#x27;1101010&#x27;, 2) 得到 106。</text>
+<text x="48" y="460" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">8 位无符号数能表示 0 ~ 255 共 256 个数；做题时不用背，按位权展开或用程序验证即可。</text>
+</svg>

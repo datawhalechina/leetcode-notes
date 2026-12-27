@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="264" viewBox="0 0 920 264" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="262" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="60" y="34" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18" fill="#2f3b47" text-anchor="start" font-weight="700">算法的五个基本特性：缺一条都不算算法</text>
+<rect x="27" y="56" width="162" height="184" rx="16" fill="#e6f7f5" stroke="#e3ebf1" stroke-width="1.5"/>
+<circle cx="108.0" cy="90" r="18" fill="#3ec6b8"/><text x="108.0" y="95.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="108.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="21" fill="#229c91" text-anchor="middle" font-weight="700">输入</text>
+<text x="108.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#2f3b47" text-anchor="middle" font-weight="400">可以有 0 个或多个</text>
+<text x="108.0" y="202" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#647688" text-anchor="middle" font-weight="400">排序的输入是数组</text>
+<rect x="203" y="56" width="162" height="184" rx="16" fill="#eaf5fa" stroke="#e3ebf1" stroke-width="1.5"/>
+<circle cx="284.0" cy="90" r="18" fill="#4aa7c2"/><text x="284.0" y="95.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="284.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="21" fill="#2a6f85" text-anchor="middle" font-weight="700">输出</text>
+<text x="284.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#2f3b47" text-anchor="middle" font-weight="400">至少要有 1 个结果</text>
+<text x="284.0" y="202" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#647688" text-anchor="middle" font-weight="400">排序输出排好的数组</text>
+<rect x="379" y="56" width="162" height="184" rx="16" fill="#fff5e6" stroke="#e3ebf1" stroke-width="1.5"/>
+<circle cx="460.0" cy="90" r="18" fill="#c9882a"/><text x="460.0" y="95.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="16" fill="#5b3a12" text-anchor="middle" font-weight="700">3</text>
+<text x="460.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="21" fill="#9a6a1c" text-anchor="middle" font-weight="700">有穷性</text>
+<text x="460.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#2f3b47" text-anchor="middle" font-weight="400">有限步内必须结束</text>
+<text x="460.0" y="202" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#647688" text-anchor="middle" font-weight="400">不能无限跑下去</text>
+<rect x="555" y="56" width="162" height="184" rx="16" fill="#f1edfc" stroke="#e3ebf1" stroke-width="1.5"/>
+<circle cx="636.0" cy="90" r="18" fill="#7e68cc"/><text x="636.0" y="95.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="636.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="21" fill="#5c48a3" text-anchor="middle" font-weight="700">确定性</text>
+<text x="636.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#2f3b47" text-anchor="middle" font-weight="400">每一步都没有歧义</text>
+<text x="636.0" y="202" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#647688" text-anchor="middle" font-weight="400">换个人跑结果一样</text>
+<rect x="731" y="56" width="162" height="184" rx="16" fill="#fdeeee" stroke="#e3ebf1" stroke-width="1.5"/>
+<circle cx="812.0" cy="90" r="18" fill="#dd6161"/><text x="812.0" y="95.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="812.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="21" fill="#b14646" text-anchor="middle" font-weight="700">可行性</text>
+<text x="812.0" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#2f3b47" text-anchor="middle" font-weight="400">每一步都真能做到</text>
+<text x="812.0" y="202" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#647688" text-anchor="middle" font-weight="400">不能写「把宇宙列出来」</text>
+</svg>

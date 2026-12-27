@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="392" viewBox="0 0 920 392" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="390" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">有序矩阵第 K 小：把每行看成一条有序链</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">matrix = [[1,5,9],[10,11,13],[12,13,15]]，k = 8</text>
+<rect x="70" y="110" width="58" height="42" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="99.0" y="136.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="134" y="110" width="58" height="42" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="163.0" y="136.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">5</text>
+<rect x="198" y="110" width="58" height="42" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="227.0" y="136.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">9</text>
+<rect x="70" y="158" width="58" height="42" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="99.0" y="184.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">10</text>
+<rect x="134" y="158" width="58" height="42" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="163.0" y="184.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">11</text>
+<rect x="198" y="158" width="58" height="42" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="227.0" y="184.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">13</text>
+<rect x="70" y="206" width="58" height="42" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="99.0" y="232.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">12</text>
+<rect x="134" y="206" width="58" height="42" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="163.0" y="232.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">13</text>
+<rect x="198" y="206" width="58" height="42" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="227.0" y="232.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">15</text>
+<line x1="300" y1="188" x2="360" y2="188" stroke="#6b7c8d" stroke-width="2" marker-end="url(#arr)"/>
+<text x="330" y="172" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#647688" text-anchor="middle" font-weight="400">合并</text>
+<rect x="384" y="164" width="48" height="44" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="408.0" y="191.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<text x="408.0" y="224" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="438" y="164" width="48" height="44" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="462.0" y="191.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">5</text>
+<text x="462.0" y="224" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="492" y="164" width="48" height="44" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="516.0" y="191.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">9</text>
+<text x="516.0" y="224" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="546" y="164" width="48" height="44" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="570.0" y="191.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">10</text>
+<text x="570.0" y="224" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">4</text>
+<rect x="600" y="164" width="48" height="44" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="624.0" y="191.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">11</text>
+<text x="624.0" y="224" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">5</text>
+<rect x="654" y="164" width="48" height="44" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="678.0" y="191.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">12</text>
+<text x="678.0" y="224" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">6</text>
+<rect x="708" y="164" width="48" height="44" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="732.0" y="191.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">13</text>
+<text x="732.0" y="224" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">7</text>
+<rect x="762" y="164" width="48" height="44" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="786.0" y="191.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">13</text>
+<text x="786.0" y="224" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">8</text>
+<rect x="816" y="164" width="48" height="44" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="840.0" y="191.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">15</text>
+<text x="840.0" y="224" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">9</text>
+<rect x="761.0" y="134" width="50.0" height="20" rx="10" fill="#3a9e6a" stroke="#3a9e6a" stroke-width="0"/>
+<text x="786.0" y="148" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700">第 8 小</text>
+<path d="M781.5,155 L790.5,155 L786.0,162 Z" fill="#3a9e6a"/>
+<text x="48" y="300" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#2f3b47" text-anchor="start" font-weight="550">小根堆里先放每行的第一个数（3 个候选）；每弹出一个最小的，就把它右边紧挨着的那个补进来。</text>
+<text x="48" y="330" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#2f3b47" text-anchor="start" font-weight="550">弹出 8 次，第 8 次弹出的就是答案。时间 O(k log n)，只用 O(n) 的堆空间，不用把 n² 个数全排一遍。</text>
+</svg>

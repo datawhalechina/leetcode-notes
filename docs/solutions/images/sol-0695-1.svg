@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="374" viewBox="0 0 920 374" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="372" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">岛屿的最大面积：从没访问过的 1 出发，把整座岛数一遍，取最大的</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">一个 5 × 4 的网格里有两座岛，面积分别是 4 和 6 → 最大面积 6</text>
+<rect x="90" y="106" width="52" height="46" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="116.0" y="134.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="150" y="106" width="52" height="46" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="176.0" y="134.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="210" y="106" width="52" height="46" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="236.0" y="134.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#9aa9b6" text-anchor="middle" font-weight="700">0</text>
+<rect x="270" y="106" width="52" height="46" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="296.0" y="134.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#9aa9b6" text-anchor="middle" font-weight="700">0</text>
+<rect x="330" y="106" width="52" height="46" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="356.0" y="134.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#9aa9b6" text-anchor="middle" font-weight="700">0</text>
+<rect x="90" y="160" width="52" height="46" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="116.0" y="188.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="150" y="160" width="52" height="46" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="176.0" y="188.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="210" y="160" width="52" height="46" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="236.0" y="188.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#9aa9b6" text-anchor="middle" font-weight="700">0</text>
+<rect x="270" y="160" width="52" height="46" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="296.0" y="188.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="330" y="160" width="52" height="46" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="356.0" y="188.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="90" y="214" width="52" height="46" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="116.0" y="242.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#9aa9b6" text-anchor="middle" font-weight="700">0</text>
+<rect x="150" y="214" width="52" height="46" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="176.0" y="242.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#9aa9b6" text-anchor="middle" font-weight="700">0</text>
+<rect x="210" y="214" width="52" height="46" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="236.0" y="242.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#9aa9b6" text-anchor="middle" font-weight="700">0</text>
+<rect x="270" y="214" width="52" height="46" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="296.0" y="242.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="330" y="214" width="52" height="46" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="356.0" y="242.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#9aa9b6" text-anchor="middle" font-weight="700">0</text>
+<rect x="90" y="268" width="52" height="46" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="116.0" y="296.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#9aa9b6" text-anchor="middle" font-weight="700">0</text>
+<rect x="150" y="268" width="52" height="46" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="176.0" y="296.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="210" y="268" width="52" height="46" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="236.0" y="296.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="270" y="268" width="52" height="46" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="296.0" y="296.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="330" y="268" width="52" height="46" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="356.0" y="296.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#9aa9b6" text-anchor="middle" font-weight="700">0</text>
+<text x="116" y="322" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#4aa7c2" text-anchor="middle" font-weight="600">面积 4</text>
+<text x="236" y="322" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#c9882a" text-anchor="middle" font-weight="600">面积 6</text>
+<rect x="440" y="96" width="436" height="190" rx="14" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="456" y="122" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#2f3b47" text-anchor="start" font-weight="700">做法：遇到没访问过的 1，就淹掉整座岛：</text>
+<text x="456" y="152" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="start" font-weight="400">① 从它出发，往上下左右把连着的 1 都收进队列/栈，</text>
+<text x="456" y="178" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="start" font-weight="400">　 顺便数出格子的个数，这就是这座岛的面积</text>
+<text x="456" y="204" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#2f3b47" text-anchor="start" font-weight="400">② 用面积更新最大值，继续扫网格找下一座岛</text>
+<text x="456" y="230" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#3a9e6a" text-anchor="start" font-weight="600">图里：蓝色岛面积 4，橙色岛面积 6 → 最大面积 6</text>
+<text x="48" y="350" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">每个格子最多被访问一次 → 时间 O(m × n)；DFS/BFS 的栈或队列最坏 O(m × n)。</text>
+</svg>

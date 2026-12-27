@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="484" viewBox="0 0 920 484" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="482" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">不同路径 II：在网格里放一个障碍，经过它的路径全部作废</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">obstacleGrid = [[0,0,0],[0,1,0],[0,0,0]]，障碍在 (1,1)；dp 值 = 到该格的路径数</text>
+<rect x="44" y="94" width="404" height="250" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="66" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#2f3b47" text-anchor="start" font-weight="700">网格（1 = 障碍）</text>
+<rect x="106" y="150" width="70" height="44" rx="7" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.4"/>
+<text x="141.0" y="177.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="188" y="150" width="70" height="44" rx="7" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.4"/>
+<text x="223.0" y="177.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="270" y="150" width="70" height="44" rx="7" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.4"/>
+<text x="305.0" y="177.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="106" y="206" width="70" height="44" rx="7" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.4"/>
+<text x="141.0" y="233.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="188" y="206" width="70" height="44" rx="7" fill="#fdeeee" stroke="#dd6161" stroke-width="1.4"/>
+<text x="223.0" y="233.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#dd6161" text-anchor="middle" font-weight="700">1</text>
+<rect x="270" y="206" width="70" height="44" rx="7" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.4"/>
+<text x="305.0" y="233.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="106" y="262" width="70" height="44" rx="7" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.4"/>
+<text x="141.0" y="289.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="188" y="262" width="70" height="44" rx="7" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.4"/>
+<text x="223.0" y="289.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<rect x="270" y="262" width="70" height="44" rx="7" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.4"/>
+<text x="305.0" y="289.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<text x="66" y="322" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.6" fill="#dd6161" text-anchor="start" font-weight="600">粉色格无法通过</text>
+<rect x="472" y="94" width="404" height="250" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="494" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#2f3b47" text-anchor="start" font-weight="700">dp 表：遇障碍置 0</text>
+<rect x="534" y="150" width="70" height="44" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="569.0" y="177.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="616" y="150" width="70" height="44" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="651.0" y="177.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="698" y="150" width="70" height="44" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="733.0" y="177.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="534" y="206" width="70" height="44" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="569.0" y="233.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="616" y="206" width="70" height="44" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="651.0" y="233.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="698" y="206" width="70" height="44" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="733.0" y="233.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="534" y="262" width="70" height="44" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="569.0" y="289.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="616" y="262" width="70" height="44" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="651.0" y="289.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="698" y="262" width="70" height="44" rx="7" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.4"/>
+<text x="733.0" y="289.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#3a9e6a" text-anchor="middle" font-weight="700">2</text>
+<text x="494" y="322" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#3a9e6a" text-anchor="start" font-weight="700">答案 = dp[2][2] = 2</text>
+<text x="66" y="378" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#2f3b47" text-anchor="start" font-weight="600">转移和 62 题完全一样：dp[i][j] = dp[i−1][j] + dp[i][j−1]；只是先判断「这块是不是障碍」。</text>
+<text x="66" y="404" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#2f3b47" text-anchor="start" font-weight="400">是障碍 → dp[i][j] = 0，并且它下面的格子不能从它这里继承任何路径。</text>
+<text x="48" y="462" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">两条路径都要绕开中心障碍：沿第一行走到底再向下，或沿第一列走到底再向右，共 2 条。</text>
+</svg>

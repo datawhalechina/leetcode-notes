@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="366" viewBox="0 0 920 366" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="364" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">避免最坏情况：别总拿第一个数当基准</text>
+<rect x="36" y="88" width="264" height="196" rx="16" fill="#fdeeee" stroke="#f6c9c9" stroke-width="1.5"/>
+<rect x="52" y="102" width="232" height="32" rx="16.0" fill="#f98a8a"/><text x="168.0" y="122.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.2" fill="#ffffff" text-anchor="middle" font-weight="700">固定取 nums[low]</text>
+<text x="168.0" y="158" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#dd6161" text-anchor="middle" font-weight="700">最容易被坑</text>
+<circle cx="60" cy="188" r="3.2" fill="#dd6161"/>
+<text x="72" y="193" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">数组已排序 / 逆序时</text>
+<circle cx="60" cy="218" r="3.2" fill="#dd6161"/>
+<text x="72" y="223" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">pivot 总是最小或最大</text>
+<circle cx="60" cy="248" r="3.2" fill="#dd6161"/>
+<text x="72" y="253" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">每轮只切掉 1 个 → O(n²)</text>
+<rect x="316" y="88" width="264" height="196" rx="16" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.5"/>
+<rect x="332" y="102" width="232" height="32" rx="16.0" fill="#3ec6b8"/><text x="448.0" y="122.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.2" fill="#ffffff" text-anchor="middle" font-weight="700">随机选基准</text>
+<text x="448.0" y="158" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#229c91" text-anchor="middle" font-weight="700">打破固定规律</text>
+<circle cx="340" cy="188" r="3.2" fill="#229c91"/>
+<text x="352" y="193" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">在 [low, high] 随机取下标</text>
+<circle cx="340" cy="218" r="3.2" fill="#229c91"/>
+<text x="352" y="223" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">和 low 交换后照常 partition</text>
+<circle cx="340" cy="248" r="3.2" fill="#229c91"/>
+<text x="352" y="253" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">极端数据不一定最坏，期望 O(n log n)</text>
+<rect x="596" y="88" width="264" height="196" rx="16" fill="#eaf5fa" stroke="#cfe6f0" stroke-width="1.5"/>
+<rect x="612" y="102" width="232" height="32" rx="16.0" fill="#9ed8ea"/><text x="728.0" y="122.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.2" fill="#ffffff" text-anchor="middle" font-weight="700">三数取中</text>
+<text x="728.0" y="158" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#4aa7c2" text-anchor="middle" font-weight="700">照顾基本有序</text>
+<circle cx="620" cy="188" r="3.2" fill="#4aa7c2"/>
+<text x="632" y="193" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">看 low、mid、high 三个位置</text>
+<circle cx="620" cy="218" r="3.2" fill="#4aa7c2"/>
+<text x="632" y="223" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">取它们的中间值当 pivot</text>
+<circle cx="620" cy="248" r="3.2" fill="#4aa7c2"/>
+<text x="632" y="253" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">已近乎有序也能切得比较匀</text>
+<rect x="44" y="304" width="832" height="42" rx="12" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.4"/>
+<text x="460" y="331" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#229c91" text-anchor="middle" font-weight="700">再补两招：小数组改用插入排序；重复元素很多时用三路快排。</text>
+</svg>

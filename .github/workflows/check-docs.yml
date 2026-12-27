@@ -1,0 +1,22 @@
+# 在 PR 上校验文档：本地链接、图片、题解结构、练一练与侧栏覆盖
+name: Check docs
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+      - name: Setup Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Check docs links and structure
+        run: npm run check:docs

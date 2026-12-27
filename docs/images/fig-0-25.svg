@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="342" viewBox="0 0 920 342" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="340" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="60" y="36" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18" fill="#2f3b47" text-anchor="start" font-weight="700">拿到一道题，先回答三个问题</text>
+<rect x="40" y="58" width="410" height="264" rx="14" fill="#fbfdfe" stroke="#e3ebf1" stroke-width="1.5"/>
+<text x="60" y="98" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">2235. 两整数相加</text>
+<rect x="272" y="80" width="46" height="24" rx="12.0" fill="#d9f3ef"/><text x="295.0" y="96.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#229c91" text-anchor="middle" font-weight="700">简单</text>
+<text x="60" y="136" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="start" font-weight="400">给你两个整数 num1 和 num2，</text>
+<text x="60" y="160" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="start" font-weight="400">返回它们的和。</text>
+<line x1="60" y1="180" x2="430" y2="180" stroke="#e6eef4" stroke-width="1.2" stroke-linecap="round"/>
+<text x="60" y="204" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="700">示例 1</text>
+<rect x="58" y="216" width="374" height="44" rx="8" fill="#f0f7fa" stroke="#dbeaf2" stroke-width="1.5"/>
+<text x="74" y="243" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#2a6f85" text-anchor="start" font-weight="400">输入：num1 = 12, num2 = 5  →  输出：17</text>
+<text x="60" y="286" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="700">示例 2</text>
+<text x="60" y="308" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#2a6f85" text-anchor="start" font-weight="400">输入：-10 和 4  →  输出：-6</text>
+<rect x="500" y="58" width="380" height="74" rx="14" fill="#e6f7f5" stroke="#e3ebf1" stroke-width="1.5"/>
+<circle cx="528" cy="95" r="16" fill="#3ec6b8"/><text x="528" y="100.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="556" y="88" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#2f3b47" text-anchor="start" font-weight="700">输入是什么？</text>
+<text x="556" y="112" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#647688" text-anchor="start" font-weight="400">两个整数：num1、num2</text>
+<rect x="500" y="146" width="380" height="74" rx="14" fill="#fff5e6" stroke="#e3ebf1" stroke-width="1.5"/>
+<circle cx="528" cy="183" r="16" fill="#c9882a"/><text x="528" y="188.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="556" y="176" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#2f3b47" text-anchor="start" font-weight="700">要输出什么？</text>
+<text x="556" y="200" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#647688" text-anchor="start" font-weight="400">一个整数：num1 + num2 的和</text>
+<rect x="500" y="234" width="380" height="74" rx="14" fill="#f1edfc" stroke="#e3ebf1" stroke-width="1.5"/>
+<circle cx="528" cy="271" r="16" fill="#7e68cc"/><text x="528" y="276.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="556" y="264" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#2f3b47" text-anchor="start" font-weight="700">示例是怎么算的？</text>
+<text x="556" y="288" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#647688" text-anchor="start" font-weight="400">12 + 5 = 17，跟着示例核对</text>
+<path d="M452.0,120.0 Q475.0,107.5 498.0,95.0" fill="none" stroke="#6b7c8d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M452.0,196.0 Q475.0,189.5 498.0,183.0" fill="none" stroke="#6b7c8d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M452.0,280.0 Q475.0,275.5 498.0,271.0" fill="none" stroke="#6b7c8d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+</svg>

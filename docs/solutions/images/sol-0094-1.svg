@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="358" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">二叉树的中序遍历：左子树 → 根 → 右子树</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">root = [1, null, 2, 3] → 访问顺序是 1、3、2</text>
+<line x1="310" y1="120" x2="382" y2="158" stroke="#8a99a8" stroke-width="1.6"/>
+<line x1="380" y1="198" x2="320" y2="236" stroke="#8a99a8" stroke-width="1.6"/>
+<circle cx="300" cy="100" r="22" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.7"/>
+<text x="300" y="105" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<circle cx="326" cy="76" r="12" fill="#3a9e6a"/>
+<text x="326" y="80.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">①</text>
+<circle cx="390" cy="178" r="22" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.7"/>
+<text x="390" y="183" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<circle cx="416" cy="154" r="12" fill="#3a9e6a"/>
+<text x="416" y="158.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">③</text>
+<circle cx="312" cy="256" r="22" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.7"/>
+<text x="312" y="261" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<circle cx="338" cy="232" r="12" fill="#3a9e6a"/>
+<text x="338" y="236.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">②</text>
+<rect x="560" y="86" width="320" height="190" rx="14" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="576" y="112" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#647688" text-anchor="start" font-weight="700">按 ① ② ③ 的顺序访问</text>
+<text x="576" y="144" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#2f3b47" text-anchor="start" font-weight="400">① 来到根 1：它没有左子树，直接记下 1</text>
+<text x="576" y="172" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#2f3b47" text-anchor="start" font-weight="400">② 走到右孩子 2：先钻它的左子树，记下 3</text>
+<text x="576" y="200" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#2f3b47" text-anchor="start" font-weight="400">③ 3 没有孩子了，回到 2，记下 2</text>
+<text x="576" y="228" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#3a9e6a" text-anchor="start" font-weight="600">结果：[1, 3, 2]</text>
+<text x="48" y="314" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#2f3b47" text-anchor="start" font-weight="550">递归写法：中序遍历左子树 → 访问根 → 中序遍历右子树，三行就够。</text>
+<text x="48" y="340" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#647688" text-anchor="start" font-weight="400">迭代写法：一路把左边的节点压栈，出栈时访问并转向右子树。每个节点进出一次 → 时间 O(n)，空间 O(高度)。</text>
+</svg>

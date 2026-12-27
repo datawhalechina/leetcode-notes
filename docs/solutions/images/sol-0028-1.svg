@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="372" viewBox="0 0 920 372" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="370" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">找第一个匹配项的下标：从每个起点出发，逐字符和 needle 比</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">haystack = "hello"，needle = "ll"</text>
+<rect x="110" y="104" width="48" height="38" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="134.0" y="128.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">h</text>
+<text x="134.0" y="158" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<rect x="168" y="104" width="48" height="38" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="192.0" y="128.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">e</text>
+<text x="192.0" y="158" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="226" y="104" width="48" height="38" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="250.0" y="128.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">l</text>
+<text x="250.0" y="158" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="284" y="104" width="48" height="38" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="308.0" y="128.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">l</text>
+<text x="308.0" y="158" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="342" y="104" width="48" height="38" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="366.0" y="128.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">o</text>
+<text x="366.0" y="158" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">4</text>
+<text x="430" y="128" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#c9882a" text-anchor="start" font-weight="400">起点 0：he 和 ll 比，第 1 个字符就不一样 ✗</text>
+<rect x="110" y="178" width="48" height="38" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="134.0" y="202.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">h</text>
+<text x="134.0" y="232" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<rect x="168" y="178" width="48" height="38" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="192.0" y="202.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">e</text>
+<text x="192.0" y="232" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="226" y="178" width="48" height="38" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="250.0" y="202.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">l</text>
+<text x="250.0" y="232" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="284" y="178" width="48" height="38" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="308.0" y="202.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">l</text>
+<text x="308.0" y="232" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="342" y="178" width="48" height="38" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="366.0" y="202.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">o</text>
+<text x="366.0" y="232" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">4</text>
+<text x="430" y="202" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#c9882a" text-anchor="start" font-weight="400">起点 1：el 和 ll 比，第 1 个字符就不一样 ✗</text>
+<rect x="110" y="252" width="48" height="38" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="134.0" y="276.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">h</text>
+<text x="134.0" y="306" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<rect x="168" y="252" width="48" height="38" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="192.0" y="276.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">e</text>
+<text x="192.0" y="306" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<rect x="226" y="252" width="48" height="38" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="250.0" y="276.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">l</text>
+<text x="250.0" y="306" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<rect x="284" y="252" width="48" height="38" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="308.0" y="276.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">l</text>
+<text x="308.0" y="306" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<rect x="342" y="252" width="48" height="38" rx="8" fill="#f4f7f9" stroke="#e2eaf0" stroke-width="1.6"/>
+<text x="366.0" y="276.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9aa9b6" text-anchor="middle" font-weight="700">o</text>
+<text x="366.0" y="306" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">4</text>
+<text x="430" y="276" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#3a9e6a" text-anchor="start" font-weight="700">起点 2：ll 和 ll 一样 → 返回 2</text>
+<text x="48" y="320" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#2f3b47" text-anchor="start" font-weight="550">BF 写法：haystack 的每个起点都试一遍，字符全对上就返回这个起点；都不行返回 -1。最坏 O(n × m)。</text>
+<text x="48" y="346" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#647688" text-anchor="start" font-weight="400">KMP：失配时不让 haystack 的指针回头，而是用 next 数组把 needle 挪到下一个可能的位置。时间 O(n + m)。</text>
+</svg>

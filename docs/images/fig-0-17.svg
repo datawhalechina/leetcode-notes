@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="384" viewBox="0 0 920 384" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="382" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="60" y="36" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18" fill="#2f3b47" text-anchor="start" font-weight="700">n 变大时，不同复杂度要做多少步？</text>
+<rect x="44" y="58" width="832" height="42" rx="10" fill="#eef4f8"/>
+<text x="119.0" y="85" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">复杂度</text>
+<text x="264.0" y="85" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">n = 10</text>
+<text x="404.0" y="85" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">n = 100</text>
+<text x="559.0" y="85" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">n = 1000</text>
+<text x="760.0" y="85" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">典型算法</text>
+<rect x="73.0" y="107" width="92" height="26" rx="13.0" fill="#3ec6b8"/><text x="119.0" y="124.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">O(1)</text>
+<text x="264.0" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">1</text>
+<text x="404.0" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">1</text>
+<text x="559.0" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">1</text>
+<text x="760.0" y="126" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#647688" text-anchor="middle" font-weight="400">数组按下标访问</text>
+<rect x="44" y="140" width="832" height="40" rx="0" fill="#fbfdfe"/>
+<rect x="73.0" y="147" width="92" height="26" rx="13.0" fill="#4aa7c2"/><text x="119.0" y="164.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">O(log n)</text>
+<text x="264.0" y="166" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">3</text>
+<text x="404.0" y="166" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">7</text>
+<text x="559.0" y="166" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">10</text>
+<text x="760.0" y="166" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#647688" text-anchor="middle" font-weight="400">二分查找</text>
+<rect x="73.0" y="187" width="92" height="26" rx="13.0" fill="#3a9e6a"/><text x="119.0" y="204.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">O(n)</text>
+<text x="264.0" y="206" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">10</text>
+<text x="404.0" y="206" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">100</text>
+<text x="559.0" y="206" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">1,000</text>
+<text x="760.0" y="206" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#647688" text-anchor="middle" font-weight="400">遍历一遍</text>
+<rect x="44" y="220" width="832" height="40" rx="0" fill="#fbfdfe"/>
+<rect x="73.0" y="227" width="92" height="26" rx="13.0" fill="#c9882a"/><text x="119.0" y="244.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#5b3a12" text-anchor="middle" font-weight="700">O(n log n)</text>
+<text x="264.0" y="246" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">33</text>
+<text x="404.0" y="246" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">664</text>
+<text x="559.0" y="246" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">9,966</text>
+<text x="760.0" y="246" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#647688" text-anchor="middle" font-weight="400">快速排序 / 归并排序</text>
+<rect x="73.0" y="267" width="92" height="26" rx="13.0" fill="#f98a8a"/><text x="119.0" y="284.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">O(n²)</text>
+<text x="264.0" y="286" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">100</text>
+<text x="404.0" y="286" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">10,000</text>
+<text x="559.0" y="286" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">1,000,000</text>
+<text x="760.0" y="286" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#647688" text-anchor="middle" font-weight="400">冒泡排序 / 选择排序</text>
+<rect x="44" y="300" width="832" height="40" rx="0" fill="#fbfdfe"/>
+<rect x="73.0" y="307" width="92" height="26" rx="13.0" fill="#7e68cc"/><text x="119.0" y="324.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">O(2ⁿ)</text>
+<text x="264.0" y="326" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">1,024</text>
+<text x="404.0" y="326" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">约 10³⁰</text>
+<text x="559.0" y="326" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.5" fill="#2f3b47" text-anchor="middle" font-weight="600">约 10³⁰¹</text>
+<text x="760.0" y="326" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#647688" text-anchor="middle" font-weight="400">递归斐波那契</text>
+<line x1="44" y1="340" x2="876" y2="340" stroke="#dbe5ed" stroke-width="1.5" stroke-linecap="round"/>
+<text x="60" y="364" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">注：递归斐波那契在 n = 100 时，步数已经是 30 多位的大数。</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="388" viewBox="0 0 920 388" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="386" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">快排有多快？看每次 pivot 分得均不均</text>
+<rect x="44" y="86" width="410" height="250" rx="16" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.5"/>
+<text x="64" y="114" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="start" font-weight="700">分得匀（平均 / 最好）：树高约 log n 层</text>
+<line x1="240" y1="148" x2="170" y2="196" stroke="#8fd4cc" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="240" y1="148" x2="310" y2="196" stroke="#8fd4cc" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="170" y1="196" x2="132" y2="244" stroke="#8fd4cc" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="170" y1="196" x2="206" y2="244" stroke="#8fd4cc" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="310" y1="196" x2="274" y2="244" stroke="#8fd4cc" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="310" y1="196" x2="348" y2="244" stroke="#8fd4cc" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="240" cy="148" r="15" fill="#3ec6b8" stroke="#229c91" stroke-width="1.5"/><text x="240" y="151.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">p</text>
+<circle cx="170" cy="196" r="15" fill="#ffffff" stroke="#229c91" stroke-width="1.5"/><text x="170" y="199.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#229c91" text-anchor="middle" font-weight="700">p</text>
+<circle cx="310" cy="196" r="15" fill="#ffffff" stroke="#229c91" stroke-width="1.5"/><text x="310" y="199.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#229c91" text-anchor="middle" font-weight="700">p</text>
+<circle cx="132" cy="244" r="15" fill="#ffffff" stroke="#229c91" stroke-width="1.5"/><text x="132" y="247.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#229c91" text-anchor="middle" font-weight="700">p</text>
+<circle cx="206" cy="244" r="15" fill="#ffffff" stroke="#229c91" stroke-width="1.5"/><text x="206" y="247.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#229c91" text-anchor="middle" font-weight="700">p</text>
+<circle cx="274" cy="244" r="15" fill="#ffffff" stroke="#229c91" stroke-width="1.5"/><text x="274" y="247.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#229c91" text-anchor="middle" font-weight="700">p</text>
+<circle cx="348" cy="244" r="15" fill="#ffffff" stroke="#229c91" stroke-width="1.5"/><text x="348" y="247.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#229c91" text-anchor="middle" font-weight="700">p</text>
+<text x="240" y="294" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#2f3b47" text-anchor="middle" font-weight="600">每层扫约 n 次 × log n 层</text>
+<text x="240" y="316" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="17" fill="#229c91" text-anchor="middle" font-weight="700">O(n log n)</text>
+<rect x="476" y="86" width="400" height="250" rx="16" fill="#fdeeee" stroke="#f6c9c9" stroke-width="1.5"/>
+<text x="496" y="114" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#dd6161" text-anchor="start" font-weight="700">分得偏（最坏）：退化成一条链</text>
+<line x1="548" y1="148" x2="572" y2="166" stroke="#e59a9a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="588" y1="182" x2="612" y2="200" stroke="#e59a9a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="628" y1="216" x2="652" y2="234" stroke="#e59a9a" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="668" y1="250" x2="692" y2="268" stroke="#e59a9a" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="540" cy="140" r="13" fill="#f98a8a" stroke="#dd6161" stroke-width="1.4"/><text x="540" y="143.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="700">p</text>
+<circle cx="580" cy="174" r="13" fill="#ffffff" stroke="#dd6161" stroke-width="1.4"/><text x="580" y="177.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10" fill="#dd6161" text-anchor="middle" font-weight="700">p</text>
+<circle cx="620" cy="208" r="13" fill="#ffffff" stroke="#dd6161" stroke-width="1.4"/><text x="620" y="211.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10" fill="#dd6161" text-anchor="middle" font-weight="700">p</text>
+<circle cx="660" cy="242" r="13" fill="#ffffff" stroke="#dd6161" stroke-width="1.4"/><text x="660" y="245.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10" fill="#dd6161" text-anchor="middle" font-weight="700">p</text>
+<circle cx="700" cy="276" r="13" fill="#ffffff" stroke="#dd6161" stroke-width="1.4"/><text x="700" y="279.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10" fill="#dd6161" text-anchor="middle" font-weight="700">p</text>
+<text x="610" y="306" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#2f3b47" text-anchor="middle" font-weight="600">n 层 × 每层约 n 次</text>
+<text x="610" y="328" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="17" fill="#dd6161" text-anchor="middle" font-weight="700">O(n²)</text>
+<text x="48" y="366" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#647688" text-anchor="start" font-weight="400">基准选得好不好，决定快排是 O(n log n) 还是退化到 O(n²)；所以要随机选基准或三数取中。</text>
+</svg>

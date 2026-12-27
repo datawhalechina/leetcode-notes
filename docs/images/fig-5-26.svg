@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="466" viewBox="0 0 920 466" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="464" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">删除 BST 节点：先找到它，再按「有几个孩子」分三种情况</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">删完仍要满足左小右大：没有孩子直接删，一个孩子让它顶替，两个孩子找后继</text>
+<rect x="44" y="80" width="268" height="310" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="60" y="108" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#c9882a" text-anchor="start" font-weight="700">① 没有孩子：直接删</text>
+<text x="60" y="130" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#647688" text-anchor="start" font-weight="400">要删的是叶子 1（没有孩子）</text>
+<text x="60" y="146" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#647688" text-anchor="start" font-weight="400">它父亲是 3，原来 3.left = 1</text>
+<line x1="142.1" y1="247.3" x2="138.9" y2="254.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="153.9" y1="247.3" x2="157.1" y2="254.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="138.9" y1="213.3" x2="142.1" y2="220.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="232.1" y1="247.3" x2="228.9" y2="254.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="228.9" y1="213.3" x2="232.1" y2="220.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="166.4" y1="174.7" x2="144.6" y2="191.3" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="189.6" y1="174.7" x2="211.4" y2="191.3" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="133.0" cy="268" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="133.0" y="271.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">4</text>
+<circle cx="163.0" cy="268" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="163.0" y="271.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">7</text>
+<circle cx="148.0" cy="234" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="148.0" y="237.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">6</text>
+<circle cx="133.0" cy="200" r="12.5" fill="#fff5e6" stroke="#c9882a" stroke-width="1.8"/>
+<text x="133.0" y="203.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#8a5a14" text-anchor="middle" font-weight="700">3</text>
+<circle cx="223.0" cy="268" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="223.0" y="271.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="8.8" fill="#2f3b47" text-anchor="middle" font-weight="700">13</text>
+<circle cx="238.0" cy="234" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="238.0" y="237.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="8.8" fill="#2f3b47" text-anchor="middle" font-weight="700">14</text>
+<circle cx="223.0" cy="200" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="223.0" y="203.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="8.8" fill="#2f3b47" text-anchor="middle" font-weight="700">10</text>
+<circle cx="178.0" cy="166" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="178.0" y="169.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">8</text>
+<text x="60" y="306" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#2f3b47" text-anchor="start" font-weight="600">删叶子 1：3.left 直接改成 None</text>
+<text x="60" y="324" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#647688" text-anchor="start" font-weight="400">结点 1 消失，其他节点不动</text>
+<text x="60" y="344" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.4" fill="#3a9e6a" text-anchor="start" font-weight="600">结果仍满足左小右大 ✓</text>
+<rect x="326" y="80" width="268" height="310" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="342" y="108" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#4aa7c2" text-anchor="start" font-weight="700">② 只有一个孩子：孩子顶替</text>
+<text x="342" y="130" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#647688" text-anchor="start" font-weight="400">要删 10：它只有右孩子 14</text>
+<text x="342" y="146" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#647688" text-anchor="start" font-weight="400">10 的父亲是 8，原来 8.right = 10</text>
+<line x1="439.1" y1="247.3" x2="435.9" y2="254.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="450.9" y1="247.3" x2="454.1" y2="254.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="420.4" y1="210.9" x2="409.6" y2="223.1" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="435.9" y1="213.3" x2="439.1" y2="220.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="499.1" y1="213.3" x2="495.9" y2="220.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="450.4" y1="176.9" x2="439.6" y2="189.1" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="471.6" y1="174.7" x2="493.4" y2="191.3" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="400.0" cy="234" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="400.0" y="237.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<circle cx="430.0" cy="268" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="430.0" y="271.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">4</text>
+<circle cx="460.0" cy="268" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="460.0" y="271.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">7</text>
+<circle cx="445.0" cy="234" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="445.0" y="237.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">6</text>
+<circle cx="430.0" cy="200" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="430.0" y="203.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<circle cx="490.0" cy="234" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="490.0" y="237.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="8.8" fill="#2f3b47" text-anchor="middle" font-weight="700">13</text>
+<circle cx="505.0" cy="200" r="12.5" fill="#fff5e6" stroke="#c9882a" stroke-width="1.8"/>
+<text x="505.0" y="203.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="8.8" fill="#8a5a14" text-anchor="middle" font-weight="700">14</text>
+<circle cx="460.0" cy="166" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="460.0" y="169.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">8</text>
+<text x="342" y="306" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#2f3b47" text-anchor="start" font-weight="600">让 14 直接顶替 10：8.right = 14</text>
+<text x="342" y="324" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#647688" text-anchor="start" font-weight="400">14 连带着自己的左孩子 13</text>
+<text x="342" y="344" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.4" fill="#3a9e6a" text-anchor="start" font-weight="600">结果仍满足左小右大 ✓</text>
+<rect x="608" y="80" width="268" height="310" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="624" y="108" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#7e68cc" text-anchor="start" font-weight="700">③ 两个孩子：后继顶替</text>
+<text x="624" y="130" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#647688" text-anchor="start" font-weight="400">要删 3：左孩子 1、右 6(4,7)</text>
+<text x="624" y="146" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#647688" text-anchor="start" font-weight="400">两边都有孩子 → 用右子树最小节点</text>
+<line x1="717.9" y1="247.3" x2="721.1" y2="254.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="687.4" y1="210.9" x2="676.6" y2="223.1" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="702.9" y1="213.3" x2="706.1" y2="220.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="796.1" y1="247.3" x2="792.9" y2="254.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="792.9" y1="213.3" x2="796.1" y2="220.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="730.4" y1="174.7" x2="708.6" y2="191.3" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="753.6" y1="174.7" x2="775.4" y2="191.3" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="667.0" cy="234" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="667.0" y="237.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<circle cx="727.0" cy="268" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="727.0" y="271.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">7</text>
+<circle cx="712.0" cy="234" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="712.0" y="237.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">6</text>
+<circle cx="697.0" cy="200" r="12.5" fill="#fff5e6" stroke="#c9882a" stroke-width="1.8"/>
+<text x="697.0" y="203.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#8a5a14" text-anchor="middle" font-weight="700">4</text>
+<circle cx="787.0" cy="268" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="787.0" y="271.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="8.8" fill="#2f3b47" text-anchor="middle" font-weight="700">13</text>
+<circle cx="802.0" cy="234" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="802.0" y="237.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="8.8" fill="#2f3b47" text-anchor="middle" font-weight="700">14</text>
+<circle cx="787.0" cy="200" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="787.0" y="203.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="8.8" fill="#2f3b47" text-anchor="middle" font-weight="700">10</text>
+<circle cx="742.0" cy="166" r="12.5" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="742.0" y="169.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11" fill="#2f3b47" text-anchor="middle" font-weight="700">8</text>
+<text x="624" y="306" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#2f3b47" text-anchor="start" font-weight="600">右子树最小是 4（后继）</text>
+<text x="624" y="324" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.2" fill="#647688" text-anchor="start" font-weight="400">4 顶替 3，再删原来的 4</text>
+<text x="624" y="344" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.4" fill="#3a9e6a" text-anchor="start" font-weight="600">结果仍满足左小右大 ✓</text>
+<text x="48" y="420" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.3" fill="#647688" text-anchor="start" font-weight="400">三种情况的分界：看要删的节点有几个孩子。情况 ① 最简单；情况 ② 是把「自己的位置」交给唯一的孩子。</text>
+<text x="48" y="442" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.3" fill="#647688" text-anchor="start" font-weight="400">情况 ③ 为什么找后继：删掉 3 后，左子树都 &lt; 它、右子树都 &gt; 它；比它大的数里最小的是右子树最左的 4，放它的位置最合适。</text>
+</svg>

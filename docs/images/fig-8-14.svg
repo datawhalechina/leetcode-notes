@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="591" viewBox="0 0 920 591" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="589" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">网格也是图：不用建表，四个方向现算</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">岛屿题里的 1 只和上下左右的 1 相邻；访问一个格子时临时算 4 个邻居，不存任何边</text>
+<rect x="44" y="94" width="832" height="470" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<rect x="96" y="150" width="54" height="36" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="123.0" y="173.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="165" y="150" width="54" height="36" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="192.0" y="173.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="234" y="150" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="261.0" y="173.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="303" y="150" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="330.0" y="173.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="372" y="150" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="399.0" y="173.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="96" y="201" width="54" height="36" rx="7" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.4"/>
+<text x="123.0" y="224.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<rect x="165" y="201" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="192.0" y="224.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="234" y="201" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="261.0" y="224.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="303" y="201" width="54" height="36" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="330.0" y="224.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="372" y="201" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="399.0" y="224.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="96" y="252" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="123.0" y="275.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="165" y="252" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="192.0" y="275.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="234" y="252" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="261.0" y="275.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="303" y="252" width="54" height="36" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="330.0" y="275.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="372" y="252" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="399.0" y="275.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="96" y="303" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="123.0" y="326.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="165" y="303" width="54" height="36" rx="7" fill="#f1edfc" stroke="#7e68cc" stroke-width="1.4"/>
+<text x="192.0" y="326.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#7e68cc" text-anchor="middle" font-weight="700">1</text>
+<rect x="234" y="303" width="54" height="36" rx="7" fill="#f1edfc" stroke="#7e68cc" stroke-width="1.4"/>
+<text x="261.0" y="326.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#7e68cc" text-anchor="middle" font-weight="700">1</text>
+<rect x="303" y="303" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="330.0" y="326.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<rect x="372" y="303" width="54" height="36" rx="7" fill="#f4f7fa" stroke="#c8d4de" stroke-width="1.4"/>
+<text x="399.0" y="326.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#9fb0bd" text-anchor="middle" font-weight="700">0</text>
+<text x="123.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<text x="192.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<text x="261.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<text x="330.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<text x="399.0" y="140" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#647688" text-anchor="middle" font-weight="400">4</text>
+<text x="86" y="172" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#647688" text-anchor="end" font-weight="400">0</text>
+<text x="86" y="223" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#647688" text-anchor="end" font-weight="400">1</text>
+<text x="86" y="274" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#647688" text-anchor="end" font-weight="400">2</text>
+<text x="86" y="325" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#647688" text-anchor="end" font-weight="400">3</text>
+<path d="M123.0,199.5 L123.0,193.1" fill="none" stroke="#229c91" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M123.0,187.5 L125.9,193.7 L120.1,193.7 Z" fill="#229c91" stroke="#229c91" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M151.5,219.0 L157.9,219.0" fill="none" stroke="#647688" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M163.5,219.0 L157.3,221.9 L157.3,216.1 Z" fill="#647688" stroke="#647688" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M123.0,238.5 L123.0,244.9" fill="none" stroke="#647688" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M123.0,250.5 L120.1,244.3 L125.9,244.3 Z" fill="#647688" stroke="#647688" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="123.0" cy="219.0" r="27" fill="none" stroke="#c9882a" stroke-width="2.2" stroke-dasharray="4,4"/>
+<text x="494" y="168" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#2f3b47" text-anchor="start" font-weight="700">看格子 (1, 0) 的四个邻居：</text>
+<text x="494" y="200" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#229c91" text-anchor="start" font-weight="600" xml:space="preserve">上 (0, 0) = 1  → 连边</text>
+<text x="494" y="228" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#647688" text-anchor="start" font-weight="400" xml:space="preserve">下 (2, 0) = 0  → 不连</text>
+<text x="494" y="256" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#647688" text-anchor="start" font-weight="400">左 (−1, 0)：越界，跳过</text>
+<text x="494" y="284" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#647688" text-anchor="start" font-weight="400" xml:space="preserve">右 (1, 1) = 0  → 不连</text>
+<text x="494" y="336" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#c9882a" text-anchor="start" font-weight="700">3 块连通的 1 → 3 个岛</text>
+<text x="96" y="376" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#2f3b47" text-anchor="start" font-weight="700">网格的邻居怎么找：</text>
+<text x="96" y="404" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">DIRS = [(-1, 0), (1, 0), (0, -1), (0, 1)]</text>
+<text x="96" y="427" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400"></text>
+<text x="96" y="450" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">def neighbors(r, c, m, n):</text>
+<text x="96" y="473" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">    for dr, dc in DIRS:</text>
+<text x="96" y="496" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">        nr, nc = r + dr, c + dc</text>
+<text x="96" y="519" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">        if 0 &lt;= nr &lt; m and 0 &lt;= nc &lt; n:</text>
+<text x="96" y="542" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400" xml:space="preserve">            yield nr, nc</text>
+</svg>

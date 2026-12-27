@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="366" viewBox="0 0 920 366" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="364" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">303. 区域和检索：构造一次前缀和，每次查询 O(1)</text>
+<rect x="44" y="84" width="470" height="206" rx="16" fill="#fbfdfe" stroke="#dbe6ee" stroke-width="1.5"/>
+<text x="64" y="114.0" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#2f3b47" text-anchor="start" font-weight="600">class NumArray:</text>
+<text x="64" y="135.5" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#2f3b47" text-anchor="start" font-weight="600" xml:space="preserve">    def __init__(self, nums):</text>
+<text x="64" y="157.0" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#2f3b47" text-anchor="start" font-weight="600" xml:space="preserve">        self.pre = [0]</text>
+<text x="64" y="178.5" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#2f3b47" text-anchor="start" font-weight="600" xml:space="preserve">        for x in nums:</text>
+<text x="64" y="200.0" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#2f3b47" text-anchor="start" font-weight="600" xml:space="preserve">            self.pre.append(self.pre[-1] + x)</text>
+<text x="64" y="221.5" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#2f3b47" text-anchor="start" font-weight="600"></text>
+<text x="64" y="243.0" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#2f3b47" text-anchor="start" font-weight="600" xml:space="preserve">    def sumRange(self, l, r):</text>
+<text x="64" y="264.5" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#2f3b47" text-anchor="start" font-weight="600" xml:space="preserve">        return self.pre[r + 1] - self.pre[l]</text>
+<rect x="538" y="84" width="338" height="206" rx="16" fill="#eef9f7" stroke="#c9ece7" stroke-width="1.5"/>
+<text x="556" y="112" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="start" font-weight="700">查询示例</text>
+<text x="556" y="146" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="start" font-weight="500">nums = [-2, 0, 3, -5, 2, -1]</text>
+<text x="556" y="174" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="start" font-weight="500" xml:space="preserve">P    = [0, -2, -2, 1, -4, -2, -3]</text>
+<text x="556" y="202" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="start" font-weight="500">sumRange(0, 2) = P[3] - P[0] = 1</text>
+<text x="556" y="230" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="start" font-weight="500">sumRange(2, 5) = P[6] - P[2] = -1</text>
+<text x="556" y="258" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="start" font-weight="500">sumRange(0, 5) = P[6] - P[0] = -3</text>
+<text x="48" y="322" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#2f3b47" text-anchor="start" font-weight="600">朴素做法：每次查询都从头加一遍 O(n)；前缀和把「求和」搬到构造阶段 → 预处理 O(n)，查询 O(1)。</text>
+<text x="48" y="348" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">代价是多存一个长度 n+1 的数组，空间 O(n)。</text>
+</svg>

@@ -1,0 +1,16 @@
+# 依赖
+node_modules/
+
+# 构建产物与缓存
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+docs/.vitepress/.temp/
+
+# 项目辅助数据（AI 工作日志等）
+.workbuddy/
+
+# 系统、编辑器与设计源文件
+.DS_Store
+Thumbs.db
+*.miora
+*.log

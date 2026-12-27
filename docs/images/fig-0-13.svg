@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="342" viewBox="0 0 920 342" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="340" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="60" y="40" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="19" fill="#2f3b47" text-anchor="start" font-weight="700">好算法追求什么？</text>
+<line x1="278" y1="118" x2="642" y2="118" stroke="#8fa2b2" stroke-width="5" stroke-linecap="round"/>
+<path d="M460,120 L438,162 L482,162 Z" fill="#cfdae3" stroke="#8fa2b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="414" y1="164" x2="506" y2="164" stroke="#8fa2b2" stroke-width="5" stroke-linecap="round"/>
+<circle cx="460" cy="118" r="9" fill="#8fa2b2"/>
+<rect x="430" y="70" width="60" height="26" rx="13.0" fill="#eef4f8"/><text x="460.0" y="87.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="middle" font-weight="700">取舍</text>
+<line x1="278" y1="120" x2="278" y2="168" stroke="#b7c5d2" stroke-width="2" stroke-linecap="round"/>
+<line x1="642" y1="120" x2="642" y2="168" stroke="#b7c5d2" stroke-width="2" stroke-linecap="round"/>
+<rect x="240" y="168" width="180" height="54" rx="14" fill="url(#g_teal)" filter="url(#sh)"/><text x="330.0" y="194.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">跑得快</text><text x="330.0" y="209.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="500">时间复杂度低</text>
+<rect x="530" y="168" width="180" height="54" rx="14" fill="#9ed8ea" filter="url(#sh)"/><text x="620.0" y="194.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18" fill="#22414d" text-anchor="middle" font-weight="700">省内存</text><text x="620.0" y="209.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#22414d" text-anchor="middle" font-weight="500">空间复杂度低</text>
+<text x="460" y="250" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#647688" text-anchor="middle" font-weight="400">这两个经常打架：想快，可能得多花内存；想省内存，可能得慢一点。</text>
+<rect x="65" y="274" width="250" height="42" rx="12" fill="#e9f8ef" stroke="#e3ebf1" stroke-width="1.5"/>
+<circle cx="89" cy="295" r="9" fill="#3a9e6a"/>
+<path d="M83.5,295 L87.35,298.85 L95.05,290.6" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="107" y="300" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="start" font-weight="600">正确性：错了就全白算</text>
+<rect x="335" y="274" width="250" height="42" rx="12" fill="#e6f7f5" stroke="#e3ebf1" stroke-width="1.5"/>
+<circle cx="359" cy="295" r="9" fill="#229c91"/>
+<path d="M353.5,295 L357.35,298.85 L365.05,290.6" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="377" y="300" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="start" font-weight="600">可读性：三个月后还看得懂</text>
+<rect x="605" y="274" width="250" height="42" rx="12" fill="#fff5e6" stroke="#e3ebf1" stroke-width="1.5"/>
+<circle cx="629" cy="295" r="9" fill="#c9882a"/>
+<path d="M623.5,295 L627.35,298.85 L635.05,290.6" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="647" y="300" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#2f3b47" text-anchor="start" font-weight="600">健壮性：奇怪输入也不崩</text>
+</svg>

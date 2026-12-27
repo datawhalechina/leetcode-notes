@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="418" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">只出现一次的数字 III：先异或找到两个答案不同的那一位，再按这一位分成两组</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">nums = [1, 2, 1, 3, 2, 5] → 3 和 5 各出现一次，其余都出现两次</text>
+<rect x="262" y="100" width="56" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="290.0" y="125.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="330" y="100" width="56" height="40" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="358.0" y="125.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<rect x="398" y="100" width="56" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="426.0" y="125.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="466" y="100" width="56" height="40" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="494.0" y="125.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<rect x="534" y="100" width="56" height="40" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="562.0" y="125.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<rect x="602" y="100" width="56" height="40" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="630.0" y="125.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">5</text>
+<rect x="120" y="158" width="680" height="62" rx="14" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="460" y="184" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#2f3b47" text-anchor="middle" font-weight="550">全部异或：1 ^ 2 ^ 1 ^ 3 ^ 2 ^ 5 = 3 ^ 5 = 6 = (110)₂</text>
+<text x="460" y="208" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#2f3b47" text-anchor="middle" font-weight="550">两个答案在第 1 位不同 → diff = 6 &amp; (-6) = 2（只留最低的那一个 1）</text>
+<rect x="48" y="240" width="400" height="94" rx="14" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="68" y="268" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#2f3b47" text-anchor="start" font-weight="700">bit1 = 1 的组（和 2 按位与不为 0）</text>
+<rect x="68" y="284" width="46" height="34" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="91.0" y="306.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<rect x="122" y="284" width="46" height="34" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="145.0" y="306.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<rect x="176" y="284" width="46" height="34" rx="8" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.6"/>
+<text x="199.0" y="306.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="242" y="306" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#3a9e6a" text-anchor="start" font-weight="600">异或：2 ^ 3 ^ 2 = 3</text>
+<rect x="472" y="240" width="400" height="94" rx="14" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="492" y="268" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#2f3b47" text-anchor="start" font-weight="700">bit1 = 0 的组（和 2 按位与为 0）</text>
+<rect x="492" y="284" width="46" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="515.0" y="306.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="546" y="284" width="46" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="569.0" y="306.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="600" y="284" width="46" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="623.0" y="306.04" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">5</text>
+<text x="666" y="306" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#3a9e6a" text-anchor="start" font-weight="600">异或：1 ^ 1 ^ 5 = 5</text>
+<text x="48" y="374" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#3a9e6a" text-anchor="start" font-weight="700">两组各自异或得到 3 和 5 → 返回 [3, 5]。</text>
+<text x="48" y="398" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#647688" text-anchor="start" font-weight="400">为什么能分开？3 ^ 5 = 6 里为 1 的位，说明 3 和 5 在这些位上不同；按最低的不同位分组，两个答案一定分到不同的组。</text>
+</svg>

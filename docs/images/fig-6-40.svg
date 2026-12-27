@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="588" viewBox="0 0 920 588" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="586" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">异或的四条性质：位置能换、括号能加、相同的抵消、和 0 异或不变</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">用这四条规矩，把 4 ^ 1 ^ 2 ^ 1 ^ 2 一步步化简，答案一眼看出是 4</text>
+<rect x="44" y="94" width="408" height="72" rx="12" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.5"/>
+<text x="62" y="126" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.4" fill="#229c91" text-anchor="start" font-weight="700">a ^ a = 0</text>
+<text x="62" y="150" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#2f3b47" text-anchor="start" font-weight="600">相同的两个数抵消成 0</text>
+<rect x="468" y="94" width="408" height="72" rx="12" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.5"/>
+<text x="486" y="126" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.4" fill="#4aa7c2" text-anchor="start" font-weight="700">a ^ 0 = a</text>
+<text x="486" y="150" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#2f3b47" text-anchor="start" font-weight="600">和 0 异或，数保持不变</text>
+<rect x="44" y="178" width="408" height="72" rx="12" fill="#f1edfc" stroke="#7e68cc" stroke-width="1.5"/>
+<text x="62" y="210" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.4" fill="#7e68cc" text-anchor="start" font-weight="700">a ^ b = b ^ a</text>
+<text x="62" y="234" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#2f3b47" text-anchor="start" font-weight="600">交换律：位置可以随便换</text>
+<rect x="468" y="178" width="408" height="72" rx="12" fill="#fff5e6" stroke="#c9882a" stroke-width="1.5"/>
+<text x="486" y="210" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.4" fill="#8a5a14" text-anchor="start" font-weight="700">(a ^ b) ^ c = a ^ (b ^ c)</text>
+<text x="486" y="234" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#2f3b47" text-anchor="start" font-weight="600">结合律：括号可以随便加</text>
+<rect x="44" y="266" width="832" height="248" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="64" y="296" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#2f3b47" text-anchor="start" font-weight="700">用性质化简：4 ^ 1 ^ 2 ^ 1 ^ 2</text>
+<rect x="94" y="309.0" width="40" height="34" rx="8" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="114.0" y="331.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#8a5a14" text-anchor="middle" font-weight="700">4</text>
+<text x="147.0" y="330.8" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.0" fill="#647688" text-anchor="middle" font-weight="700">^</text>
+<rect x="160" y="309.0" width="40" height="34" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.6"/>
+<text x="180.0" y="331.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<text x="213.0" y="330.8" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.0" fill="#647688" text-anchor="middle" font-weight="700">^</text>
+<rect x="226" y="309.0" width="40" height="34" rx="8" fill="#f1edfc" stroke="#7e68cc" stroke-width="1.6"/>
+<text x="246.0" y="331.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#7e68cc" text-anchor="middle" font-weight="700">2</text>
+<text x="279.0" y="330.8" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.0" fill="#647688" text-anchor="middle" font-weight="700">^</text>
+<rect x="292" y="309.0" width="40" height="34" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.6"/>
+<text x="312.0" y="331.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<text x="345.0" y="330.8" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.0" fill="#647688" text-anchor="middle" font-weight="700">^</text>
+<rect x="358" y="309.0" width="40" height="34" rx="8" fill="#f1edfc" stroke="#7e68cc" stroke-width="1.6"/>
+<text x="378.0" y="331.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#7e68cc" text-anchor="middle" font-weight="700">2</text>
+<text x="506" y="330.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#647688" text-anchor="start" font-weight="500">原式：5 个数依次异或</text>
+<text x="74" y="381.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#647688" text-anchor="middle" font-weight="700">=</text>
+<rect x="94" y="359.0" width="40" height="34" rx="8" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="114.0" y="381.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#8a5a14" text-anchor="middle" font-weight="700">4</text>
+<text x="147.0" y="380.8" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.0" fill="#647688" text-anchor="middle" font-weight="700">^</text>
+<text x="167.0" y="381.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="600">(</text>
+<rect x="174" y="359.0" width="40" height="34" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.6"/>
+<text x="194.0" y="381.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<text x="225.0" y="380.8" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.0" fill="#647688" text-anchor="middle" font-weight="700">^</text>
+<rect x="236" y="359.0" width="40" height="34" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.6"/>
+<text x="256.0" y="381.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#229c91" text-anchor="middle" font-weight="700">1</text>
+<text x="283.0" y="381.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="600">)</text>
+<text x="303.0" y="380.8" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.0" fill="#647688" text-anchor="middle" font-weight="700">^</text>
+<text x="323.0" y="381.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="600">(</text>
+<rect x="330" y="359.0" width="40" height="34" rx="8" fill="#f1edfc" stroke="#7e68cc" stroke-width="1.6"/>
+<text x="350.0" y="381.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#7e68cc" text-anchor="middle" font-weight="700">2</text>
+<text x="381.0" y="380.8" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.0" fill="#647688" text-anchor="middle" font-weight="700">^</text>
+<rect x="392" y="359.0" width="40" height="34" rx="8" fill="#f1edfc" stroke="#7e68cc" stroke-width="1.6"/>
+<text x="412.0" y="381.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#7e68cc" text-anchor="middle" font-weight="700">2</text>
+<text x="439.0" y="381.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15.5" fill="#2f3b47" text-anchor="middle" font-weight="600">)</text>
+<text x="506" y="380.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="600">① 换位置、加括号：相同的数凑成一对</text>
+<text x="74" y="431.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#647688" text-anchor="middle" font-weight="700">=</text>
+<rect x="94" y="409.0" width="40" height="34" rx="8" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="114.0" y="431.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#8a5a14" text-anchor="middle" font-weight="700">4</text>
+<text x="147.0" y="430.8" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.0" fill="#647688" text-anchor="middle" font-weight="700">^</text>
+<rect x="160" y="409.0" width="40" height="34" rx="8" fill="#e6f7f5" stroke="#7fd3cb" stroke-width="1.6"/>
+<text x="180.0" y="431.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#229c91" text-anchor="middle" font-weight="700">0</text>
+<text x="213.0" y="430.8" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14.0" fill="#647688" text-anchor="middle" font-weight="700">^</text>
+<rect x="226" y="409.0" width="40" height="34" rx="8" fill="#f1edfc" stroke="#7e68cc" stroke-width="1.6"/>
+<text x="246.0" y="431.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#7e68cc" text-anchor="middle" font-weight="700">0</text>
+<text x="506" y="430.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="600">② 每对相同数抵消：1 ^ 1 = 0、2 ^ 2 = 0</text>
+<text x="74" y="481.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#647688" text-anchor="middle" font-weight="700">=</text>
+<rect x="94" y="459.0" width="40" height="34" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="114.0" y="481.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15.5" fill="#3a9e6a" text-anchor="middle" font-weight="700">4</text>
+<text x="506" y="480.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#3a9e6a" text-anchor="start" font-weight="700">③ 4 和 0 异或还是 4 → 答案就是 4</text>
+<text x="48" y="540" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">记住这四条就够了：做题时只要敢「换位置、加括号」，剩下的全是成对抵消。</text>
+<text x="48" y="564" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">所以「找出唯一出现一次的数」= 全部异或：成对的先后抵消成 0，落单的那个和一堆 0 异或，还是它自己。</text>
+</svg>

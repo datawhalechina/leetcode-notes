@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="366" viewBox="0 0 920 366" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="364" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">字符在电脑里存的是编号：ord() 查编号，chr() 换回字符</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">ASCII 给英文和符号编了号；中文等各国文字由 Unicode 统一编号，存文件时再按 UTF-8 编成字节</text>
+<rect x="44" y="78" width="418" height="232" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="64" y="110" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="start" font-weight="700">ord(字符) → 编号</text>
+<rect x="68" y="132" width="42" height="36" rx="8" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="89" y="157" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<path d="M116,150 L148,150" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="154" y="132" width="70" height="36" rx="18" fill="#eef4f9" stroke="#c8d8e4" stroke-width="1.4"/>
+<text x="189" y="156" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">48</text>
+<rect x="264" y="132" width="42" height="36" rx="8" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="285" y="157" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<path d="M312,150 L344,150" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="350" y="132" width="70" height="36" rx="18" fill="#eef4f9" stroke="#c8d8e4" stroke-width="1.4"/>
+<text x="385" y="156" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">49</text>
+<rect x="68" y="186" width="42" height="36" rx="8" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="89" y="211" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">A</text>
+<path d="M116,204 L148,204" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="154" y="186" width="70" height="36" rx="18" fill="#eef4f9" stroke="#c8d8e4" stroke-width="1.4"/>
+<text x="189" y="210" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">65</text>
+<rect x="264" y="186" width="42" height="36" rx="8" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="285" y="211" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">B</text>
+<path d="M312,204 L344,204" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="350" y="186" width="70" height="36" rx="18" fill="#eef4f9" stroke="#c8d8e4" stroke-width="1.4"/>
+<text x="385" y="210" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">66</text>
+<rect x="68" y="240" width="42" height="36" rx="8" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="89" y="265" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<path d="M116,258 L148,258" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="154" y="240" width="70" height="36" rx="18" fill="#eef4f9" stroke="#c8d8e4" stroke-width="1.4"/>
+<text x="189" y="264" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">97</text>
+<rect x="264" y="240" width="42" height="36" rx="8" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="285" y="265" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">b</text>
+<path d="M312,258 L344,258" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="350" y="240" width="70" height="36" rx="18" fill="#eef4f9" stroke="#c8d8e4" stroke-width="1.4"/>
+<text x="385" y="264" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="14" fill="#2f3b47" text-anchor="middle" font-weight="700">98</text>
+<text x="64" y="300" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#647688" text-anchor="start" font-weight="400">反过来：chr(97) → &#x27;a&#x27;；&#x27;a&#x27; + 1 → 报错，字符不能直接加 1</text>
+<rect x="474" y="78" width="402" height="232" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="494" y="110" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#4aa7c2" text-anchor="start" font-weight="700">中文：Unicode 编号 + UTF-8 字节</text>
+<text x="494" y="138" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="600">每个字符只有一个编号：ord(&#x27;中&#x27;) = 20013</text>
+<text x="494" y="162" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">存成文件时按 UTF-8 编成字节：</text>
+<rect x="494" y="180" width="40" height="34" rx="8" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.4"/>
+<text x="514" y="203" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">a</text>
+<path d="M540,197 L568,197" fill="none" stroke="#6b7c8d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="574" y="180" width="44" height="34" rx="8" fill="#eef4f9" stroke="#c8d8e4" stroke-width="1.4"/>
+<text x="596" y="203" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="13" fill="#2f3b47" text-anchor="middle" font-weight="700">61</text>
+<text x="628" y="203" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#229c91" text-anchor="start" font-weight="600">1 个字节</text>
+<rect x="494" y="230" width="40" height="34" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.4"/>
+<text x="514" y="253" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">中</text>
+<path d="M540,247 L568,247" fill="none" stroke="#6b7c8d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="574" y="230" width="42" height="34" rx="8" fill="#eef4f9" stroke="#c8d8e4" stroke-width="1.4"/>
+<text x="595" y="253" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">E4</text>
+<rect x="620" y="230" width="42" height="34" rx="8" fill="#eef4f9" stroke="#c8d8e4" stroke-width="1.4"/>
+<text x="641" y="253" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">B8</text>
+<rect x="666" y="230" width="42" height="34" rx="8" fill="#eef4f9" stroke="#c8d8e4" stroke-width="1.4"/>
+<text x="687" y="253" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="12" fill="#2f3b47" text-anchor="middle" font-weight="700">AD</text>
+<text x="716" y="253" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#4aa7c2" text-anchor="start" font-weight="600">3 个字节</text>
+<text x="494" y="294" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.2" fill="#7e68cc" text-anchor="start" font-weight="600">len(&#x27;中&#x27;) 是 1（字符数）；len(&#x27;中&#x27;.encode(&#x27;utf-8&#x27;)) 才是 3（字节数）</text>
+<text x="48" y="342" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#647688" text-anchor="start" font-weight="400">记住：字符 ≠ 字节。&#x27;A&#x27; 的编号是 65，存成 UTF-8 只占 1 个字节；&#x27;中&#x27; 的编号是 20013，存成 UTF-8 要占 3 个字节。</text>
+</svg>

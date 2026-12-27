@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="342" viewBox="0 0 920 342" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="340" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">只出现一次的数字：把所有数异或起来，成对的会互相抵消</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">nums = [4, 1, 2, 1, 2] → 4</text>
+<text x="48" y="146" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#647688" text-anchor="start" font-weight="600">nums[i]</text>
+<rect x="250" y="120" width="64" height="40" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="282.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">4</text>
+<rect x="324" y="120" width="64" height="40" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="356.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="398" y="120" width="64" height="40" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="430.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<rect x="472" y="120" width="64" height="40" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="504.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<rect x="546" y="120" width="64" height="40" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="578.0" y="145.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="48" y="202" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#647688" text-anchor="start" font-weight="600">累积异或</text>
+<rect x="250" y="176" width="64" height="40" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="282.0" y="201.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">4</text>
+<rect x="324" y="176" width="64" height="40" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="356.0" y="201.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">5</text>
+<rect x="398" y="176" width="64" height="40" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="430.0" y="201.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">7</text>
+<rect x="472" y="176" width="64" height="40" rx="8" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.6"/>
+<text x="504.0" y="201.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">6</text>
+<rect x="546" y="176" width="64" height="40" rx="8" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.6"/>
+<text x="578.0" y="201.4" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#2f3b47" text-anchor="middle" font-weight="700">4</text>
+<text x="48" y="262" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#3a9e6a" text-anchor="start" font-weight="600">最后剩下 4：1 和 1 抵消成 0，2 和 2 抵消成 0，4 ^ 0 ^ 0 = 4。</text>
+<text x="48" y="288" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#2f3b47" text-anchor="start" font-weight="550">异或的性质：a ^ a = 0，a ^ 0 = a，a ^ b = b ^ a。成对的数不管排在哪，最后都会两两抵消。</text>
+<text x="48" y="314" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#647688" text-anchor="start" font-weight="400">只需要一个变量 ans 一路异或 → 时间 O(n)，空间 O(1)。</text>
+</svg>

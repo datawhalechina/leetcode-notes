@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="306" viewBox="0 0 920 306" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="304" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="60" y="34" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18" fill="#2f3b47" text-anchor="start" font-weight="700">四种逻辑结构：数据之间是什么关系</text>
+<rect x="22" y="56" width="210" height="230" rx="16" fill="#ffffff" stroke="#e3ebf1" stroke-width="1.5"/>
+<rect x="81.0" y="72" width="92" height="30" rx="15.0" fill="#f98a8a"/><text x="127.0" y="91.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">集合结构</text>
+<text x="127.0" y="120" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="middle" font-weight="400">彼此独立</text>
+<ellipse cx="127.0" cy="206" rx="80" ry="56" fill="#fdeeee" stroke="#f3bfbf" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="89.0" cy="180" r="12" fill="#f98a8a" filter="url(#sh)"/>
+<circle cx="137.0" cy="172" r="12" fill="#9ed8ea" filter="url(#sh)"/>
+<circle cx="173.0" cy="188" r="12" fill="#fbbf6b" filter="url(#sh)"/>
+<circle cx="113.0" cy="210" r="12" fill="#b8a7f0" filter="url(#sh)"/>
+<circle cx="157.0" cy="226" r="12" fill="#3ec6b8" filter="url(#sh)"/>
+<circle cx="83.0" cy="232" r="12" fill="#7fd3a0" filter="url(#sh)"/>
+<circle cx="125.0" cy="244" r="12" fill="#ffd98a" filter="url(#sh)"/>
+<rect x="244" y="56" width="210" height="230" rx="16" fill="#ffffff" stroke="#e3ebf1" stroke-width="1.5"/>
+<rect x="303.0" y="72" width="92" height="30" rx="15.0" fill="#4aa7c2"/><text x="349.0" y="91.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">线性结构</text>
+<text x="349.0" y="120" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="middle" font-weight="400">一对一</text>
+<line x1="290.0" y1="206" x2="300.0" y2="206" stroke="#b9c8d4" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="326.0" y1="206" x2="336.0" y2="206" stroke="#b9c8d4" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="362.0" y1="206" x2="372.0" y2="206" stroke="#b9c8d4" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="398.0" y1="206" x2="408.0" y2="206" stroke="#b9c8d4" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="277.0" cy="206" r="13" fill="#9ed8ea" filter="url(#sh)"/><text x="277.0" y="210.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#22414d" text-anchor="middle" font-weight="700">1</text>
+<circle cx="313.0" cy="206" r="13" fill="#9ed8ea" filter="url(#sh)"/><text x="313.0" y="210.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#22414d" text-anchor="middle" font-weight="700">2</text>
+<circle cx="349.0" cy="206" r="13" fill="#9ed8ea" filter="url(#sh)"/><text x="349.0" y="210.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#22414d" text-anchor="middle" font-weight="700">3</text>
+<circle cx="385.0" cy="206" r="13" fill="#9ed8ea" filter="url(#sh)"/><text x="385.0" y="210.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#22414d" text-anchor="middle" font-weight="700">4</text>
+<circle cx="421.0" cy="206" r="13" fill="#9ed8ea" filter="url(#sh)"/><text x="421.0" y="210.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#22414d" text-anchor="middle" font-weight="700">5</text>
+<rect x="466" y="56" width="210" height="230" rx="16" fill="#ffffff" stroke="#e3ebf1" stroke-width="1.5"/>
+<rect x="525.0" y="72" width="92" height="30" rx="15.0" fill="#c9882a"/><text x="571.0" y="91.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#5b3a12" text-anchor="middle" font-weight="700">树形结构</text>
+<text x="571.0" y="120" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="middle" font-weight="400">一对多</text>
+<line x1="571.0" y1="168" x2="527.0" y2="188" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="571.0" y1="168" x2="615.0" y2="188" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="527.0" y1="212" x2="505.0" y2="238" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="527.0" y1="212" x2="549.0" y2="238" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="615.0" y1="212" x2="593.0" y2="238" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="615.0" y1="212" x2="637.0" y2="238" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="571.0" cy="156" r="13" fill="#fbbf6b" filter="url(#sh)"/><text x="571.0" y="160.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#5b3a12" text-anchor="middle" font-weight="700">1</text>
+<circle cx="527.0" cy="200" r="13" fill="#fbbf6b" filter="url(#sh)"/><text x="527.0" y="204.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#5b3a12" text-anchor="middle" font-weight="700">2</text>
+<circle cx="615.0" cy="200" r="13" fill="#fbbf6b" filter="url(#sh)"/><text x="615.0" y="204.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#5b3a12" text-anchor="middle" font-weight="700">3</text>
+<circle cx="505.0" cy="250" r="13" fill="#fbbf6b" filter="url(#sh)"/><text x="505.0" y="254.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#5b3a12" text-anchor="middle" font-weight="700">4</text>
+<circle cx="549.0" cy="250" r="13" fill="#fbbf6b" filter="url(#sh)"/><text x="549.0" y="254.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#5b3a12" text-anchor="middle" font-weight="700">5</text>
+<circle cx="593.0" cy="250" r="13" fill="#fbbf6b" filter="url(#sh)"/><text x="593.0" y="254.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#5b3a12" text-anchor="middle" font-weight="700">6</text>
+<circle cx="637.0" cy="250" r="13" fill="#fbbf6b" filter="url(#sh)"/><text x="637.0" y="254.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12" fill="#5b3a12" text-anchor="middle" font-weight="700">7</text>
+<rect x="688" y="56" width="210" height="230" rx="16" fill="#ffffff" stroke="#e3ebf1" stroke-width="1.5"/>
+<rect x="747.0" y="72" width="92" height="30" rx="15.0" fill="#229c91"/><text x="793.0" y="91.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">图形结构</text>
+<text x="793.0" y="120" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="middle" font-weight="400">多对多</text>
+<line x1="793.0" y1="158.0" x2="846.6935750346352" y2="182.0" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="846.6935750346352" y1="182.0" x2="846.6935750346352" y2="230.0" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="846.6935750346352" y1="230.0" x2="793.0" y2="254.0" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="793.0" y1="254.0" x2="739.3064249653648" y2="230.0" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="739.3064249653648" y1="230.0" x2="739.3064249653648" y2="182.0" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="739.3064249653648" y1="182.0" x2="793.0" y2="158.0" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="793.0" y1="158.0" x2="846.6935750346352" y2="230.0" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="846.6935750346352" y1="182.0" x2="739.3064249653648" y2="230.0" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="793.0" y1="254.0" x2="739.3064249653648" y2="182.0" stroke="#c8d5e0" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="793.0" cy="158.0" r="13" fill="#3ec6b8" filter="url(#sh)"/>
+<circle cx="846.6935750346352" cy="182.0" r="13" fill="#3ec6b8" filter="url(#sh)"/>
+<circle cx="846.6935750346352" cy="230.0" r="13" fill="#3ec6b8" filter="url(#sh)"/>
+<circle cx="793.0" cy="254.0" r="13" fill="#3ec6b8" filter="url(#sh)"/>
+<circle cx="739.3064249653648" cy="230.0" r="13" fill="#3ec6b8" filter="url(#sh)"/>
+<circle cx="739.3064249653648" cy="182.0" r="13" fill="#3ec6b8" filter="url(#sh)"/>
+</svg>

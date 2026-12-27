@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="432" viewBox="0 0 920 432" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="430" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">环形链表：slow 走 1 步，fast 走 2 步，进环后一定会相遇</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">head = [3, 2, 0, −4]，最后一个节点又连回 2（pos = 1）</text>
+<rect x="100" y="112" width="74" height="44" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="137.0" y="139.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<text x="137.0" y="172" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">0</text>
+<line x1="178" y1="134.0" x2="241" y2="134.0" stroke="#6b7c8d" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="246" y="112" width="74" height="44" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="283.0" y="139.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<text x="283.0" y="172" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">1</text>
+<line x1="324" y1="134.0" x2="387" y2="134.0" stroke="#6b7c8d" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="392" y="112" width="74" height="44" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="429.0" y="139.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">0</text>
+<text x="429.0" y="172" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">2</text>
+<line x1="470" y1="134.0" x2="533" y2="134.0" stroke="#6b7c8d" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="538" y="112" width="74" height="44" rx="8" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.6"/>
+<text x="575.0" y="139.76" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">−4</text>
+<text x="575.0" y="172" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="11" fill="#647688" text-anchor="middle" font-weight="400">3</text>
+<path d="M575,158 L575,194 L283,194 L283,166" fill="none" stroke="#4aa7c2" stroke-width="1.8" marker-end="url(#arr_b)"/>
+<text x="429" y="214" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#4aa7c2" text-anchor="middle" font-weight="600">−4 又连回 2：有一条环</text>
+<text x="104" y="244" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#2f3b47" text-anchor="start" font-weight="500">第 0 步　slow = 3，fast = 3（都在头节点）</text>
+<text x="104" y="278" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#2f3b47" text-anchor="start" font-weight="500">第 1 步　slow = 2，fast = 0</text>
+<text x="104" y="312" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#2f3b47" text-anchor="start" font-weight="500">第 2 步　slow = 0，fast = 2</text>
+<rect x="104" y="332" width="308.15999999999997" height="28" rx="14.0" fill="#3a9e6a" stroke="#3a9e6a" stroke-width="0"/>
+<text x="258.08" y="350.27" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#ffffff" text-anchor="middle" font-weight="700">第 3 步　slow = fast = −4：相遇，说明有环</text>
+<rect x="560" y="222" width="312" height="148" rx="14" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="580" y="248" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.4" fill="#647688" text-anchor="start" font-weight="700">为什么一定会追上？</text>
+<text x="580" y="274" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#2f3b47" text-anchor="start" font-weight="400">fast 每轮比 slow 多走 1 步。</text>
+<text x="580" y="297" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#2f3b47" text-anchor="start" font-weight="400">进了环以后，fast 就是在圈里</text>
+<text x="580" y="320" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#2f3b47" text-anchor="start" font-weight="400">追 slow，最多绕一圈就追上。</text>
+<text x="580" y="343" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#2f3b47" text-anchor="start" font-weight="400">如果没环，fast 会先走到</text>
+<text x="580" y="366" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#2f3b47" text-anchor="start" font-weight="400">None，直接返回 False。</text>
+<text x="48" y="404" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.8" fill="#2f3b47" text-anchor="start" font-weight="550">时间 O(n)：两个指针各走一遍链表；空间 O(1)：只用两个指针，不用存访问过的节点。</text>
+</svg>

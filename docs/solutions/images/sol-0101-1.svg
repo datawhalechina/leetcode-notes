@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="356" viewBox="0 0 920 356" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker>
+  <marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker>
+  <marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker>
+  <marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker>
+  <marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker>
+</defs>
+<rect x="1" y="1" width="918" height="354" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">对称二叉树：左子树的左边，要和右子树的右边比</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">root = [1, 2, 2, 3, 4, 4, 3]，沿中间那条虚线左右照镜子</text>
+<line x1="360" y1="130" x2="240" y2="168" stroke="#8a99a8" stroke-width="1.6"/>
+<line x1="360" y1="130" x2="480" y2="168" stroke="#8a99a8" stroke-width="1.6"/>
+<line x1="240" y1="212" x2="180" y2="250" stroke="#8a99a8" stroke-width="1.6"/>
+<line x1="240" y1="212" x2="300" y2="250" stroke="#8a99a8" stroke-width="1.6"/>
+<line x1="480" y1="212" x2="420" y2="250" stroke="#8a99a8" stroke-width="1.6"/>
+<line x1="480" y1="212" x2="540" y2="250" stroke="#8a99a8" stroke-width="1.6"/>
+<line x1="204" y1="272" x2="516" y2="272" stroke="#c9882a" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="324" y1="272" x2="396" y2="272" stroke="#c9882a" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="264" y1="190" x2="456" y2="190" stroke="#c9882a" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="360" y1="96" x2="360" y2="306" stroke="#b8c6d4" stroke-width="1.4" stroke-dasharray="6 5"/>
+<circle cx="360" cy="108" r="22" fill="#ffffff" stroke="#dfe8ee" stroke-width="1.7"/>
+<text x="360" y="113" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">1</text>
+<circle cx="240" cy="190" r="22" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.7"/>
+<text x="240" y="195" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<circle cx="480" cy="190" r="22" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.7"/>
+<text x="480" y="195" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<circle cx="180" cy="272" r="22" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.7"/>
+<text x="180" y="277" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<circle cx="300" cy="272" r="22" fill="#eaf5fa" stroke="#4aa7c2" stroke-width="1.7"/>
+<text x="300" y="277" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">4</text>
+<circle cx="420" cy="272" r="22" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.7"/>
+<text x="420" y="277" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">4</text>
+<circle cx="540" cy="272" r="22" fill="#fff5e6" stroke="#f6dfc0" stroke-width="1.7"/>
+<text x="540" y="277" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="16" fill="#2f3b47" text-anchor="middle" font-weight="700">3</text>
+<rect x="600" y="96" width="284" height="196" rx="14" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="616" y="122" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.2" fill="#647688" text-anchor="start" font-weight="700">镜像检查</text>
+<text x="616" y="152" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">3（左子树的左） = 3（右子树的右） ✓</text>
+<text x="616" y="176" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">4（左子树的右） = 4（右子树的左） ✓</text>
+<text x="616" y="200" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">2 = 2 ✓，里面两层都对上了</text>
+<text x="616" y="224" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#3a9e6a" text-anchor="start" font-weight="700">→ 整棵树左右对称，返回 True</text>
+<text x="616" y="248" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">反例：右边最后一层换成 [·, 3]</text>
+<text x="616" y="272" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#2f3b47" text-anchor="start" font-weight="400">就变成 3 对 null 或 4 对 3，返回 False</text>
+<text x="48" y="338" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#647688" text-anchor="start" font-weight="400">检查两个节点 a、b 是否互为镜像：a、b 都空 → True；只有一个空或值不同 → False；否则继续比 (a.left, b.right) 和 (a.right, b.left)。</text>
+</svg>

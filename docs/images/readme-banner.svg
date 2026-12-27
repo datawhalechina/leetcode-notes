@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDF4FF"/>
+      <stop offset="0.55" stop-color="#F8FBFF"/>
+      <stop offset="1" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F2F7FF"/>
+    </linearGradient>
+    <filter id="sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1E3A8A" flood-opacity="0.13"/>
+    </filter>
+    <filter id="sh2" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#1E3A8A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="440" fill="url(#bg)"/>
+  <circle cx="1120" cy="30" r="170" fill="#DBEAFE" opacity="0.55"/>
+  <circle cx="30" cy="430" r="130" fill="#D1FAE5" opacity="0.55"/>
+  <circle cx="740" cy="250" r="90" fill="#EDE9FE" opacity="0.40"/>
+
+  <!-- 装饰星点 -->
+  <path d="M0,-10 C1.5,-3 3,-1.5 10,0 C3,1.5 1.5,3 0,10 C-1.5,3 -3,1.5 -10,0 C-3,-1.5 -1.5,-3 0,-10Z" transform="translate(726,74)" fill="#FBBF24"/>
+  <path d="M0,-7 C1.1,-2.2 2.2,-1.1 7,0 C2.2,1.1 1.1,2.2 0,7 C-1.1,2.2 -2.2,1.1 -7,0 C-2.2,-1.1 -1.1,-2.2 0,-7Z" transform="translate(758,352)" fill="#60A5FA"/>
+  <circle cx="1168" cy="196" r="4.5" fill="#F472B6" opacity="0.85"/>
+  <circle cx="700" cy="330" r="4" fill="#FBBF24" opacity="0.85"/>
+
+  <!-- 左上：Logo 行 -->
+  <g transform="translate(72 56)">
+    <rect width="44" height="44" rx="11" fill="#2B4FD8"/>
+    <rect x="9" y="23.5" width="5.5" height="12.5" rx="2.7" fill="#FFFFFF"/>
+    <rect x="16.5" y="16.5" width="5.5" height="19.5" rx="2.7" fill="#FFFFFF"/>
+    <rect x="24" y="9" width="5.5" height="27" rx="2.7" fill="#FFFFFF" opacity="0.9"/>
+    <rect x="31.5" y="19" width="5.5" height="17" rx="2.7" fill="#FFD166"/>
+    <text x="58" y="30" font-size="21" font-weight="700" fill="#1E3A8A" letter-spacing="2.4">LEETCODE NOTES</text>
+  </g>
+
+  <!-- 左侧文案 -->
+  <text x="72" y="184" font-size="58" font-weight="800" fill="#0F1E3D">LeetCode 算法笔记</text>
+  <text x="72" y="226" font-size="21" font-weight="500" fill="#2B4FD8">从零开始学算法 · 写给零基础读者的算法与数据结构教程</text>
+
+  <!-- 数据胶囊 -->
+  <g font-size="16" font-weight="600" text-anchor="middle">
+    <rect x="72" y="253" width="116" height="34" rx="17" fill="#FFFFFF" stroke="#DCE7FF" stroke-width="1.5"/>
+    <text x="130" y="276" fill="#1E3A8A">9 章 54 篇</text>
+    <rect x="204" y="253" width="174" height="34" rx="17" fill="#FFFFFF" stroke="#DCE7FF" stroke-width="1.5"/>
+    <text x="291" y="276" fill="#1E3A8A">500 幅手绘示意图</text>
+    <rect x="394" y="253" width="236" height="34" rx="17" fill="#FFFFFF" stroke="#DCE7FF" stroke-width="1.5"/>
+    <text x="512" y="276" fill="#1E3A8A">113 篇高频热门题目题解</text>
+  </g>
+
+  <line x1="72" y1="346" x2="630" y2="346" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="72" y="382" font-size="17" fill="#64748B">https://datawhalechina.github.io/leetcode-notes</text>
+
+  <!-- 右侧：二分查找卡片 -->
+  <g filter="url(#sh)">
+    <rect x="790" y="66" width="360" height="298" rx="26" fill="url(#card)" stroke="#DCE7FF" stroke-width="2"/>
+  </g>
+  <text x="814" y="116" font-size="27" font-weight="700" fill="#0F1E3D">二分查找</text>
+  <rect x="1040" y="92" width="86" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+  <text x="1083" y="111" font-size="13" font-weight="600" fill="#047857" text-anchor="middle">O(log n)</text>
+  <text x="814" y="144" font-size="13" fill="#64748B">目标 16　有序数组里找一个数，每次排除一半</text>
+
+  <!-- 8 个格子：3 5 8 已排除 | 12 是 mid | 16 是目标 | 21 27 33 仍是候选 -->
+  <g font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="814" y="170" width="35" height="36" rx="8" fill="#F1F5F9"/>
+    <text x="831.5" y="193" fill="#94A3B8">3</text>
+    <rect x="853" y="170" width="35" height="36" rx="8" fill="#F1F5F9"/>
+    <text x="870.5" y="193" fill="#94A3B8">5</text>
+    <rect x="892" y="170" width="35" height="36" rx="8" fill="#F1F5F9"/>
+    <text x="909.5" y="193" fill="#94A3B8">8</text>
+    <rect x="931" y="170" width="35" height="36" rx="8" fill="#F59E0B"/>
+    <text x="948.5" y="193" fill="#FFFFFF">12</text>
+    <rect x="970" y="170" width="35" height="36" rx="8" fill="#10B981"/>
+    <text x="987.5" y="193" fill="#FFFFFF">16</text>
+    <rect x="1009" y="170" width="35" height="36" rx="8" fill="#EFF6FF"/>
+    <text x="1026.5" y="193" fill="#1D4ED8">21</text>
+    <rect x="1048" y="170" width="35" height="36" rx="8" fill="#EFF6FF"/>
+    <text x="1065.5" y="193" fill="#1D4ED8">27</text>
+    <rect x="1087" y="170" width="35" height="36" rx="8" fill="#EFF6FF"/>
+    <text x="1104.5" y="193" fill="#1D4ED8">33</text>
+  </g>
+
+  <!-- 指针 -->
+  <polygon points="825.5,215 837.5,215 831.5,223" fill="#94A3B8"/>
+  <rect x="820.5" y="228" width="22" height="21" rx="10.5" fill="#E2E8F0"/>
+  <text x="831.5" y="243" font-size="11.5" font-weight="700" fill="#475569" text-anchor="middle">L</text>
+
+  <polygon points="942.5,215 954.5,215 948.5,223" fill="#F59E0B"/>
+  <rect x="926.5" y="228" width="44" height="21" rx="10.5" fill="#FEF3C7"/>
+  <text x="948.5" y="243" font-size="11.5" font-weight="700" fill="#B45309" text-anchor="middle">mid</text>
+
+  <polygon points="1098.5,215 1110.5,215 1104.5,223" fill="#94A3B8"/>
+  <rect x="1093.5" y="228" width="22" height="21" rx="10.5" fill="#E2E8F0"/>
+  <text x="1104.5" y="243" font-size="11.5" font-weight="700" fill="#475569" text-anchor="middle">R</text>
+
+  <line x1="814" y1="270" x2="1126" y2="270" stroke="#E8EEF9" stroke-width="1.5"/>
+  <text x="814" y="296" font-size="13.5" fill="#64748B">mid = 12 &lt; 16 → 左半连同 12 一起排除</text>
+
+  <!-- 浮动小卡：二叉树 -->
+  <g filter="url(#sh2)">
+    <rect x="1062" y="322" width="92" height="92" rx="22" fill="#FFFFFF" stroke="#DCE7FF" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(0 6)">
+    <g stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round">
+      <line x1="1108" y1="348" x2="1086" y2="374"/>
+      <line x1="1108" y1="348" x2="1130" y2="374"/>
+    </g>
+    <g font-weight="700" text-anchor="middle" fill="#FFFFFF">
+      <circle cx="1108" cy="348" r="12" fill="#2B4FD8"/><text x="1108" y="352" font-size="11">8</text>
+      <circle cx="1086" cy="374" r="10" fill="#60A5FA"/><text x="1086" y="378" font-size="10">5</text>
+      <circle cx="1130" cy="374" r="10" fill="#F59E0B"/><text x="1130" y="378" font-size="10">12</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="508" viewBox="0 0 920 508" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="506" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">边界初始化：第一行、第一列是整张表的「地基」</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">边界格子只有一个前驱，没有选择余地；它们必须先单独填好，后面的格子才有东西可依赖</text>
+<rect x="44" y="94" width="404" height="280" rx="16" fill="#e6f7f5" stroke="#a9ded8" stroke-width="1.5"/>
+<text x="66" y="128" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#229c91" text-anchor="start" font-weight="700">计数型（62 不同路径）</text>
+<rect x="96" y="156" width="64" height="42" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="128.0" y="182.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="168" y="156" width="64" height="42" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="200.0" y="182.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="240" y="156" width="64" height="42" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="272.0" y="182.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="96" y="206" width="64" height="42" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="128.0" y="232.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="168" y="206" width="64" height="42" rx="7" fill="#fbfdfe" stroke="#b9c7d3" stroke-width="1.4"/>
+<text x="200.0" y="232.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8fa2b3" text-anchor="middle" font-weight="700"></text>
+<rect x="240" y="206" width="64" height="42" rx="7" fill="#fbfdfe" stroke="#b9c7d3" stroke-width="1.4"/>
+<text x="272.0" y="232.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8fa2b3" text-anchor="middle" font-weight="700"></text>
+<rect x="96" y="256" width="64" height="42" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="128.0" y="282.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="168" y="256" width="64" height="42" rx="7" fill="#fbfdfe" stroke="#b9c7d3" stroke-width="1.4"/>
+<text x="200.0" y="282.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8fa2b3" text-anchor="middle" font-weight="700"></text>
+<rect x="240" y="256" width="64" height="42" rx="7" fill="#fbfdfe" stroke="#b9c7d3" stroke-width="1.4"/>
+<text x="272.0" y="282.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8fa2b3" text-anchor="middle" font-weight="700"></text>
+<text x="66" y="330" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">第一行：dp[0][j] = 1（只能一路向右）</text>
+<text x="66" y="356" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">第一列：dp[i][0] = 1（只能一路向下）</text>
+<rect x="472" y="94" width="404" height="280" rx="16" fill="#eaf5fa" stroke="#a9d3e3" stroke-width="1.5"/>
+<text x="494" y="128" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.6" fill="#4aa7c2" text-anchor="start" font-weight="700">最值型（64 最小路径和）</text>
+<rect x="524" y="156" width="64" height="42" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="556.0" y="182.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<rect x="596" y="156" width="64" height="42" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="628.0" y="182.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">4</text>
+<rect x="668" y="156" width="64" height="42" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="700.0" y="182.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">5</text>
+<rect x="524" y="206" width="64" height="42" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="556.0" y="232.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">2</text>
+<rect x="596" y="206" width="64" height="42" rx="7" fill="#fbfdfe" stroke="#b9c7d3" stroke-width="1.4"/>
+<text x="628.0" y="232.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8fa2b3" text-anchor="middle" font-weight="700"></text>
+<rect x="668" y="206" width="64" height="42" rx="7" fill="#fbfdfe" stroke="#b9c7d3" stroke-width="1.4"/>
+<text x="700.0" y="232.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8fa2b3" text-anchor="middle" font-weight="700"></text>
+<rect x="524" y="256" width="64" height="42" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="556.0" y="282.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8a5a14" text-anchor="middle" font-weight="700">6</text>
+<rect x="596" y="256" width="64" height="42" rx="7" fill="#fbfdfe" stroke="#b9c7d3" stroke-width="1.4"/>
+<text x="628.0" y="282.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8fa2b3" text-anchor="middle" font-weight="700"></text>
+<rect x="668" y="256" width="64" height="42" rx="7" fill="#fbfdfe" stroke="#b9c7d3" stroke-width="1.4"/>
+<text x="700.0" y="282.2" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="15" fill="#8fa2b3" text-anchor="middle" font-weight="700"></text>
+<text x="494" y="330" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">第一行：累加 grid[0][0..j] = 1, 4, 5</text>
+<text x="494" y="356" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.8" fill="#2f3b47" text-anchor="start" font-weight="400">第一列：累加 grid[0..i][0] = 1, 2, 6</text>
+<text x="66" y="412" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#dd6161" text-anchor="start" font-weight="600">常见错误：把整个 dp 初始化成 0 或一个大数就开跑。请先想清楚「第一行 / 第一列在没有选择时等于多少」。</text>
+<text x="48" y="460" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">起点 dp[0][0] 通常就是 grid[0][0] 或 1；从 (1,1) 开始填循环，可以避免在循环里反复判断边界。</text>
+<text x="48" y="484" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">最值型若用「滚动数组」优化，上一行的 dp 还要保留上一行的旧值，所以初始化在空间优化后要更小心（见 7-21）。</text>
+</svg>

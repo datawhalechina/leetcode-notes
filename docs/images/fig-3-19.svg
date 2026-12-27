@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="398" viewBox="0 0 920 398" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="396" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">双指针速查：先问「从哪出发、每次走几步、何时停」</text>
+<rect x="48" y="66" width="168" height="34" rx="8" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.3"/>
+<text x="132.0" y="88" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#229c91" text-anchor="middle" font-weight="700">题型</text>
+<rect x="236" y="66" width="264" height="34" rx="8" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.3"/>
+<text x="368.0" y="88" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#229c91" text-anchor="middle" font-weight="700">指针怎么设</text>
+<rect x="520" y="66" width="230" height="34" rx="8" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.3"/>
+<text x="635.0" y="88" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#229c91" text-anchor="middle" font-weight="700">关键动作</text>
+<rect x="770" y="66" width="94" height="34" rx="8" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.3"/>
+<text x="817.0" y="88" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#229c91" text-anchor="middle" font-weight="700">例题</text>
+<rect x="48" y="112" width="168" height="50" rx="10" fill="#ffffff" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="236" y="112" width="264" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="520" y="112" width="230" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="770" y="112" width="94" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<text x="62" y="143" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#2f3b47" text-anchor="start" font-weight="700">找中点</text>
+<text x="248" y="142" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.6" fill="#4aa7c2" text-anchor="start" font-weight="400">slow = head，fast = head</text>
+<text x="532" y="142" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#2f3b47" text-anchor="start" font-weight="400">slow 1 步 / fast 2 步；fast 到末尾停</text>
+<text x="816" y="143" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#c9882a" text-anchor="middle" font-weight="700">876</text>
+<rect x="48" y="172" width="168" height="50" rx="10" fill="#ffffff" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="236" y="172" width="264" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="520" y="172" width="230" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="770" y="172" width="94" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<text x="62" y="203" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#2f3b47" text-anchor="start" font-weight="700">删倒数第 n 个</text>
+<text x="248" y="202" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.6" fill="#4aa7c2" text-anchor="start" font-weight="400">dummy 起；fast 先走 n 步</text>
+<text x="532" y="202" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#2f3b47" text-anchor="start" font-weight="400">同步走，fast 出界后删 slow.next</text>
+<text x="816" y="203" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#c9882a" text-anchor="middle" font-weight="700">19</text>
+<rect x="48" y="232" width="168" height="50" rx="10" fill="#ffffff" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="236" y="232" width="264" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="520" y="232" width="230" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="770" y="232" width="94" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<text x="62" y="263" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#2f3b47" text-anchor="start" font-weight="700">判断有没有环</text>
+<text x="248" y="262" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.6" fill="#4aa7c2" text-anchor="start" font-weight="400">slow = head，fast = head</text>
+<text x="532" y="262" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#2f3b47" text-anchor="start" font-weight="400">slow 1 步 / fast 2 步；相遇则有环</text>
+<text x="816" y="263" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#c9882a" text-anchor="middle" font-weight="700">141</text>
+<rect x="48" y="292" width="168" height="50" rx="10" fill="#ffffff" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="236" y="292" width="264" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="520" y="292" width="230" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<rect x="770" y="292" width="94" height="50" rx="10" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.3"/>
+<text x="62" y="323" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#2f3b47" text-anchor="start" font-weight="700">合并两个有序链表</text>
+<text x="248" y="322" font-family="'SFMono-Regular',Menlo,Consolas,'Courier New',monospace" font-size="10.6" fill="#4aa7c2" text-anchor="start" font-weight="400">p1、p2 各指一条链表的头</text>
+<text x="532" y="322" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#2f3b47" text-anchor="start" font-weight="400">谁小取谁；空了就把另一条接上</text>
+<text x="816" y="323" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#c9882a" text-anchor="middle" font-weight="700">21</text>
+<text x="48" y="376" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.9" fill="#647688" text-anchor="start" font-weight="400">写代码前先把这三句话说出来，指针怎么挪就不容易乱；画图时标清 slow / fast 当前停在哪。</text>
+</svg>

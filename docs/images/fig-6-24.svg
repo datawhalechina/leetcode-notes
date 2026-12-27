@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="498" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">子集问题：每个数只有两种选择 —— 选它，或者不选它</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">对 [1, 2, 3] 依次做决定：左分支 = 选，右分支 = 不选；走到底，路径上的数组成一个子集</text>
+<line x1="132.6" y1="268.4" x2="111.4" y2="293.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="163.4" y1="268.4" x2="184.6" y2="293.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="340.6" y1="268.4" x2="319.4" y2="293.6" stroke="#8a5a14" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="371.4" y1="268.4" x2="392.6" y2="293.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="231.4" y1="200.3" x2="168.6" y2="237.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="272.6" y1="200.3" x2="335.4" y2="237.7" stroke="#8a5a14" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="548.6" y1="268.4" x2="527.4" y2="293.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="579.4" y1="268.4" x2="600.6" y2="293.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="756.6" y1="268.4" x2="735.4" y2="293.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="787.4" y1="268.4" x2="808.6" y2="293.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="647.4" y1="200.3" x2="584.6" y2="237.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="688.6" y1="200.3" x2="751.4" y2="237.7" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="437.0" y1="132.9" x2="275.0" y2="181.1" stroke="#8a5a14" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="483.0" y1="132.9" x2="645.0" y2="181.1" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="96.0" cy="312" r="22" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="96.0" y="315.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.1" fill="#1f6b47" text-anchor="middle" font-weight="700">1,2,3</text>
+<circle cx="200.0" cy="312" r="22" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="200.0" y="315.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.1" fill="#1f6b47" text-anchor="middle" font-weight="700">1,2</text>
+<circle cx="148.0" cy="250" r="22" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="148.0" y="253.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.1" fill="#2f3b47" text-anchor="middle" font-weight="700">1,2</text>
+<circle cx="304.0" cy="312" r="22" fill="#fff5e6" stroke="#c9882a" stroke-width="1.8"/>
+<text x="304.0" y="315.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.1" fill="#8a5a14" text-anchor="middle" font-weight="700">1,3</text>
+<circle cx="408.0" cy="312" r="22" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="408.0" y="317.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.6" fill="#1f6b47" text-anchor="middle" font-weight="700">1</text>
+<circle cx="356.0" cy="250" r="22" fill="#fff5e6" stroke="#c9882a" stroke-width="1.8"/>
+<text x="356.0" y="255.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.6" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<circle cx="252.0" cy="188" r="22" fill="#fff5e6" stroke="#c9882a" stroke-width="1.8"/>
+<text x="252.0" y="193.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.6" fill="#8a5a14" text-anchor="middle" font-weight="700">1</text>
+<circle cx="512.0" cy="312" r="22" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="512.0" y="315.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.1" fill="#1f6b47" text-anchor="middle" font-weight="700">2,3</text>
+<circle cx="616.0" cy="312" r="22" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="616.0" y="317.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.6" fill="#1f6b47" text-anchor="middle" font-weight="700">2</text>
+<circle cx="564.0" cy="250" r="22" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="564.0" y="255.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.6" fill="#2f3b47" text-anchor="middle" font-weight="700">2</text>
+<circle cx="720.0" cy="312" r="22" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="720.0" y="317.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.6" fill="#1f6b47" text-anchor="middle" font-weight="700">3</text>
+<circle cx="824.0" cy="312" r="22" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="824.0" y="317.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.6" fill="#1f6b47" text-anchor="middle" font-weight="700">∅</text>
+<circle cx="772.0" cy="250" r="22" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="772.0" y="255.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.6" fill="#2f3b47" text-anchor="middle" font-weight="700">∅</text>
+<circle cx="668.0" cy="188" r="22" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="668.0" y="193.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.6" fill="#2f3b47" text-anchor="middle" font-weight="700">∅</text>
+<circle cx="460.0" cy="126" r="22" fill="#ffffff" stroke="#8fb9cb" stroke-width="1.8"/>
+<text x="460.0" y="131.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="14.6" fill="#2f3b47" text-anchor="middle" font-weight="700">∅</text>
+<rect x="87.0" y="274.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="102.0" y="286.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#4aa7c2" text-anchor="middle" font-weight="700">选</text>
+<rect x="181.0" y="274.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="196.0" y="286.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#9a8f80" text-anchor="middle" font-weight="700">不选</text>
+<rect x="295.0" y="274.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="310.0" y="286.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#8a5a14" text-anchor="middle" font-weight="700">选</text>
+<rect x="389.0" y="274.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="404.0" y="286.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#9a8f80" text-anchor="middle" font-weight="700">不选</text>
+<rect x="165.0" y="212.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="180.0" y="224.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#4aa7c2" text-anchor="middle" font-weight="700">选</text>
+<rect x="311.0" y="212.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="326.0" y="224.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#8a5a14" text-anchor="middle" font-weight="700">不选</text>
+<rect x="503.0" y="274.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="518.0" y="286.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#4aa7c2" text-anchor="middle" font-weight="700">选</text>
+<rect x="597.0" y="274.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="612.0" y="286.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#9a8f80" text-anchor="middle" font-weight="700">不选</text>
+<rect x="711.0" y="274.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="726.0" y="286.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#4aa7c2" text-anchor="middle" font-weight="700">选</text>
+<rect x="805.0" y="274.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="820.0" y="286.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#9a8f80" text-anchor="middle" font-weight="700">不选</text>
+<rect x="581.0" y="212.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="596.0" y="224.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#4aa7c2" text-anchor="middle" font-weight="700">选</text>
+<rect x="727.0" y="212.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="742.0" y="224.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#9a8f80" text-anchor="middle" font-weight="700">不选</text>
+<rect x="321.0" y="150.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="336.0" y="162.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#8a5a14" text-anchor="middle" font-weight="700">选</text>
+<rect x="571.0" y="150.0" width="30" height="16" rx="5" fill="#ffffff" opacity="0.92"/>
+<text x="586.0" y="162.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.6" fill="#9a8f80" text-anchor="middle" font-weight="700">不选</text>
+<rect x="282.0" y="370.0" width="356" height="28" rx="14.0" fill="#fff5e6" stroke="#c9882a" stroke-width="1.4"/>
+<text x="460" y="388.1" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.8" fill="#8a5a14" text-anchor="middle" font-weight="700">路径：选 1 → 不选 2 → 选 3　⇒　子集 {1, 3}</text>
+
+<text x="460" y="418" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.0" fill="#647688" text-anchor="middle" font-weight="400">3 个数，每个数 2 种选择：共 2³ = 8 个子集（含空集 ∅）</text>
+<text x="48" y="454" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">子集树和全排列树长得不一样：子集每个数只有「选 / 不选」两种去向，所以它是满二叉树，叶子 2ⁿ 个。</text>
+<text x="48" y="478" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.6" fill="#647688" text-anchor="start" font-weight="400">记录答案的时机在每个节点：走到任意一层，path 里的数就已经是一个子集；叶子只是最长的那些。</text>
+</svg>

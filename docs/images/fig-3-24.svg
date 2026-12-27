@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="444" viewBox="0 0 920 444" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="442" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">括号匹配：左括号入栈，右括号和栈顶配对</text>
+<path d="M148,233.0 L180,233.0" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M264,233.0 L296,233.0" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M380,233.0 L412,233.0" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M496,233.0 L528,233.0" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M612,233.0 L644,233.0" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M728,233.0 L760,233.0" fill="none" stroke="#6b7c8d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<text x="106" y="94" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#647688" text-anchor="middle" font-weight="700">开始</text>
+<path d="M67.0,182 L67.0,274 Q67.0,284 77.0,284 L135.0,284 Q145.0,284 145.0,274 L145.0,182 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M67.0,182 L67.0,274 Q67.0,284 77.0,284 L135.0,284 Q145.0,284 145.0,274 L145.0,182" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="106" y="238" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#647688" text-anchor="middle" font-weight="700">空栈</text>
+<text x="106" y="310" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#647688" text-anchor="middle" font-weight="700">—</text>
+<text x="222" y="94" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#2f3b47" text-anchor="middle" font-weight="700">读 {</text>
+<path d="M222,112 L222,176" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M183.0,182 L183.0,274 Q183.0,284 193.0,284 L251.0,284 Q261.0,284 261.0,274 L261.0,182 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M183.0,182 L183.0,274 Q183.0,284 193.0,284 L251.0,284 Q261.0,284 261.0,274 L261.0,182" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="189.0" y="252" width="66" height="26" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="222" y="269.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#8a5a14" text-anchor="middle" font-weight="700">{</text>
+<text x="222" y="310" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#229c91" text-anchor="middle" font-weight="700">入栈 {</text>
+<text x="338" y="94" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#2f3b47" text-anchor="middle" font-weight="700">读 (</text>
+<path d="M338,112 L338,176" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M299.0,182 L299.0,274 Q299.0,284 309.0,284 L367.0,284 Q377.0,284 377.0,274 L377.0,182 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M299.0,182 L299.0,274 Q299.0,284 309.0,284 L367.0,284 Q377.0,284 377.0,274 L377.0,182" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="305.0" y="252" width="66" height="26" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="338" y="269.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#2f3b47" text-anchor="middle" font-weight="700">{</text>
+<rect x="305.0" y="222" width="66" height="26" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="338" y="239.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#8a5a14" text-anchor="middle" font-weight="700">(</text>
+<text x="338" y="310" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#229c91" text-anchor="middle" font-weight="700">入栈 (</text>
+<text x="454" y="94" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#2f3b47" text-anchor="middle" font-weight="700">读 [</text>
+<path d="M454,112 L454,176" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M415.0,182 L415.0,274 Q415.0,284 425.0,284 L483.0,284 Q493.0,284 493.0,274 L493.0,182 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M415.0,182 L415.0,274 Q415.0,284 425.0,284 L483.0,284 Q493.0,284 493.0,274 L493.0,182" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="421.0" y="252" width="66" height="26" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="454" y="269.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#2f3b47" text-anchor="middle" font-weight="700">{</text>
+<rect x="421.0" y="222" width="66" height="26" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="454" y="239.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#2f3b47" text-anchor="middle" font-weight="700">(</text>
+<rect x="421.0" y="192" width="66" height="26" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="454" y="209.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#8a5a14" text-anchor="middle" font-weight="700">[</text>
+<text x="454" y="310" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#229c91" text-anchor="middle" font-weight="700">入栈 [</text>
+<text x="570" y="94" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#2f3b47" text-anchor="middle" font-weight="700">读 ]</text>
+<rect x="541" y="116" width="58" height="26" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="570" y="133.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#8a5a14" text-anchor="middle" font-weight="700">[</text>
+<path d="M570,176 L570,148" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M531.0,182 L531.0,274 Q531.0,284 541.0,284 L599.0,284 Q609.0,284 609.0,274 L609.0,182 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M531.0,182 L531.0,274 Q531.0,284 541.0,284 L599.0,284 Q609.0,284 609.0,274 L609.0,182" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="537.0" y="252" width="66" height="26" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="570" y="269.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#2f3b47" text-anchor="middle" font-weight="700">{</text>
+<rect x="537.0" y="222" width="66" height="26" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="570" y="239.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#2f3b47" text-anchor="middle" font-weight="700">(</text>
+<text x="570" y="310" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#c9882a" text-anchor="middle" font-weight="700">弹出 [</text>
+<text x="686" y="94" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#2f3b47" text-anchor="middle" font-weight="700">读 )</text>
+<rect x="657" y="116" width="58" height="26" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="686" y="133.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#8a5a14" text-anchor="middle" font-weight="700">(</text>
+<path d="M686,176 L686,148" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M647.0,182 L647.0,274 Q647.0,284 657.0,284 L715.0,284 Q725.0,284 725.0,274 L725.0,182 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M647.0,182 L647.0,274 Q647.0,284 657.0,284 L715.0,284 Q725.0,284 725.0,274 L725.0,182" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="653.0" y="252" width="66" height="26" rx="7" fill="#e6f7f5" stroke="#bfe7e2" stroke-width="1.6"/>
+<text x="686" y="269.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#2f3b47" text-anchor="middle" font-weight="700">{</text>
+<text x="686" y="310" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#c9882a" text-anchor="middle" font-weight="700">弹出 (</text>
+<text x="802" y="94" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.0" fill="#2f3b47" text-anchor="middle" font-weight="700">读 }</text>
+<rect x="773" y="116" width="58" height="26" rx="7" fill="#fff5e6" stroke="#c9882a" stroke-width="1.6"/>
+<text x="802" y="133.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13" fill="#8a5a14" text-anchor="middle" font-weight="700">{</text>
+<path d="M802,176 L802,148" fill="none" stroke="#c9882a" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_o)"/>
+<path d="M763.0,182 L763.0,274 Q763.0,284 773.0,284 L831.0,284 Q841.0,284 841.0,274 L841.0,182 Z" fill="#f2f7fb" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M763.0,182 L763.0,274 Q763.0,284 773.0,284 L831.0,284 Q841.0,284 841.0,274 L841.0,182" fill="none" stroke="#a7bbcd" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="802" y="238" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.4" fill="#3a9e6a" text-anchor="middle" font-weight="700">空栈 ✓</text>
+<text x="802" y="310" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.2" fill="#c9882a" text-anchor="middle" font-weight="700">弹出 {</text>
+<text x="48" y="346" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.9" fill="#2f3b47" text-anchor="start" font-weight="400">左括号入栈：新元素从上面压进去，成为新的栈顶；右括号出栈：只和栈顶比，配上了就把栈顶从上面拿走。</text>
+<text x="48" y="372" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.9" fill="#c9882a" text-anchor="start" font-weight="700">例子中 [ 最后入栈，却第一个被弹出配对 → 后进先出（LIFO）。</text>
+<text x="48" y="398" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#647688" text-anchor="start" font-weight="400">反例「([)]」：读到 ) 时栈顶是 [，类型对不上 → 直接返回 False；扫完栈必须为空，还剩左括号也算失败。</text>
+<text x="48" y="422" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#647688" text-anchor="start" font-weight="400">每个字符最多进栈、出栈一次 → 时间 O(n)，栈最多存 n 个字符 → 空间 O(n)。</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="444" viewBox="0 0 920 444" role="img">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="190%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="blur"/>
+    <feOffset in="blur" dx="0" dy="3" result="off"/>
+    <feComponentTransfer in="off" result="sa"><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+    <feMerge><feMergeNode in="sa"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker><marker id="arr_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#6b7c8d"/></marker><marker id="arr_t_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#229c91"/></marker><marker id="arr_o_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#c9882a"/></marker><marker id="arr_p_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#dd6161"/></marker><marker id="arr_b_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#4aa7c2"/></marker><marker id="arr_g_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#3a9e6a"/></marker><marker id="arr_w_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#ffffff"/></marker><marker id="arr_u_s" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.6 L9.4,5 L0,9.4 Z" fill="#7e68cc"/></marker>
+  <linearGradient id="g_teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dd0c2"/><stop offset="1" stop-color="#32b5a8"/></linearGradient>
+  <linearGradient id="g_pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb9a9a"/><stop offset="1" stop-color="#f27979"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="918" height="442" rx="18" fill="#ffffff" stroke="#e8eff4" stroke-width="1.5"/>
+<text x="48" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="18.5" fill="#2f3b47" text-anchor="start" font-weight="700">满二叉树 vs 完全二叉树：一个要求「全满」，一个只要求「靠左连续」</text>
+<text x="48" y="66" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="12.5" fill="#647688" text-anchor="start" font-weight="400">满二叉树一定是完全二叉树；完全二叉树不一定是满二叉树</text>
+<rect x="44" y="80" width="268" height="282" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="178" y="106" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#3a9e6a" text-anchor="middle" font-weight="700">① 满二叉树 ✓</text>
+<line x1="129.1" y1="219.2" x2="121.9" y2="236.8" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="142.9" y1="219.2" x2="150.1" y2="236.8" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="213.1" y1="219.2" x2="205.9" y2="236.8" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="226.9" y1="219.2" x2="234.1" y2="236.8" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="166.4" y1="164.4" x2="147.6" y2="187.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="189.6" y1="164.4" x2="208.4" y2="187.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="115.0" cy="254" r="16.5" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="115.0" y="258.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#1f6b47" text-anchor="middle" font-weight="700">4</text>
+<circle cx="157.0" cy="254" r="16.5" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="157.0" y="258.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#1f6b47" text-anchor="middle" font-weight="700">5</text>
+<circle cx="136.0" cy="202" r="16.5" fill="#e6f7f5" stroke="#229c91" stroke-width="1.8"/>
+<text x="136.0" y="206.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#0f6f68" text-anchor="middle" font-weight="700">2</text>
+<circle cx="199.0" cy="254" r="16.5" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="199.0" y="258.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#1f6b47" text-anchor="middle" font-weight="700">6</text>
+<circle cx="241.0" cy="254" r="16.5" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="241.0" y="258.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#1f6b47" text-anchor="middle" font-weight="700">7</text>
+<circle cx="220.0" cy="202" r="16.5" fill="#e6f7f5" stroke="#229c91" stroke-width="1.8"/>
+<text x="220.0" y="206.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#0f6f68" text-anchor="middle" font-weight="700">3</text>
+<circle cx="178.0" cy="150" r="16.5" fill="#e6f7f5" stroke="#229c91" stroke-width="1.8"/>
+<text x="178.0" y="154.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#0f6f68" text-anchor="middle" font-weight="700">1</text>
+<text x="178" y="316" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.9" fill="#2f3b47" text-anchor="middle" font-weight="600">每层都填满，叶子全在最底层</text>
+<text x="178" y="334" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.9" fill="#647688" text-anchor="middle" font-weight="400">7 个节点 = 2³ − 1（满的）</text>
+<text x="178" y="350" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#3a9e6a" text-anchor="middle" font-weight="700">也是完全二叉树</text>
+<rect x="326" y="80" width="268" height="282" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="460" y="106" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#3a9e6a" text-anchor="middle" font-weight="700">② 完全二叉树 ✓（不是满）</text>
+<line x1="411.1" y1="219.2" x2="403.9" y2="236.8" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="424.9" y1="219.2" x2="432.1" y2="236.8" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="495.1" y1="219.2" x2="487.9" y2="236.8" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="448.4" y1="164.4" x2="429.6" y2="187.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="471.6" y1="164.4" x2="490.4" y2="187.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="397.0" cy="254" r="16.5" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="397.0" y="258.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#1f6b47" text-anchor="middle" font-weight="700">4</text>
+<circle cx="439.0" cy="254" r="16.5" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="439.0" y="258.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#1f6b47" text-anchor="middle" font-weight="700">5</text>
+<circle cx="418.0" cy="202" r="16.5" fill="#e6f7f5" stroke="#229c91" stroke-width="1.8"/>
+<text x="418.0" y="206.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#0f6f68" text-anchor="middle" font-weight="700">2</text>
+<circle cx="481.0" cy="254" r="16.5" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="481.0" y="258.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#1f6b47" text-anchor="middle" font-weight="700">6</text>
+<circle cx="502.0" cy="202" r="16.5" fill="#e6f7f5" stroke="#229c91" stroke-width="1.8"/>
+<text x="502.0" y="206.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#0f6f68" text-anchor="middle" font-weight="700">3</text>
+<circle cx="460.0" cy="150" r="16.5" fill="#e6f7f5" stroke="#229c91" stroke-width="1.8"/>
+<text x="460.0" y="154.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#0f6f68" text-anchor="middle" font-weight="700">1</text>
+<text x="460" y="316" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.9" fill="#2f3b47" text-anchor="middle" font-weight="600">最后一层 4、5、6 从左到右排</text>
+<text x="460" y="334" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.9" fill="#647688" text-anchor="middle" font-weight="400">中间没空位，只是 3 的右边还空着</text>
+<text x="460" y="350" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#3a9e6a" text-anchor="middle" font-weight="700">完全 ✓，但不满</text>
+<rect x="608" y="80" width="268" height="282" rx="16" fill="#f7fafc" stroke="#e2eaf0" stroke-width="1.5"/>
+<text x="742" y="106" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.4" fill="#dd6161" text-anchor="middle" font-weight="700">③ 非完全二叉树 ✗</text>
+<line x1="693.1" y1="219.2" x2="685.9" y2="236.8" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="706.9" y1="219.2" x2="714.1" y2="236.8" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="790.9" y1="219.2" x2="798.1" y2="236.8" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="730.4" y1="164.4" x2="711.6" y2="187.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="753.6" y1="164.4" x2="772.4" y2="187.6" stroke="#a7bbcd" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="679.0" cy="254" r="16.5" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="679.0" y="258.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#1f6b47" text-anchor="middle" font-weight="700">4</text>
+<circle cx="721.0" cy="254" r="16.5" fill="#e9f8ef" stroke="#3a9e6a" stroke-width="1.8"/>
+<text x="721.0" y="258.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#1f6b47" text-anchor="middle" font-weight="700">5</text>
+<circle cx="700.0" cy="202" r="16.5" fill="#e6f7f5" stroke="#229c91" stroke-width="1.8"/>
+<text x="700.0" y="206.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#0f6f68" text-anchor="middle" font-weight="700">2</text>
+<circle cx="805.0" cy="254" r="16.5" fill="#fdeeee" stroke="#dd6161" stroke-width="1.8"/>
+<text x="805.0" y="258.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#dd6161" text-anchor="middle" font-weight="700">7</text>
+<circle cx="784.0" cy="202" r="16.5" fill="#e6f7f5" stroke="#229c91" stroke-width="1.8"/>
+<text x="784.0" y="206.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#0f6f68" text-anchor="middle" font-weight="700">3</text>
+<circle cx="742.0" cy="150" r="16.5" fill="#e6f7f5" stroke="#229c91" stroke-width="1.8"/>
+<text x="742.0" y="154.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="13.5" fill="#0f6f68" text-anchor="middle" font-weight="700">1</text>
+<text x="742" y="316" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.9" fill="#2f3b47" text-anchor="middle" font-weight="600">最后一层 4、5 之后空了 6 的位置</text>
+<text x="742" y="334" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="9.9" fill="#647688" text-anchor="middle" font-weight="400">却在右边挂了 7：没有靠左连续</text>
+<text x="742" y="350" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="10.0" fill="#dd6161" text-anchor="middle" font-weight="700">完全 ✗</text>
+<text x="48" y="398" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#647688" text-anchor="start" font-weight="400">判定完全二叉树：按层从左到右给节点编号 0,1,2,…（空位也要占编号）——有节点的编号必须正好是 0..n−1，中间不能跳号。</text>
+<text x="48" y="420" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',Arial,sans-serif" font-size="11.5" fill="#647688" text-anchor="start" font-weight="400">满二叉树别和「完美」混：满 = 除了叶子，每个节点都正好有 2 个孩子；这是比完全更强的要求。</text>
+</svg>
